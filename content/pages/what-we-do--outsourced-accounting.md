@@ -115,6 +115,14 @@ A: Yes. TruCount handles multi-entity farm structures, seasonal cash flow planni
 **Q: How is this different from hiring a part-time bookkeeper?**
 A: A part-time bookkeeper handles data entry. TruCount's outsourced department adds payroll coordination, tax planning, and CFO-level advisory from a team with years of combined experience, all under one predictable fee.
 
+**Q: What business tax services does TruCount offer?**
+A: We prepare business returns and plan year-round, so decisions are based on current numbers. Support also covers tax compliance, multi-state nexus questions, state and local tax filings, and sales and use taxes. Tax advice is part of your bundled fixed monthly fee.
+
+**Q: What is multi-state nexus, and why does it matter for my business?**
+A: Nexus is the connection that can create a tax filing obligation in a state. Crews working across state lines, out-of-state customers, or new locations may trigger it. We review your activity and help you understand where you may need to register or file.
+
+**Q: Do you help with sales and use tax?**
+A: Yes. We help you understand which sales and use tax rules may apply to your business and support the filings. Because your books are current, the numbers behind each return are organized and ready, which helps keep filings on schedule.
 ---
 ## SEO & AIO Metadata
 
