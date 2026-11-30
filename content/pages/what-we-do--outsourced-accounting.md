@@ -81,6 +81,13 @@ Eligibility depends on your specific facts, so we review your situation personal
 
 **Tax strategy for professional service businesses.** Julie Underwood, CPA, can speak to tax strategy for multi-entity structures and to succession and exit planning for professional service business owners. We look at deductions, retirement plan choices, and timing.
 
+**Business tax prep, planning, and compliance.** We handle your business return preparation and keep planning going all year, so filings are accurate, on time, and built on current numbers. Compliance is covered too, including:
+
+- Business tax preparation and planning, with deductions and timing reviewed before year end
+- Multi-state nexus guidance, so you know where your business may have a filing obligation as you add crews, customers, or locations
+- State and local tax filings, kept organized and on schedule
+- Sales and use tax support, from knowing what applies to filing the returns
+
 **Multi-entity and family operations.** Brandi Altstaetter can speak to multi-generational farm transition and family farm succession, and we bring that perspective into your tax planning.
 
 Tax advice is included in your bundled fixed monthly fee, so you can call before a big decision with no worry about a surprise bill.
