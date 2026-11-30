@@ -70,7 +70,7 @@ export async function renderGeneratedPage(url: string): Promise<ReactNode | null
 
   return (
     <>
-      <SchemaScript manifest={manifest} brand={brand} />
+      <SchemaScript manifest={manifest} brand={brand} pageUrl={url} />
       <PageLayout
         hero={renderHeroBlock(manifest, heroSite)}
         breadcrumb={<Breadcrumb crumbs={crumbs} />}

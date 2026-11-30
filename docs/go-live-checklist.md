@@ -16,8 +16,14 @@ condensed pass/fail list to run on the production deploy, in order.
 ## Environment (Vercel → Project → Settings → Environment Variables)
 
 - [ ] `RESEND_API_KEY` set in Production
-- [ ] `NEXT_PUBLIC_GA4_ID` (or `NEXT_PUBLIC_GTM_ID`) set — a professional-services
-      site without measurement can't prove ROI; don't skip without the client's sign-off
+- [ ] GA4 (or GTM) ID set — in the platform's Measurement setup (writes
+      `content/measurement.json`, wins) or `NEXT_PUBLIC_GA4_ID` / `NEXT_PUBLIC_GTM_ID`.
+      A professional-services site without measurement can't prove ROI; don't skip
+      without the client's sign-off
+- [ ] In GA4: `generate_lead`, `phone_click`, `email_click` and `newsletter_signup`
+      marked as key events (until then GA4 reports zero conversions)
+- [ ] Search Console + Bing Webmaster verified (codes in Measurement setup) and
+      `/sitemap.xml` submitted to both; `/indexnow-key.txt` serves the IndexNow key
 
 ## Functional spot-checks (on the production URL)
 

@@ -138,3 +138,33 @@ describe('buildPageSchemas', () => {
     expect(byType(schemas, 'WebPage')).toBeTruthy()
   })
 })
+
+describe('withDateModified', () => {
+  it('stamps only WebPage-family nodes, never overwriting', async () => {
+    const { withDateModified } = await import('./SchemaScript')
+    const d = new Date('2026-11-30T12:00:00.000Z')
+    const out = withDateModified(
+      [
+        { '@type': 'AboutPage' },
+        { '@type': 'AccountingService' },
+        { '@type': 'WebPage', dateModified: '2020-01-01' },
+      ],
+      d,
+      {}
+    )
+    expect(out[0]['dateModified']).toBe('2026-11-30T12:00:00.000Z')
+    expect(out[1]['dateModified']).toBeUndefined()
+    expect(out[2]['dateModified']).toBe('2020-01-01')
+    expect(withDateModified([{ '@type': 'WebPage' }], undefined, {})[0]['dateModified']).toBeUndefined()
+  })
+
+  it('adds a minimal WebPage node when the graph has none', async () => {
+    const { withDateModified } = await import('./SchemaScript')
+    const out = withDateModified([{ '@type': 'LocalBusiness' }], new Date('2026-11-30T00:00:00.000Z'), {
+      url: 'https://x.com/',
+      name: 'Home',
+    })
+    expect(out).toHaveLength(2)
+    expect(out[1]).toMatchObject({ '@type': 'WebPage', url: 'https://x.com/', name: 'Home', dateModified: '2026-11-30T00:00:00.000Z' })
+  })
+})
