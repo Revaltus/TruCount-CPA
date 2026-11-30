@@ -1,5 +1,7 @@
 import type { PageManifest } from '@/lib/assembly/parse-page-md'
 import type { BrandJson } from '@/lib/brand/types'
+import { getLastmodMap } from '@/lib/content/get-lastmod'
+import { pageUrlToFilename } from '@/lib/content/get-page'
 import { siteConfig } from '../../../site.config'
 
 // Serialize JSON-LD for embedding in a <script> tag. Escapes `<` to its
@@ -48,6 +50,28 @@ function breadcrumbSchema(manifest: PageManifest, base: string): Record<string, 
 // Identity nodes that layout.tsx already emits site-wide on every page. When we
 // render Phase I's richer per-page graph we drop these to avoid duplicating them.
 const SITE_WIDE_TYPES = new Set(['Organization', 'WebSite'])
+
+// dateModified (from content/lastmod.json) only goes on WebPage-family nodes
+// (WebPage, AboutPage, FAQPage, …) — it is meaningless on a LocalBusiness. A
+// graph with no such node gets a minimal WebPage node to carry it.
+export function withDateModified(
+  schemas: Record<string, unknown>[],
+  dateModified: Date | undefined,
+  page: { url?: string; name?: string }
+): Record<string, unknown>[] {
+  if (!dateModified) return schemas
+  const iso = dateModified.toISOString()
+  const isPage = (node: Record<string, unknown>) => /Page$/.test(String(node['@type']))
+  if (!schemas.some(isPage)) {
+    return [
+      ...schemas,
+      { '@context': 'https://schema.org', '@type': 'WebPage', url: page.url, name: page.name, dateModified: iso },
+    ]
+  }
+  return schemas.map((node) =>
+    isPage(node) && node['dateModified'] === undefined ? { ...node, dateModified: iso } : node
+  )
+}
 
 export function buildPageSchemas(
   manifest: PageManifest,
@@ -108,9 +132,22 @@ export function buildPageSchemas(
   return schemas
 }
 
-export function SchemaScript({ manifest, brand }: { manifest: PageManifest; brand: BrandJson }) {
+export async function SchemaScript({
+  manifest,
+  brand,
+  pageUrl,
+}: {
+  manifest: PageManifest
+  brand: BrandJson
+  pageUrl: string
+}) {
   const base = siteConfig.siteUrl.replace(/\/$/, '')
-  const schemas = buildPageSchemas(manifest, brand, base)
+  const lastmod = await getLastmodMap()
+  const schemas = withDateModified(
+    buildPageSchemas(manifest, brand, base),
+    lastmod.get(`content/pages/${pageUrlToFilename(pageUrl)}`),
+    { url: manifest.canonical_url, name: manifest.title }
+  )
 
   return (
     <>

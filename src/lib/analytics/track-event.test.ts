@@ -36,6 +36,7 @@ describe('trackLead', () => {
     trackLead({ method: 'mailto_fallback', variant: 'newsletter' })
     expect(dataLayer).toEqual([
       { event: 'generate_lead', method: 'mailto_fallback', form_variant: 'newsletter' },
+      { event: 'newsletter_signup', method: 'mailto_fallback' },
     ])
   })
 

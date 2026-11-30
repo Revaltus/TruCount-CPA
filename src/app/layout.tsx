@@ -15,6 +15,7 @@ import { getBrandConfig } from '@/lib/brand/get-brand-config'
 import { getNavConfig } from '@/lib/nav/get-nav-config'
 import { getClientCenterConfig } from '@/lib/client-center/get-client-center-config'
 import { getDesignConfig } from '@/lib/theme/get-theme-vars'
+import { getMeasurementConfig } from '@/lib/content/get-measurement-config'
 import { capabilitiesMetaContent, templateVersionMetaContent } from '@/lib/theme/template-marker'
 import { styleAxisAttributes } from '@/lib/theme/style-axes'
 import { logoToneAttributes } from '@/lib/brand/logo-tone'
@@ -25,7 +26,10 @@ import { NAV_FIT_SCRIPT } from '@/lib/nav/nav-fit'
 import { siteConfig } from '../../site.config'
 
 export async function generateMetadata(): Promise<Metadata> {
-  const brand = await getBrandConfig()
+  const [brand, measurement] = await Promise.all([getBrandConfig(), getMeasurementConfig()])
+  const verification: NonNullable<Metadata['verification']> = {}
+  if (measurement.googleVerification) verification.google = measurement.googleVerification
+  if (measurement.bingVerification) verification.other = { 'msvalidate.01': measurement.bingVerification }
   return {
     metadataBase: new URL(siteConfig.siteUrl),
     title: {
@@ -38,6 +42,8 @@ export async function generateMetadata(): Promise<Metadata> {
     // Pages don't set `other`, so every page inherits it. c5-template-version
     // (2026.09.9) lets the platform take min(draft marker, deployed shell).
     other: { 'c5-capabilities': capabilitiesMetaContent(), 'c5-template-version': templateVersionMetaContent() },
+    // Search-engine ownership checks from content/measurement.json (Measurement setup).
+    ...(Object.keys(verification).length > 0 ? { verification } : {}),
   }
 }
 
@@ -46,12 +52,16 @@ export default async function RootLayout({
 }: {
   children: React.ReactNode
 }) {
-  const [brand, nav, clientCenter, design] = await Promise.all([
+  const [brand, nav, clientCenter, design, measurement] = await Promise.all([
     getBrandConfig(),
     getNavConfig(),
     getClientCenterConfig(),
     getDesignConfig(),
+    getMeasurementConfig(),
   ])
+  // content/measurement.json wins; the env vars keep pre-2026.09.16 sites working.
+  const ga4Id = measurement.ga4Id ?? process.env.NEXT_PUBLIC_GA4_ID ?? ''
+  const gtmId = measurement.gtmId ?? process.env.NEXT_PUBLIC_GTM_ID ?? ''
 
   // Site-wide Organization JSON-LD. Page-level WebPage / LocalBusiness /
   // FAQPage / BlogPosting are emitted by SchemaScript + the post page; this
@@ -187,7 +197,7 @@ export default async function RootLayout({
                 prerenderable AND avoids vercel/next.js#86251 (cookies() in the
                 root layout turns unknown-URL 404s into 500s under
                 cacheComponents). See Analytics.tsx for the full rationale. */}
-            <Analytics />
+            <Analytics ga4Id={ga4Id} gtmId={gtmId} />
            </ClientCenterProvider>
           </ContactDrawerProvider>
         </ThemeProvider>

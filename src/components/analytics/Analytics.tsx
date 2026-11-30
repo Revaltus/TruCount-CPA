@@ -3,6 +3,8 @@
 import { useSyncExternalStore } from 'react'
 import { GoogleAnalytics, GoogleTagManager } from '@next/third-parties/google'
 import { ConsentBanner } from './ConsentBanner'
+import { ClickTracker } from './ClickTracker'
+import { seedConsentDefaults } from '@/lib/analytics/track-event'
 
 type Consent = 'accepted' | 'declined' | 'unset'
 
@@ -38,8 +40,9 @@ function getServerSnapshot(): Consent | null {
 /**
  * Analytics — orchestrates analytics scripts + the consent banner.
  *
- * Reads the analytics IDs from env (NEXT_PUBLIC_GA4_ID, NEXT_PUBLIC_GTM_ID)
- * and the visitor's consent state from the `analytics-consent` cookie — read
+ * Takes the analytics IDs as props (the root layout resolves them from
+ * content/measurement.json, falling back to NEXT_PUBLIC_GA4_ID /
+ * NEXT_PUBLIC_GTM_ID) and reads the visitor's consent state from the `analytics-consent` cookie — read
  * CLIENT-SIDE via document.cookie, deliberately NOT via next/headers
  * cookies() in a server component:
  *
@@ -62,9 +65,7 @@ function getServerSnapshot(): Consent | null {
  * When both GA4 and GTM IDs are set, GTM wins (it can load GA4 itself, so
  * loading both is double-counting).
  */
-export function Analytics() {
-  const ga4Id = process.env.NEXT_PUBLIC_GA4_ID ?? ''
-  const gtmId = process.env.NEXT_PUBLIC_GTM_ID ?? ''
+export function Analytics({ ga4Id, gtmId }: { ga4Id: string; gtmId: string }) {
 
   // null = before the client-side cookie read (SSR + first paint).
   const consent = useSyncExternalStore<Consent | null>(
@@ -74,9 +75,16 @@ export function Analytics() {
   )
 
   if (consent === 'accepted') {
-    if (gtmId) return <GoogleTagManager gtmId={gtmId} />
-    if (ga4Id) return <GoogleAnalytics gaId={ga4Id} />
-    return null
+    if (!gtmId && !ga4Id) return null
+    // Must queue before the tag script below loads (see seedConsentDefaults).
+    // Idempotent, so running during render is safe.
+    seedConsentDefaults()
+    return (
+      <>
+        {gtmId ? <GoogleTagManager gtmId={gtmId} /> : <GoogleAnalytics gaId={ga4Id} />}
+        <ClickTracker />
+      </>
+    )
   }
   if (consent === 'declined') return null
 

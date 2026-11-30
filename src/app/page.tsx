@@ -68,7 +68,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <SchemaScript manifest={manifest} brand={brand} />
+      <SchemaScript manifest={manifest} brand={brand} pageUrl="/" />
       <PageLayout hero={renderHeroBlock(manifest, heroSite)}>
         {manifest.sections.map((section, i) => (
           <BlockRenderer key={i} section={section} manifest={manifest} />

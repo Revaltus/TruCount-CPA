@@ -6,6 +6,7 @@ import path from 'node:path'
 import { siteConfig } from './site.config'
 import { readBlogConfigFile, DEFAULT_BLOG_PATH } from './src/lib/content/blog-config'
 import { parseRedirectsCsv } from './src/lib/redirects/parse-redirects-csv'
+import { buildShortLinkRedirects, parseMeasurementConfig } from './src/lib/content/measurement'
 
 const withBundleAnalyzer = nextBundleAnalyzer({
   enabled: process.env.ANALYZE === 'true',
@@ -85,6 +86,18 @@ async function readRedirectsCsv(): Promise<Array<{ source: string; destination: 
   return redirects
 }
 
+// /r/<code> short links from content/measurement.json (post-level attribution:
+// each social post links to its own code, which lands with UTM params). They are
+// temporary (307) redirects, which search engines never index, so no robots rule.
+async function readShortLinkRedirects(): Promise<Array<{ source: string; destination: string; permanent: false }>> {
+  try {
+    const raw = await fs.readFile(path.join(process.cwd(), 'content', 'measurement.json'), 'utf-8')
+    return buildShortLinkRedirects(parseMeasurementConfig(raw).shortLinks)
+  } catch {
+    return []
+  }
+}
+
 const nextConfig: NextConfig = {
   // Next 16 unified caching model. Data fetches are excluded from
   // prerenders unless wrapped in `'use cache'`. The site's data loaders
@@ -117,7 +130,8 @@ const nextConfig: NextConfig = {
     if (blog.path === DEFAULT_BLOG_PATH) {
       r.push({ source: '/insights/:path*', destination: '/resources/:path*', permanent: true })
     }
-    return r
+    // Short links go first so a redirects.csv row can never shadow a /r/ code.
+    return [...(await readShortLinkRedirects()), ...r]
   },
   async headers() {
     const baseHeaders = [

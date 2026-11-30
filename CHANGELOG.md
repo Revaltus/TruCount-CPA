@@ -2,6 +2,62 @@
 
 All notable changes to this template are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project loosely follows semver — though as a per-client template, "release" means "checkpoint on `main`" rather than a published package version.
 
+## [2026.09.16] — Measurement hygiene
+
+### Added
+- **`content/measurement.json`** (written by the platform's Measurement setup,
+  optional): GA4/GTM ids, Google/Bing verification codes, an IndexNow key and
+  `/r/<code>` short links. Any invalid field makes the whole file ignored. The
+  GA4/GTM ids override `NEXT_PUBLIC_GA4_ID` / `NEXT_PUBLIC_GTM_ID`, which keep
+  working as the fallback.
+- **Click events** after consent, from one delegated listener: `phone_click`,
+  `email_click`, `outbound_click` (with `link_domain`, `is_cta`) and `cta_click`
+  (internal Button links). Every event carries `placement` = the nearest
+  `data-block` / `data-component`. A newsletter-form submit also fires
+  `newsletter_signup` alongside `generate_lead`.
+- **Consent Mode v2 (basic):** the consent state (analytics granted, every ads
+  signal denied) is queued before the tag loads. The tag still loads only after
+  the visitor accepts.
+- `google-site-verification` / `msvalidate.01` meta from the config;
+  `/indexnow-key.txt` serves the IndexNow key (404 without one).
+- `/r/<code>` short links → the page with `utm_source=<source>&utm_medium=social&utm_campaign=<campaign>` (temporary redirects).
+
+### Fixed
+- **Honest dates.** The sitemap stamped every page with the build time, telling
+  crawlers the whole site changed on every deploy. `<lastmod>` now comes from
+  `content/lastmod.json` (written by the platform when a file's content changes)
+  or a post's own date; a URL with no recorded date gets no `<lastmod>`. The blog
+  index and category pages use their newest post. Page JSON-LD gains
+  `dateModified` from the same source (on the WebPage-family node, or a minimal
+  WebPage node when the graph has none).
+
+### Rollout notes (template 2026.09.15 → 2026.09.16)
+Ship in ONE commit, `c5-template.json` last. Safe on sites with neither new
+content file: no measurement.json = env ids as before; no lastmod.json = no page
+`<lastmod>` (posts keep their own dates). Run the platform's lastmod backfill
+after the rollout.
+- **Overwrite (M):** `.env.example`, `CHANGELOG.md`, `docs/go-live-checklist.md`,
+  `next.config.ts`, `src/app/layout.tsx`, `src/app/page.tsx`,
+  `src/app/sitemap.test.ts`, `src/app/sitemap.ts`,
+  `src/components/analytics/Analytics.tsx`,
+  `src/components/assembly/GeneratedMarkdownPage.tsx`,
+  `src/components/layout/SchemaScript.test.ts`,
+  `src/components/layout/SchemaScript.tsx`,
+  `src/lib/analytics/track-event.test.ts`, `src/lib/analytics/track-event.ts`,
+  `src/lib/theme/template-marker.test.ts`.
+- **Add (A):** `src/app/indexnow-key.txt/route.ts`,
+  `src/components/analytics/ClickTracker.tsx`,
+  `src/lib/analytics/click-event.test.ts`, `src/lib/analytics/click-event.ts`,
+  `src/lib/analytics/consent.test.ts`, `src/lib/content/get-lastmod.ts`,
+  `src/lib/content/get-measurement-config.ts`, `src/lib/content/lastmod.test.ts`,
+  `src/lib/content/lastmod.ts`, `src/lib/content/measurement.test.ts`,
+  `src/lib/content/measurement.ts`.
+- **Delete (D):** none.
+- **Write last:** `c5-template.json` = `{"templateVersion": "2026.09.16",
+  "capabilities": ["fonts", "style-axes", "specimen", "layout-presets"],
+  "syncedFrom": "<the template main SHA being rolled out>"}`.
+- theme.css is not rewritten; no package.json change.
+
 ## [2026.09.15] — Blog categories
 
 ### Added

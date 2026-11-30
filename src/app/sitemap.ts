@@ -7,20 +7,24 @@ import { getCategories } from '@/lib/content/get-categories'
 import { presentCategories } from '@/lib/content/filter-posts'
 import { isReservedPostSlug } from '@/lib/content/blog-config'
 import { categoryPath } from '@/lib/content/category-path'
+import { getLastmodMap } from '@/lib/content/get-lastmod'
+import { latestDate, pageContentPath, postLastModified } from '@/lib/content/lastmod'
 import { siteConfig } from '../../site.config'
 
+// lastModified comes only from content/lastmod.json (or a post's own date).
+// A URL with no recorded date gets no <lastmod> at all — never the build time.
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  // Sitemap is build-time data; without 'use cache' the new Date() calls
-  // below would make it per-request dynamic under cacheComponents: true.
   'use cache'
   cacheLife('max')
   const baseUrl = siteConfig.siteUrl.replace(/\/$/, '')
-  const [slugs, allPosts, blog, categories] = await Promise.all([
+  const [slugs, allPosts, blog, categories, lastmod] = await Promise.all([
     listPageSlugs(),
     listPostsMeta(),
     getBlogConfig(),
     getCategories(),
+    getLastmodMap(),
   ])
+  const withDate = (d: Date | undefined) => (d ? { lastModified: d } : {})
   // A post slugged `category` is shadowed by the category route — never list it.
   const posts = allPosts.filter((p) => !isReservedPostSlug(p.slug))
 
@@ -29,13 +33,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const entries: MetadataRoute.Sitemap = [
     {
       url: `${baseUrl}/`,
-      lastModified: new Date(),
+      ...withDate(lastmod.get(pageContentPath('home'))),
       changeFrequency: 'monthly',
       priority: 1.0,
     },
     ...slugs.map(slug => ({
       url: `${baseUrl}/${slug.replace(/--/g, '/')}`,
-      lastModified: new Date(),
+      ...withDate(lastmod.get(pageContentPath(slug))),
       changeFrequency: 'monthly' as const,
       priority: 0.7,
     })),
@@ -45,19 +49,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // otherwise the index is a no-content empty state and search engines should
   // ignore it.
   if (posts.length > 0) {
+    const postDates = new Map(
+      posts.map((p) => [p.slug, postLastModified(lastmod, p.slug, p.frontmatter.date)])
+    )
     entries.push({
       url: `${baseUrl}${blog.path}`,
-      lastModified: new Date(),
+      ...withDate(latestDate([...postDates.values()])),
       changeFrequency: 'weekly',
       priority: 0.6,
     })
     for (const p of posts) {
-      const parsed = p.frontmatter.date
-        ? new Date(p.frontmatter.date + 'T00:00:00Z')
-        : new Date()
       entries.push({
         url: `${baseUrl}${blog.path}/${p.slug}`,
-        lastModified: Number.isNaN(parsed.getTime()) ? new Date() : parsed,
+        ...withDate(postDates.get(p.slug)),
         changeFrequency: 'monthly',
         priority: 0.5,
       })
@@ -66,7 +70,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const c of presentCategories(posts, categories)) {
       entries.push({
         url: `${baseUrl}${categoryPath(blog.path, c.slug)}`,
-        lastModified: new Date(),
+        ...withDate(
+          latestDate(posts.filter((p) => p.categories.includes(c.id)).map((p) => postDates.get(p.slug)))
+        ),
         changeFrequency: 'weekly',
         priority: 0.5,
       })
