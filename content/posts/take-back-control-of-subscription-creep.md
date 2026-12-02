@@ -78,24 +78,6 @@ Pull the last few months of bank and credit card statements and highlight every 
 
 Two "no" answers make it a candidate to cancel. Most owners finish this in one sitting, and many are pleasantly surprised by what they find.
 
-## Common Questions
-
-**How much does subscription creep typically cost a small business?**
-
-A business running seven to ten subscriptions at $30 to $60 each per month can spend $3,000 to $6,000 a year, and some of that is often underused or redundant.
-
-**How often should I audit recurring expenses?**
-
-Quarterly works best for most farms and service businesses, since seasonal needs change and vendors adjust pricing throughout the year.
-
-**Is subscription creep really a bookkeeping issue or just a personal habit?**
-
-Both. For a business, it affects cash flow and true operating costs. For individuals, it reduces what's available for savings and debt payoff. Either way, it belongs in a regular financial review.
-
-**What's the fastest way to catch subscription creep going forward?**
-
-Real-time bookkeeping. When transactions are categorized and visible as they happen, charges that no longer make sense get flagged early instead of surprising you at tax time.
-
 Ready to catch quiet budget leaks early? [Schedule a subscription spending review with our team](/contact) and we'll walk through what a real-time view of your numbers could look like for your farm, business, or household.
 
 <!-- block: faq-accordion -->
