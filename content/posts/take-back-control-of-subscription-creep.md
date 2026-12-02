@@ -17,7 +17,7 @@ schema_markup: "FAQPage"
 answer_block: "Subscription creep is the gradual accumulation of small recurring charges, personal or business, that go unnoticed and quietly drain cash flow. The fix is a quarterly audit of every recurring charge, paired with real-time bookkeeping so unused subscriptions get flagged before they add up over months."
 ---
 
-*By TruCount CPA  PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
+*By TruCount CPA PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
 
 A $9.99 streaming trial from a slow Tuesday night two years ago is still billing, and so is a software tool your team stopped using in March. Across a dozen subscriptions, personal or business, those small charges add up to real money by December. The good news: they're easy to find and fix.
 
