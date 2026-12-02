@@ -15,6 +15,7 @@ secondary_keywords: ["asset allocation strategy", "portfolio diversification", "
 canonical_url: https://trucountcpa.com/resources/strategically-balancing-your-investment-portfolio-why-set-it
 schema_markup: "BlogPosting"
 answer_block: "A balanced investment portfolio benefits from regular rebalancing, not a one-time setup, because market gains can shift your risk exposure away from your original allocation. For farmers and business owners whose net worth is concentrated in land or business equity, rebalancing is worth coordinating with tax planning topics like income averaging and deferred grain contracts. Our firm can help."
+faq_block: [{"question":"How often should I rebalance my investment portfolio?","answer":"Many investors review their allocation once a year, tied to a specific month, and again after major life or business changes. Pairing that review with tax planning season lets you consider the rebalance and its possible tax impact together. Our firm can help you build that into your yearly planning."},{"question":"Does rebalancing always trigger a tax bill?","answer":"Not always. In a taxable account, selling appreciated investments can create a taxable gain. Changes inside retirement accounts like an IRA or 401(k) generally don't create a current tax event, though rules vary by account. Our firm can help you review how this applies to your situation."},{"question":"How does farm income averaging affect a portfolio rebalance?","answer":"Schedule J lets eligible farmers spread some current-year farm income across prior years' tax rates. If a rebalance happens in a year with strong farm income, coordinating the two decisions may be helpful. Eligibility and rules change, so review current IRS guidance and talk with our firm."},{"question":"What does a balanced portfolio look like for someone whose net worth is mostly land or business equity?","answer":"It often leans away from assets tied to your existing concentration, such as land, commodities, or your own industry, and toward broad, liquid diversification. The right mix depends on your balance sheet, goals, and comfort with risk. Your investment professional can guide the choices, and our firm can add the tax perspective."},{"question":"How do deferred grain contracts and the excess fertility deduction relate to rebalancing?","answer":"Both can influence when and how much farm income is reported in a given year. Because a rebalance may add taxable gains, it helps to look at all of these pieces together. Applicability depends on your facts and current rules, so our firm can help you plan the timing."},{"question":"Why does a business owner need to think about concentrated equity?","answer":"For many professional service owners, the business is the largest asset and it isn't easily sold or traded. Building outside assets over time and planning for the tax side of a future sale can add balance. Our firm can help you think through exit and succession planning."},{"question":"Does TruCount CPA PC manage investments?","answer":"No. We don't pick investments or manage brokerage accounts. Our team can model how a rebalance may affect your taxes, coordinate timing with your farm or business income, and provide CFO-level insight through a fixed monthly fee and a secure online platform."}]
 ---
 
 *By TruCount CPA  PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
@@ -50,3 +51,27 @@ We don't pick your stocks or manage your brokerage account. What we do is model 
 *This article is general information, not personalized investment, tax, or legal advice. Rules change, so confirm current details at irs.gov and with our firm before acting.*
 
 If your investment accounts haven't been rebalanced since the last time you thought about it, that's worth a conversation before your next tax filing, not after. [Schedule a rebalancing tax review](/contact) and our team will walk through how a rebalance may fit with your farm or business tax picture.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How often should I rebalance my investment portfolio?**
+A: Many investors review their allocation once a year, tied to a specific month, and again after major life or business changes. Pairing that review with tax planning season lets you consider the rebalance and its possible tax impact together. Our firm can help you build that into your yearly planning.
+
+**Q: Does rebalancing always trigger a tax bill?**
+A: Not always. In a taxable account, selling appreciated investments can create a taxable gain. Changes inside retirement accounts like an IRA or 401(k) generally don't create a current tax event, though rules vary by account. Our firm can help you review how this applies to your situation.
+
+**Q: How does farm income averaging affect a portfolio rebalance?**
+A: Schedule J lets eligible farmers spread some current-year farm income across prior years' tax rates. If a rebalance happens in a year with strong farm income, coordinating the two decisions may be helpful. Eligibility and rules change, so review current IRS guidance and talk with our firm.
+
+**Q: What does a balanced portfolio look like for someone whose net worth is mostly land or business equity?**
+A: It often leans away from assets tied to your existing concentration, such as land, commodities, or your own industry, and toward broad, liquid diversification. The right mix depends on your balance sheet, goals, and comfort with risk. Your investment professional can guide the choices, and our firm can add the tax perspective.
+
+**Q: How do deferred grain contracts and the excess fertility deduction relate to rebalancing?**
+A: Both can influence when and how much farm income is reported in a given year. Because a rebalance may add taxable gains, it helps to look at all of these pieces together. Applicability depends on your facts and current rules, so our firm can help you plan the timing.
+
+**Q: Why does a business owner need to think about concentrated equity?**
+A: For many professional service owners, the business is the largest asset and it isn't easily sold or traded. Building outside assets over time and planning for the tax side of a future sale can add balance. Our firm can help you think through exit and succession planning.
+
+**Q: Does TruCount CPA PC manage investments?**
+A: No. We don't pick investments or manage brokerage accounts. Our team can model how a rebalance may affect your taxes, coordinate timing with your farm or business income, and provide CFO-level insight through a fixed monthly fee and a secure online platform.
