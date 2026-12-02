@@ -4,83 +4,65 @@ slug: your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 date: 2026-09-22
 content_type: blog
 author: "Julie Underwood"
-excerpt: "Volunteer hours are never deductible, but the mileage, supplies, and travel costs tied to your volunteer work often are, if you know the rules and keep the right records."
+excerpt: "Volunteer hours are never deductible, but some of the mileage, supplies, and travel costs tied to your volunteer work may be, if the organization qualifies and you keep the right records."
 image: volunteer-loading-supplies-into-car.jpg
 image_alt: "A volunteer loading donated supplies into a car trunk outside a community organization"
 tags: ["tax deductions", "charitable giving", "individual tax", "nonprofit"]
 meta_title: "Tax Deductions for Volunteering: What Actually Counts"
-meta_description: "Volunteer hours aren't deductible, but mileage and out-of-pocket costs often are. Learn IRS rules on charitable mileage, records, and what qualifies."
+meta_description: "Volunteer time isn't deductible, but some out-of-pocket costs may be. Learn how IRS rules treat charitable mileage, records, and qualified charities."
 target_keyword: "tax deductions for volunteering"
 secondary_keywords: ["volunteer expenses tax deductible", "charitable mileage deduction", "unreimbursed volunteer expenses", "IRS rules on charitable donations"]
 canonical_url: https://trucountcpa.com/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 schema_markup: "FAQPage"
-answer_block: "The IRS never allows a deduction for the value of your time or labor when volunteering, but unreimbursed out-of-pocket costs, like mileage at 14 cents per mile, supplies, uniforms, and some travel expenses, are deductible if you itemize and keep proper records."
+answer_block: "The IRS does not allow a deduction for the value of your time or labor when volunteering, but unreimbursed out-of-pocket costs, such as charitable mileage, supplies, required uniforms, and some travel expenses, may be deductible when you volunteer for a qualified organization and keep proper records."
 ---
 
 *By TruCount CPA  PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
 
-Every fall, someone at a nonprofit board meeting or a 4-H fundraiser asks the same question: can I deduct the time I spent doing this? The honest answer disappoints most people. The IRS has never allowed a deduction for the value of your labor. But many volunteers assume that means nothing about their volunteering is deductible, and that can leave real money on the table every April.
+If you give your time to a nonprofit board or a 4-H fundraiser, it's natural to wonder whether those hours can be deducted. The IRS does not allow a deduction for the value of your labor. The good news is that some of the out-of-pocket costs tied to volunteer work may be deductible, and it's easy to overlook them at tax time.
 
-The out-of-pocket costs tied to volunteer work are often deductible. Here's what counts, what doesn't, and how to document it so the deduction holds up.
+Here's what generally counts, what doesn't, and how to keep records that support your return. Tax rules change, so always confirm current details with the IRS or our firm before filing.
 
 ## Why your time doesn't show up on Schedule A
 
-Your hours are real and valuable, but they have no dollar figure attached for tax purposes. An accountant who spends 20 hours on a nonprofit's books for free can't deduct what those hours would have billed. A contractor who frames a house on a Saturday can't deduct the going rate for framing labor.
+Your hours are real and valuable, but they have no dollar figure attached for tax purposes. A professional who donates time to a nonprofit's books can't deduct what those hours would normally bill. A builder who volunteers on a weekend project can't deduct the going rate for that labor.
 
-What changes the math is money you actually spend out of your own pocket. [IRS Publication 526](https://www.irs.gov/publications/p526) draws a clear line between the value of services (never deductible) and unreimbursed expenses connected to those services (deductible, with conditions).
+What changes the math is money you actually spend out of your own pocket. [IRS Publication 526](https://www.irs.gov/publications/p526) draws a line between the value of services (not deductible) and unreimbursed expenses connected to those services (which may be deductible, with conditions). Check the publication for the latest guidance.
 
 ## The organization has to qualify before anything else does
 
 The organization you're volunteering for has to be a qualified charity, generally a 501(c)(3) or similar tax-exempt organization. A political campaign, a for-profit business, or an informal group without exempt status won't produce a deduction, however good the cause. Churches, most 4-H and FFA chapters, hospitals, and registered nonprofits typically qualify. Not sure? The [IRS Charities & Nonprofits resource hub](https://www.irs.gov/charities-non-profits) lets you check exempt status before you start tracking expenses.
 
-This matters in a farming community like Brookings, where giving often runs through grain donations, 4-H livestock show sponsorships, or unpaid co-op board service. Some of those qualify and some don't, so confirm up front.
+This matters in a farming community like Brookings, where giving often runs through grain donations, 4-H livestock show sponsorships, or unpaid co-op board service. Some of those may qualify and some may not, so it's wise to confirm up front.
 
 ## Mileage, supplies, and travel volunteers actually miss
 
 Three categories cover most of the deductible expenses volunteers overlook:
 
-**Mileage.** If you drive your own vehicle for volunteer work, you can deduct actual gas and oil costs, or use the standard charitable mileage rate, set by statute at 14 cents per mile. It's modest, but it adds up if you deliver Meals on Wheels three times a week or haul supplies to a fairgrounds cleanup.
+**Mileage.** If you drive your own vehicle for volunteer work, you may be able to deduct actual gas and oil costs, or use the standard charitable mileage rate the IRS publishes. The charitable rate differs from the business rate, so check the IRS site for the current figure. It can add up for someone who regularly delivers meals or hauls supplies to a fairgrounds cleanup.
 
-**Supplies and uniforms.** A uniform the charity requires that isn't suitable for everyday wear is deductible. So are supplies you buy and donate, like paint for a community mural or feed for a 4-H demonstration barn, as long as you weren't reimbursed.
+**Supplies and uniforms.** A uniform the charity requires that isn't suitable for everyday wear may be deductible. So may supplies you buy and donate, like paint for a community mural or feed for a 4-H demonstration barn, as long as you weren't reimbursed.
 
-**Travel away from home.** Reasonable travel costs, including lodging and meals, can be deductible for a convention, disaster relief effort, or mission trip with no significant personal vacation element. If the trip has meaningful recreation attached, the IRS can disallow it, so review this one with a CPA first.
+**Travel away from home.** Some travel costs, including lodging and meals, may be deductible for a convention, disaster relief effort, or mission trip with no significant personal vacation element. If a trip includes meaningful recreation, the deduction may be limited, so our firm can help you review it first.
 
 What never qualifies: the value of your time, lost wages from time off work, and regular clothing you happen to wear while volunteering.
 
 ## Keep the paper trail or lose the deduction
 
-For any single contribution of $250 or more, you need a written acknowledgment from the organization describing your services and confirming you received nothing of value in return. Below that, your own mileage logs, receipts, and bank or credit card statements need to be good enough to reconstruct the expense.
+For larger contributions, the IRS requires a written acknowledgment from the organization. Publication 526 explains the current thresholds and what the acknowledgment must say. For smaller expenses, your own mileage logs, receipts, and bank or credit card statements should be good enough to reconstruct what you spent.
 
-Most people who lose this deduction on audit had a real expense. They just can't rebuild six months of mileage from memory in March. A simple habit works best: log the date, destination, purpose, and miles right when you drive.
+A simple habit makes this easy: log the date, destination, purpose, and miles right when you drive. Future you will be glad to have it.
 
 ## Itemizing is the real gatekeeper
 
-None of this matters unless you itemize on Schedule A instead of taking the standard deduction. Many volunteers with well-documented expenses still take the standard deduction because it's larger. The records aren't wasted, though. Charitable expenses stack with mortgage interest, state taxes, and other itemized items, and in a year with a larger gift or a big medical expense, itemizing can come out ahead. Reviewing it each year is where a year-round conversation with your accountant pays off.
+Volunteer-related expenses are generally claimed on Schedule A, which means itemizing instead of taking the standard deduction. Many volunteers take the standard deduction, and that's perfectly fine. Your records still matter, because charitable expenses add to other itemized items, and a year with a larger gift or a medical expense can change which approach works best. Charitable giving rules have also seen recent legislative changes, so a yearly review with our firm helps keep you current.
 
 ## For board members and business owners who volunteer through the business
 
-Professional service owners and farm operators often serve on co-op boards, ag lender advisory committees, or industry nonprofit boards. When that work overlaps with the business, the rules get more nuanced. A farmer who donates grain directly to a qualified charity may get better treatment than one who sells the grain and donates the cash, because the donated commodity can avoid triggering income. A business owner who underwrites a 4-H show as a sponsorship may have a deductible marketing expense instead of a charitable gift, with different substantiation rules.
+Professional service owners and farm operators often serve on co-op boards, ag lender advisory committees, or industry nonprofit boards. When that work overlaps with the business, the rules get more nuanced. For example, a farmer who donates grain directly to a qualified charity may be treated differently than one who sells the grain and donates the cash. A business owner who sponsors a 4-H show may be making a business marketing expense rather than a charitable gift, with different documentation rules.
 
-That's why it helps to have someone who knows your entity structure review the gift before you decide which bucket it falls into. TruCount CPA handles these questions as part of [year-round tax planning](/what-we-do/outsourced-accounting/business-tax), because the classification often depends on decisions made months before filing season.
+That's why it helps to have our firm review the gift, in light of your entity structure, before you decide how to treat it. Our team handles these questions as part of [year-round tax planning](/what-we-do/outsourced-accounting/business-tax), because the treatment often depends on decisions made months before filing season.
 
-Individual filers can sort this out during [personal income tax preparation](/what-we-do/personal-income-tax). And for a running checklist of what to save, our [forms, documents, and links library](/resources/resources-library/forms-documents-and-links) has templates that make mileage and expense tracking easier.
+Individual filers can sort this out during [personal income tax preparation](/what-we-do/personal-income-tax) with our firm.
 
-## Common Questions
-
-**Can I deduct the value of professional services I donate to a nonprofit, like legal or accounting work?**
-
-No. The IRS disallows a deduction for the value of services, no matter the skill or your usual rate. Only unreimbursed out-of-pocket expenses, like mileage or supplies, are deductible.
-
-**Do I need a receipt for every small volunteer expense?**
-
-For $250 or more, you need written acknowledgment from the organization. Below that, you still need reliable records, such as a mileage log, receipts, or bank statements. Track it when it happens.
-
-**What's the mileage rate for driving to volunteer activities?**
-
-The standard charitable mileage rate is 14 cents per mile, set by statute rather than adjusted for inflation like the business rate. You can deduct actual gas and oil costs instead. Either way, keep a log of dates and destinations.
-
-**Is it worth tracking volunteer expenses if I usually take the standard deduction?**
-
-Often yes. A larger gift, a medical expense, or an income change can make itemizing worthwhile. Keeping records costs almost nothing and preserves the option.
-
-If you volunteer, serve on a board, or run a farm or professional service business and aren't sure what qualifies, [get in touch with our team](/contact) before filing season gets busy. A short conversation now can save a missed deduction later.
+If you volunteer, serve on a board, or run a farm or professional service business and aren't sure what qualifies, [book a volunteer expense review with our team](/contact) before filing season gets busy. Our firm is happy to help you sort it out.
