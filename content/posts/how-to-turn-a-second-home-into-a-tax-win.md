@@ -15,6 +15,7 @@ secondary_keywords: ["second home vs investment property", "renting out a second
 canonical_url: https://trucountcpa.com/resources/how-to-turn-a-second-home-into-a-tax-win
 schema_markup: "FAQPage"
 answer_block: "Under IRS rules, a second home's tax treatment hinges on personal-use days versus rental days. Rent it 14 days or fewer and the rental income isn't reported, but rental expenses aren't deductible. Beyond that, it is either a dwelling used as a home with limited deductions or a rental property that may produce deductible losses, depending on your personal use."
+faq_block: [{"question":"What is the IRS 14-day rule for a second home?","answer":"If you rent your second home for 14 days or fewer during the tax year, you generally don't report the rental income. In exchange, you can't deduct rental-related expenses for that year, since the IRS treats the property as personal use. IRS Publication 527 has the current details."},{"question":"Can I deduct a loss on a second home I rent out?","answer":"Only if the property qualifies as a rental under IRS rules, meaning personal use stays at or below the IRS threshold. If personal use goes above it, rental deductions are limited to rental income and no loss is allowed. Passive activity rules can also limit losses on a rental."},{"question":"Is a second home the same as an investment property for tax purposes?","answer":"No. A second home with higher personal use is treated as a dwelling used as a home, with limited rental deductions. A property with minimal personal use is treated as a rental, which brings depreciation and possible losses, subject to passive activity limits. Our firm can help you sort out which applies."},{"question":"Do I need to report rental income if I only rent my cabin out occasionally?","answer":"If total rental days for the year are 14 or fewer, the income is generally exempt from reporting under the 14-day rule. Once you rent more than 14 days, rental income becomes reportable, and your deductions depend on how many days you personally used the property."},{"question":"How do personal-use days affect my second home deductions?","answer":"Personal-use days decide which category your property falls into. Higher personal use limits rental deductions to rental income. Lower personal use may let the property be treated as a rental, where expenses can exceed income. Keeping a clear calendar of personal and rental days supports your return."},{"question":"What records should I keep for a second home I rent out?","answer":"Keep a calendar or booking log that separates personal stays from paid rentals, along with records of rental income and expenses. Expenses are generally divided by days of use, so good day-count records matter. Our firm can help you set up a simple tracking system."}]
 ---
 
 *By TruCount CPA  PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
@@ -95,3 +96,24 @@ No. A second home you use personally more than 14 days a year (or more than 10% 
 If total rental days for the year are 14 or fewer, no, that income is exempt from reporting under the 14-day rule. Once you cross 15 rental days, all rental income becomes reportable, and your deductions depend on how many days you personally used the property that same year.
 
 Weighing a lake property, a hunting cabin, or a place in the Hills? [Reach out to our team](/contact) and we'll walk through your use plans with you before you buy.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What is the IRS 14-day rule for a second home?**
+A: If you rent your second home for 14 days or fewer during the tax year, you generally don't report the rental income. In exchange, you can't deduct rental-related expenses for that year, since the IRS treats the property as personal use. IRS Publication 527 has the current details.
+
+**Q: Can I deduct a loss on a second home I rent out?**
+A: Only if the property qualifies as a rental under IRS rules, meaning personal use stays at or below the IRS threshold. If personal use goes above it, rental deductions are limited to rental income and no loss is allowed. Passive activity rules can also limit losses on a rental.
+
+**Q: Is a second home the same as an investment property for tax purposes?**
+A: No. A second home with higher personal use is treated as a dwelling used as a home, with limited rental deductions. A property with minimal personal use is treated as a rental, which brings depreciation and possible losses, subject to passive activity limits. Our firm can help you sort out which applies.
+
+**Q: Do I need to report rental income if I only rent my cabin out occasionally?**
+A: If total rental days for the year are 14 or fewer, the income is generally exempt from reporting under the 14-day rule. Once you rent more than 14 days, rental income becomes reportable, and your deductions depend on how many days you personally used the property.
+
+**Q: How do personal-use days affect my second home deductions?**
+A: Personal-use days decide which category your property falls into. Higher personal use limits rental deductions to rental income. Lower personal use may let the property be treated as a rental, where expenses can exceed income. Keeping a clear calendar of personal and rental days supports your return.
+
+**Q: What records should I keep for a second home I rent out?**
+A: Keep a calendar or booking log that separates personal stays from paid rentals, along with records of rental income and expenses. Expenses are generally divided by days of use, so good day-count records matter. Our firm can help you set up a simple tracking system.
