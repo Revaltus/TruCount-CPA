@@ -47,7 +47,7 @@ Consider a hypothetical farmer who drives a pickup heavily for field work. Lease
 
 ## How Section 179 tips the scales for business vehicles
 
-This is where the decision gets interesting for service-based businesses and agribusiness operations. If you buy a vehicle and use it primarily for business, you may be able to deduct part of the purchase price in the year you place it in service under Section 179, rather than depreciating it over several years. Eligibility depends on your business-use level and current IRS rules.
+This is where the decision gets interesting for service-based businesses and agribusiness operations. If you buy a vehicle and use it primarily for business, you may be able to deduct part of the purchase price in the year you place it in service under Section 179, rather than depreciating it over several years. Eligibility depends on your business-use level and current IRS rules. Federal tax legislation passed in 2025 raised the overall Section 179 limits and restored 100% bonus depreciation for qualifying property acquired after January 19, 2025, though vehicle-specific caps still apply.
 
 Heavier vehicles, such as many pickups and cargo vans, may be treated differently than passenger cars. The limits change from year to year and depend on vehicle weight class and business use, so it's wise to check current figures in [IRS Publication 946](https://www.irs.gov/publications/p946) before finalizing a purchase. Lease payments, by contrast, are generally deducted as an ordinary business expense over the lease term, with no upfront depreciation.
 
