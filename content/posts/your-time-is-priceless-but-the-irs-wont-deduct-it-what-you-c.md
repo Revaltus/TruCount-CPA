@@ -15,6 +15,7 @@ secondary_keywords: ["volunteer expenses tax deductible", "charitable mileage de
 canonical_url: https://trucountcpa.com/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 schema_markup: "FAQPage"
 answer_block: "The IRS does not allow a deduction for the value of your time or labor when volunteering, but unreimbursed out-of-pocket costs, such as charitable mileage, supplies, required uniforms, and some travel expenses, may be deductible when you volunteer for a qualified organization and keep proper records."
+faq_block: [{"question":"Can I deduct the value of professional services I donate to a nonprofit?","answer":"No. The IRS does not allow a deduction for the value of your time or services, no matter your skill level or usual rate. Unreimbursed out-of-pocket expenses connected to the volunteer work, such as mileage or supplies, may be deductible. Our firm can help you sort out which apply."},{"question":"Does the organization I volunteer for have to qualify?","answer":"Yes. Generally the organization must be a qualified charity, such as a 501(c)(3). Political campaigns, for-profit businesses, and informal groups without exempt status typically don't produce a deduction. The IRS Charities and Nonprofits resource lets you check status before you start tracking expenses."},{"question":"What volunteer expenses may be deductible?","answer":"Commonly overlooked items include mileage driven for the charity, supplies you buy and donate, required uniforms not suited for everyday wear, and some travel away from home. They must be unreimbursed and tied directly to the volunteer work. Lost wages and the value of your time never qualify."},{"question":"How does charitable mileage work?","answer":"You may deduct actual gas and oil costs or use the standard charitable mileage rate published by the IRS. That rate differs from the business mileage rate and can change, so check IRS.gov for the current figure. Either way, keep a log of dates, destinations, purpose, and miles."},{"question":"What records do I need for volunteer expenses?","answer":"Larger contributions require a written acknowledgment from the organization, and IRS Publication 526 explains the current thresholds. For smaller expenses, keep mileage logs, receipts, and bank or credit card statements. Recording details at the time of the expense makes filing much easier."},{"question":"Is it worth tracking volunteer expenses if I usually take the standard deduction?","answer":"Often, yes. Charitable expenses add to other itemized items, and a larger gift, a medical expense, or an income change can alter which approach works best. Recent changes to charitable giving rules are another reason to review your situation each year with our firm."},{"question":"How are donations made through a farm or business treated?","answer":"It depends on the facts. Donating grain directly, selling it and giving cash, or sponsoring an event as a marketing expense can each be handled differently. Our firm can review your entity structure and plans before you give so the treatment is clear at filing time."}]
 ---
 
 *By TruCount CPA  PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
@@ -66,3 +67,27 @@ That's why it helps to have our firm review the gift, in light of your entity st
 Individual filers can sort this out during [personal income tax preparation](/what-we-do/personal-income-tax) with our firm.
 
 If you volunteer, serve on a board, or run a farm or professional service business and aren't sure what qualifies, [book a volunteer expense review with our team](/contact) before filing season gets busy. Our firm is happy to help you sort it out.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct the value of professional services I donate to a nonprofit?**
+A: No. The IRS does not allow a deduction for the value of your time or services, no matter your skill level or usual rate. Unreimbursed out-of-pocket expenses connected to the volunteer work, such as mileage or supplies, may be deductible. Our firm can help you sort out which apply.
+
+**Q: Does the organization I volunteer for have to qualify?**
+A: Yes. Generally the organization must be a qualified charity, such as a 501(c)(3). Political campaigns, for-profit businesses, and informal groups without exempt status typically don't produce a deduction. The IRS Charities and Nonprofits resource lets you check status before you start tracking expenses.
+
+**Q: What volunteer expenses may be deductible?**
+A: Commonly overlooked items include mileage driven for the charity, supplies you buy and donate, required uniforms not suited for everyday wear, and some travel away from home. They must be unreimbursed and tied directly to the volunteer work. Lost wages and the value of your time never qualify.
+
+**Q: How does charitable mileage work?**
+A: You may deduct actual gas and oil costs or use the standard charitable mileage rate published by the IRS. That rate differs from the business mileage rate and can change, so check IRS.gov for the current figure. Either way, keep a log of dates, destinations, purpose, and miles.
+
+**Q: What records do I need for volunteer expenses?**
+A: Larger contributions require a written acknowledgment from the organization, and IRS Publication 526 explains the current thresholds. For smaller expenses, keep mileage logs, receipts, and bank or credit card statements. Recording details at the time of the expense makes filing much easier.
+
+**Q: Is it worth tracking volunteer expenses if I usually take the standard deduction?**
+A: Often, yes. Charitable expenses add to other itemized items, and a larger gift, a medical expense, or an income change can alter which approach works best. Recent changes to charitable giving rules are another reason to review your situation each year with our firm.
+
+**Q: How are donations made through a farm or business treated?**
+A: It depends on the facts. Donating grain directly, selling it and giving cash, or sponsoring an event as a marketing expense can each be handled differently. Our firm can review your entity structure and plans before you give so the treatment is clear at filing time.
