@@ -238,6 +238,11 @@ Insights live in `content/posts/`. Each post is a single Markdown file.
 
 A working sample post is in `samples/posts/` you can copy and edit.
 
+**Post dates.** A post whose `date` is in the future stays hidden everywhere
+(index, post page, sitemap, feed) until the site rebuilds on or after that
+date, using New York time. The platform rebuilds sites daily, so a scheduled
+post appears the morning of its date. A backdated `date` publishes immediately.
+
 ---
 
 ## Adding a downloadable resource (PDF, checklist, etc.)

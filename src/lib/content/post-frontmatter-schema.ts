@@ -18,7 +18,12 @@ export const PostFrontmatterSchema = z
     // requirement here took down every page that touches listPostsMeta
     // (feed.xml prerender fails → whole build exits).
     date: z.preprocess(
-      (v) => (v instanceof Date ? v.toISOString().slice(0, 10) : v),
+      // Anything else (a bare `date:` line parses as null, numbers, lists) maps to
+      // undefined → '' so the post stays live instead of being dropped.
+      (v) =>
+        v instanceof Date
+          ? Number.isNaN(v.getTime()) ? undefined : v.toISOString().slice(0, 10)
+          : typeof v === 'string' ? v.trim() : undefined,
       z.string().default('')
     ),
     author: z.string().optional(),
