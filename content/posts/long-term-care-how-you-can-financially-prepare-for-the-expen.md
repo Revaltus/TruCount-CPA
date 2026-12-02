@@ -15,6 +15,7 @@ secondary_keywords: ["long-term care insurance vs self-funding", "veterans aid a
 canonical_url: https://trucountcpa.com/resources/long-term-care-how-you-can-financially-prepare-for-the-expen
 schema_markup: "FAQPage"
 answer_block: "Long-term care planning costs are best managed years in advance through a combination of long-term care insurance purchased while you're still insurable, the VA Aid and Attendance benefit for eligible veterans, and dedicated personal savings, since local nursing home care in South Dakota can run $8,000 to $10,000 a month."
+faq_block: [{"question":"How much does long-term care cost in South Dakota?","answer":"Costs vary widely by facility, level of care, and location, and they change from year to year. Assisted living and nursing home care are priced differently, and neither is small. The best approach is to request current quotes from facilities near you, then build your plan around local figures rather than national averages."},{"question":"Does Medicare pay for long-term care?","answer":"Medicare generally covers limited skilled care after a qualifying hospital stay, not ongoing custodial care like help with bathing or dressing. Medicaid can help some families, but it has asset and income rules. Because programs change, confirm current details with the agency directly and talk with our firm about how it fits your overall plan."},{"question":"Is long-term care insurance worth considering?","answer":"It can be a useful part of a plan, especially when you apply while you are healthy, since coverage and pricing depend on age and health at application. Premiums can change over time, and some people prefer hybrid policies or self-funding. Our firm can help you compare how each option fits your retirement and business picture."},{"question":"Can veterans get help paying for long-term care?","answer":"Wartime veterans and surviving spouses who need help with daily activities may qualify for VA Aid and Attendance, an added benefit connected to a VA pension. Eligibility depends on service, medical need, and financial criteria, and applications take time. Start early and check current requirements directly with the VA."},{"question":"Are long-term care expenses tax deductible?","answer":"Some long-term care costs and qualified insurance premiums may be deductible as medical expenses, subject to IRS thresholds and limits that are updated regularly. IRS Publication 502 explains what counts. Keeping organized records throughout the year makes it easier to claim what you are entitled to. Our firm can help you review your situation."},{"question":"How does long-term care affect a farm or family business?","answer":"Land and equipment are often tied up in the operation, so a care event can put pressure on cash flow and ownership plans. Setting aside funds outside the business, and coordinating care planning with succession and retirement planning, can protect the operation and the people who depend on it."},{"question":"When should we start planning for long-term care?","answer":"Earlier is generally easier. Starting well before care is needed keeps more options open, including insurance, benefits, and savings strategies. A good first step is a conversation about your goals, your family, and your business or farm, so the plan reflects what matters most to you."},{"question":"How can our firm help with long-term care planning?","answer":"Our team can help you organize records, look at how care costs may affect your tax picture, and coordinate funding choices with your retirement and succession plans. We work alongside your attorney, insurance agent, and financial professionals, and we offer year-round tax and business advice so your plan stays current."}]
 ---
 
 *By TruCount CPA  PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
@@ -82,3 +83,30 @@ Wartime veterans and surviving spouses who need help with daily activities may q
 Some can be, once they exceed 7.5% of adjusted gross income, and certain LTC premiums are deductible up to IRS limits. Good records throughout the year make claiming them much easier.
 
 If you're figuring out how long-term care fits into your retirement or farm succession plan, we'd rather help you build it now than react to a crisis later. [Reach out through our contact page](/contact) and let's talk through the funding mix that makes sense for you.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How much does long-term care cost in South Dakota?**
+A: Costs vary widely by facility, level of care, and location, and they change from year to year. Assisted living and nursing home care are priced differently, and neither is small. The best approach is to request current quotes from facilities near you, then build your plan around local figures rather than national averages.
+
+**Q: Does Medicare pay for long-term care?**
+A: Medicare generally covers limited skilled care after a qualifying hospital stay, not ongoing custodial care like help with bathing or dressing. Medicaid can help some families, but it has asset and income rules. Because programs change, confirm current details with the agency directly and talk with our firm about how it fits your overall plan.
+
+**Q: Is long-term care insurance worth considering?**
+A: It can be a useful part of a plan, especially when you apply while you are healthy, since coverage and pricing depend on age and health at application. Premiums can change over time, and some people prefer hybrid policies or self-funding. Our firm can help you compare how each option fits your retirement and business picture.
+
+**Q: Can veterans get help paying for long-term care?**
+A: Wartime veterans and surviving spouses who need help with daily activities may qualify for VA Aid and Attendance, an added benefit connected to a VA pension. Eligibility depends on service, medical need, and financial criteria, and applications take time. Start early and check current requirements directly with the VA.
+
+**Q: Are long-term care expenses tax deductible?**
+A: Some long-term care costs and qualified insurance premiums may be deductible as medical expenses, subject to IRS thresholds and limits that are updated regularly. IRS Publication 502 explains what counts. Keeping organized records throughout the year makes it easier to claim what you are entitled to. Our firm can help you review your situation.
+
+**Q: How does long-term care affect a farm or family business?**
+A: Land and equipment are often tied up in the operation, so a care event can put pressure on cash flow and ownership plans. Setting aside funds outside the business, and coordinating care planning with succession and retirement planning, can protect the operation and the people who depend on it.
+
+**Q: When should we start planning for long-term care?**
+A: Earlier is generally easier. Starting well before care is needed keeps more options open, including insurance, benefits, and savings strategies. A good first step is a conversation about your goals, your family, and your business or farm, so the plan reflects what matters most to you.
+
+**Q: How can our firm help with long-term care planning?**
+A: Our team can help you organize records, look at how care costs may affect your tax picture, and coordinate funding choices with your retirement and succession plans. We work alongside your attorney, insurance agent, and financial professionals, and we offer year-round tax and business advice so your plan stays current.
