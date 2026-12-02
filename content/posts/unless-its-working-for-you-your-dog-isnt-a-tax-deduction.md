@@ -15,6 +15,7 @@ secondary_keywords: ["service animal tax deduction", "guard dog business expense
 canonical_url: https://trucountcpa.com/resources/unless-its-working-for-you-your-dog-isnt-a-tax-deduction
 schema_markup: "FAQPage"
 answer_block: "A dog care tax deduction generally only applies to service animals performing documented medical tasks, or to dogs with a genuine, documented business function like guarding a shop or working livestock. Ordinary household pets, even ones that live at a business or provide emotional comfort, don't meet the IRS standards under Publications 502 and 535."
+faq_block: [{"question":"Can I deduct my dog's food and vet bills if he just keeps mice out of my shop?","answer":"General pest control by a dog that otherwise lives as a household pet usually doesn't meet the ordinary-and-necessary standard described in IRS Publication 535. If the dog has a documented, primary working role on your business property, with consistent records showing that use, the costs have a much stronger case. Our firm can help you review it."},{"question":"Does a therapy dog qualify for the same deduction as a service dog?","answer":"Not automatically. IRS Publication 502 addresses dogs trained to perform specific tasks for a person with a physical disability, such as a guide dog. Emotional support alone, without task-specific training tied to a medical condition, typically doesn't meet that standard. Our team can help you evaluate your situation."},{"question":"Are service dog expenses deductible?","answer":"They can be. Publication 502 lets you include the cost of buying, training, and maintaining a service animal as a medical expense when it assists someone with a qualifying disability. Medical expenses are only deductible above an IRS threshold tied to adjusted gross income, and you must itemize deductions."},{"question":"Can a guard dog be a business expense?","answer":"Possibly. A guard dog kept primarily at the business to protect equipment, inventory, or feed, with a documented security reason such as prior theft or an insurance requirement, can support deductions for food, veterinary care, and training. A household pet that simply lives at the shop generally does not qualify."},{"question":"I run cattle and use a livestock guardian dog. What records should I keep?","answer":"Keep receipts for food, veterinary care, and training, along with notes or photos showing the dog's working role and where it is primarily kept. That documentation helps distinguish a working farm dog from a family pet if the IRS ever asks questions. Our firm can help you set up a simple recordkeeping routine."},{"question":"Can a breeding operation deduct dog-related expenses?","answer":"It may, if the activity is run as a genuine trade or business with a separate bank account, sales records, and a real profit motive, rather than as a hobby. The IRS looks closely at hobby versus business activity, so our firm can help you review your facts before you claim deductions."}]
 ---
 
 *By TruCount CPA  PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
@@ -70,3 +71,24 @@ The IRS looks for consistency between how you describe the dog and how it actual
 If you're not sure whether your farm dog, guard dog, or service animal situation qualifies, our team is happy to talk it through. [Schedule a review of your dog-related deductions](/contact) and our firm will look at your specific situation before filing season arrives.
 
 *This article is general information based on IRS guidance and isn't tax advice for your situation. Rules change, so please confirm current requirements with our firm before filing.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct my dog's food and vet bills if he just keeps mice out of my shop?**
+A: General pest control by a dog that otherwise lives as a household pet usually doesn't meet the ordinary-and-necessary standard described in IRS Publication 535. If the dog has a documented, primary working role on your business property, with consistent records showing that use, the costs have a much stronger case. Our firm can help you review it.
+
+**Q: Does a therapy dog qualify for the same deduction as a service dog?**
+A: Not automatically. IRS Publication 502 addresses dogs trained to perform specific tasks for a person with a physical disability, such as a guide dog. Emotional support alone, without task-specific training tied to a medical condition, typically doesn't meet that standard. Our team can help you evaluate your situation.
+
+**Q: Are service dog expenses deductible?**
+A: They can be. Publication 502 lets you include the cost of buying, training, and maintaining a service animal as a medical expense when it assists someone with a qualifying disability. Medical expenses are only deductible above an IRS threshold tied to adjusted gross income, and you must itemize deductions.
+
+**Q: Can a guard dog be a business expense?**
+A: Possibly. A guard dog kept primarily at the business to protect equipment, inventory, or feed, with a documented security reason such as prior theft or an insurance requirement, can support deductions for food, veterinary care, and training. A household pet that simply lives at the shop generally does not qualify.
+
+**Q: I run cattle and use a livestock guardian dog. What records should I keep?**
+A: Keep receipts for food, veterinary care, and training, along with notes or photos showing the dog's working role and where it is primarily kept. That documentation helps distinguish a working farm dog from a family pet if the IRS ever asks questions. Our firm can help you set up a simple recordkeeping routine.
+
+**Q: Can a breeding operation deduct dog-related expenses?**
+A: It may, if the activity is run as a genuine trade or business with a separate bank account, sales records, and a real profit motive, rather than as a hobby. The IRS looks closely at hobby versus business activity, so our firm can help you review your facts before you claim deductions.
