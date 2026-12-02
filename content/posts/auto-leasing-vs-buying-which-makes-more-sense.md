@@ -15,6 +15,7 @@ secondary_keywords: ["car leasing tax deductions", "Section 179 vehicle deductio
 canonical_url: https://trucountcpa.com/resources/auto-leasing-vs-buying-which-makes-more-sense
 schema_markup: "FAQPage"
 answer_block: "Buying often fits drivers who put lots of miles on a vehicle, keep it for many years, or use it heavily for business, since business use may qualify for Section 179 depreciation. Leasing often fits drivers with predictable, lower mileage who want a newer vehicle every few years and a smaller monthly payment. Your CPA can help you confirm current IRS rules for your situation."
+faq_block: [{"question":"Is it better to lease or buy a car for tax purposes?","answer":"It depends on how the vehicle is used. For vehicles used primarily for business, buying may open the door to Section 179 depreciation under rules in IRS Publication 946. For mostly personal use, tax treatment matters less, and cash flow, driving habits, and how long you keep vehicles tend to guide the choice. Confirm current rules with your CPA."},{"question":"Can I deduct lease payments on a business vehicle?","answer":"Lease payments on a vehicle used for business are generally deductible as an ordinary business expense, adjusted for the business-use portion and spread across the lease term instead of taken upfront. Personal use is not deductible, so good mileage records help. Your CPA can confirm how current IRS rules apply to you."},{"question":"How does Section 179 work for a farm truck or work vehicle?","answer":"Section 179 may let a business deduct part of a qualifying vehicle's cost in the year it is placed in service rather than over several years. Heavier vehicles are often treated differently than passenger cars. Limits change annually and depend on business use, so review IRS Publication 946 and your situation with a CPA before buying."},{"question":"Should I buy out my lease at the end of the term?","answer":"A buyout can make sense when the residual value in your lease contract is lower than the vehicle's current market value. Otherwise, returning it or choosing another vehicle may fit better. Reviewing the numbers with your CPA before the lease ends gives you more options and time to plan."},{"question":"How do driving habits affect the lease versus buy decision?","answer":"Leases usually include mileage limits set by the contract, so predictable, lower mileage tends to suit leasing. Heavy or unpredictable driving, such as field work or service routes, often fits buying better because there are no mileage caps. Wear and tear expectations also matter, since leases may charge for excess wear."},{"question":"How should a farm or agribusiness think about vehicle purchase timing?","answer":"Timing can influence which tax year a deduction falls in, so many agribusiness owners review vehicle plans before harvest rather than after. Discussing purchase timing with your CPA early lets you weigh cash flow, depreciation options, and current IRS rules together before committing."},{"question":"Can TruCount CPA PC help me compare leasing and buying?","answer":"Yes. Our Brookings, SD team helps individuals, farmers, agribusiness operators, and professional service businesses look at cash flow, tax considerations, and long-term plans together. Our bundled services include year-round tax planning for a fixed monthly fee, so vehicle questions can be part of an ongoing conversation."}]
 ---
 
 *By TruCount CPA  PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
@@ -77,3 +78,27 @@ It helps to plan for the finish line from the start. At the end of a loan, you h
 For business vehicles, this end-of-term decision can also affect your depreciation schedule and possible Section 179 recapture if business use drops. Having someone follow your books year-round makes these details easier to catch, which is why our team bundles bookkeeping, payroll, and tax planning into one fixed monthly fee, so there are no billing surprises when questions come up. You can see how that works on our [pricing calculator](/pricing-calculator).
 
 If you're weighing a vehicle purchase for your farm, service business, or family, and want the numbers run against your actual tax situation instead of a dealership's payment calculator, [reach out to our team](/contact) and we'll walk through it together.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is it better to lease or buy a car for tax purposes?**
+A: It depends on how the vehicle is used. For vehicles used primarily for business, buying may open the door to Section 179 depreciation under rules in IRS Publication 946. For mostly personal use, tax treatment matters less, and cash flow, driving habits, and how long you keep vehicles tend to guide the choice. Confirm current rules with your CPA.
+
+**Q: Can I deduct lease payments on a business vehicle?**
+A: Lease payments on a vehicle used for business are generally deductible as an ordinary business expense, adjusted for the business-use portion and spread across the lease term instead of taken upfront. Personal use is not deductible, so good mileage records help. Your CPA can confirm how current IRS rules apply to you.
+
+**Q: How does Section 179 work for a farm truck or work vehicle?**
+A: Section 179 may let a business deduct part of a qualifying vehicle's cost in the year it is placed in service rather than over several years. Heavier vehicles are often treated differently than passenger cars. Limits change annually and depend on business use, so review IRS Publication 946 and your situation with a CPA before buying.
+
+**Q: Should I buy out my lease at the end of the term?**
+A: A buyout can make sense when the residual value in your lease contract is lower than the vehicle's current market value. Otherwise, returning it or choosing another vehicle may fit better. Reviewing the numbers with your CPA before the lease ends gives you more options and time to plan.
+
+**Q: How do driving habits affect the lease versus buy decision?**
+A: Leases usually include mileage limits set by the contract, so predictable, lower mileage tends to suit leasing. Heavy or unpredictable driving, such as field work or service routes, often fits buying better because there are no mileage caps. Wear and tear expectations also matter, since leases may charge for excess wear.
+
+**Q: How should a farm or agribusiness think about vehicle purchase timing?**
+A: Timing can influence which tax year a deduction falls in, so many agribusiness owners review vehicle plans before harvest rather than after. Discussing purchase timing with your CPA early lets you weigh cash flow, depreciation options, and current IRS rules together before committing.
+
+**Q: Can TruCount CPA PC help me compare leasing and buying?**
+A: Yes. Our Brookings, SD team helps individuals, farmers, agribusiness operators, and professional service businesses look at cash flow, tax considerations, and long-term plans together. Our bundled services include year-round tax planning for a fixed monthly fee, so vehicle questions can be part of an ongoing conversation.
