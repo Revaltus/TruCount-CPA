@@ -34,7 +34,7 @@ The confusion starts because a dog does *something* useful, like barking at the 
 
 [IRS Publication 502](https://www.irs.gov/publications/p502) allows the cost of buying, training, and maintaining a guide dog or other service animal as a medical expense if the dog assists someone with a visual, hearing, or other physical disability. That includes food, grooming, and veterinary care.
 
-The catch is the same one that applies to every medical deduction: medical expenses are only deductible to the extent they exceed an IRS threshold tied to your adjusted gross income, and you have to itemize. That's a big reason [tax-advantaged planning matters](/resources/why-tax-advantaged-planning-is-the-real-defense-against-medi) when medical costs are in the picture. A service dog alone may not get you there, but if you're already itemizing, those expenses belong in the math. This is a service animal tax deduction, not a therapy dog deduction, and it's one more reason to [plan before year-end](/resources/the-biggest-tax-mistake-wealthy-individuals-make-waiting-unt).
+The catch is the same one that applies to every medical deduction: medical expenses are only deductible to the extent they exceed an IRS threshold tied to your adjusted gross income, and you have to itemize. That's a big reason tax-advantaged planning matters when medical costs are in the picture. A service dog alone may not get you there, but if you're already itemizing, those expenses belong in the math. This is a service animal tax deduction, not a therapy dog deduction, and it's one more reason to plan before year-end.
 
 ## Therapy dogs and the fine print the IRS cares about
 
