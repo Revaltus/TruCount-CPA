@@ -46,8 +46,6 @@ Risk tolerance isn't fixed. A farmer early in taking over an operation may be co
 
 We don't pick your stocks or manage your brokerage account. What we do is model what a rebalance actually costs in taxes before you execute it, coordinate that timing with your farm or business income, and flag ag-specific tools, like [R&D tax credits for farmers](/what-we-do/advisory-services/r-and-d-tax-credits), that may be worth reviewing in a year when you're realizing a gain. That's the CFO-level insight bundled into a fixed monthly fee: someone watching the whole balance sheet, not just the return filed last April, through a secure online platform with real-time numbers.
 
-## Common Questions
-
 *This article is general information, not personalized investment, tax, or legal advice. Rules change, so confirm current details at irs.gov and with our firm before acting.*
 
 If your investment accounts haven't been rebalanced since the last time you thought about it, that's worth a conversation before your next tax filing, not after. [Schedule a rebalancing tax review](/contact) and our team will walk through how a rebalance may fit with your farm or business tax picture.
