@@ -15,6 +15,7 @@ secondary_keywords: ["business owner burnout", "entrepreneur mental health", "wo
 canonical_url: https://trucountcpa.com/resources/burnout-isnt-a-business-strategy-self-care-should-be-part-of
 schema_markup: "FAQPage"
 answer_block: "Self-care for business owners is a financial safeguard because fatigue makes it harder to stay on top of deadlines and tax opportunities, such as the R&D credit or excess fertility deduction for farmers. Protecting your rest and handing off repetitive financial tasks to a team like ours preserves the clear thinking that keeps a business growing."
+faq_block: [{"question":"Is self-care really a financial issue, or just a personal one?","answer":"It's both. When you're rested, it's easier to keep up with deadlines, review tax opportunities early, and make steady spending decisions. Protecting your energy supports your family and your business, and handing off repetitive financial tasks to our firm is one practical way to do it."},{"question":"Can outsourcing bookkeeping help reduce burnout?","answer":"For many owners, yes. When our team handles transaction classification, reconciliation, and payroll through a secure online platform, you get hours back each week and one less recurring worry, without hiring in-house staff. You still see your numbers in real time whenever you want them."},{"question":"What is the R&D credit for farmers?","answer":"The research and development credit may be available to farmers who work to improve seed varieties, irrigation methods, or precision agriculture practices. Eligibility depends on your specific facts and current IRS rules, so our firm can walk through your situation with you and help you decide whether it's worth pursuing."},{"question":"What is the excess fertility deduction?","answer":"It's a tax planning topic for farmland purchases where soil fertility is above average. A portion of the purchase price may be treated separately from the land, depending on the facts and supporting documentation. Our firm can review whether it may apply to you, ideally before a purchase or well ahead of tax season."},{"question":"How does a fixed monthly fee help owners feel less stressed?","answer":"Bundled services for one fixed monthly fee mean you know what to expect each month, with no billing surprises. That predictability makes budgeting simpler and removes a common source of worry. Our firm combines bookkeeping, payroll, tax planning, and advisory insight into one relationship."},{"question":"What does CFO-level insight mean for a farm or service business?","answer":"It means more than clean books. Our team looks at your cash flow, budgets, and tax planning throughout the year so you can make decisions with confidence. You get that big-picture guidance without the cost of a full-time finance executive on staff."},{"question":"What habits can help business owners protect their energy?","answer":"Block time on your calendar for financial review, set a regular stop time for checking email and the books, and hand off tasks that don't need your judgment. These small routines keep your focus on bigger decisions, like growth, staffing, and long-term planning."},{"question":"How can I find out what outsourced accounting would cost?","answer":"Our pricing calculator gives you an estimate in a couple of minutes, and you can reach out to our team any time to talk through your needs. Bundled services at a fixed monthly fee make it easier to plan ahead. Final pricing depends on your business."}]
 ---
 
 *By TruCount CPA  PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
@@ -79,3 +80,30 @@ It's both, but the financial side is easy to overlook. Fatigue and chronic stres
 Yes, for most owners it's one of the fastest changes available. Handing off transaction classification, reconciliation, and payroll to a firm working from a secure online platform frees hours each week and removes a source of chronic low-grade stress, without requiring you to hire in-house staff.
 
 If running your farm or service business is starting to feel like it's running you, [get in touch](/contact) and let's talk about what taking some of that weight off your plate could actually look like.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is self-care really a financial issue, or just a personal one?**
+A: It's both. When you're rested, it's easier to keep up with deadlines, review tax opportunities early, and make steady spending decisions. Protecting your energy supports your family and your business, and handing off repetitive financial tasks to our firm is one practical way to do it.
+
+**Q: Can outsourcing bookkeeping help reduce burnout?**
+A: For many owners, yes. When our team handles transaction classification, reconciliation, and payroll through a secure online platform, you get hours back each week and one less recurring worry, without hiring in-house staff. You still see your numbers in real time whenever you want them.
+
+**Q: What is the R&D credit for farmers?**
+A: The research and development credit may be available to farmers who work to improve seed varieties, irrigation methods, or precision agriculture practices. Eligibility depends on your specific facts and current IRS rules, so our firm can walk through your situation with you and help you decide whether it's worth pursuing.
+
+**Q: What is the excess fertility deduction?**
+A: It's a tax planning topic for farmland purchases where soil fertility is above average. A portion of the purchase price may be treated separately from the land, depending on the facts and supporting documentation. Our firm can review whether it may apply to you, ideally before a purchase or well ahead of tax season.
+
+**Q: How does a fixed monthly fee help owners feel less stressed?**
+A: Bundled services for one fixed monthly fee mean you know what to expect each month, with no billing surprises. That predictability makes budgeting simpler and removes a common source of worry. Our firm combines bookkeeping, payroll, tax planning, and advisory insight into one relationship.
+
+**Q: What does CFO-level insight mean for a farm or service business?**
+A: It means more than clean books. Our team looks at your cash flow, budgets, and tax planning throughout the year so you can make decisions with confidence. You get that big-picture guidance without the cost of a full-time finance executive on staff.
+
+**Q: What habits can help business owners protect their energy?**
+A: Block time on your calendar for financial review, set a regular stop time for checking email and the books, and hand off tasks that don't need your judgment. These small routines keep your focus on bigger decisions, like growth, staffing, and long-term planning.
+
+**Q: How can I find out what outsourced accounting would cost?**
+A: Our pricing calculator gives you an estimate in a couple of minutes, and you can reach out to our team any time to talk through your needs. Bundled services at a fixed monthly fee make it easier to plan ahead. Final pricing depends on your business.
