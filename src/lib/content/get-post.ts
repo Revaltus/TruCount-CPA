@@ -6,6 +6,7 @@ import { PostFrontmatterSchema, type PostFrontmatter } from './post-frontmatter-
 import { stripGeneratorNotesFromBody } from './strip-generator-notes'
 import { getCategories } from './get-categories'
 import { resolvePostCategoryIds } from './categories'
+import { isPostLive } from './post-visibility'
 
 const POSTS_DIR = () => path.join(process.cwd(), 'content', 'posts')
 
@@ -24,19 +25,31 @@ export type PostMeta = {
 }
 
 /**
- * List all post slugs (filename minus `.md`) in content/posts/. Returns an
- * empty array — never throws — when the directory doesn't exist (fresh-clone
- * state, before any insights are unpacked).
+ * Every post filename slug (minus `.md`) in content/posts/, including
+ * future-dated posts. Returns an empty array — never throws — when the
+ * directory doesn't exist (fresh-clone state, before any insights are unpacked).
  */
-export async function listPostSlugs(): Promise<string[]> {
-  'use cache'
-  cacheLife('max')
+async function listPostFileSlugs(): Promise<string[]> {
   try {
     const entries = await fs.readdir(POSTS_DIR())
     return entries.filter((f) => f.endsWith('.md')).map((f) => f.slice(0, -3))
   } catch {
     return []
   }
+}
+
+/**
+ * List the slugs (filename minus `.md`) of live posts in content/posts/.
+ * Future-dated posts are excluded until a rebuild on or after their date
+ * (America/New_York). Returns an empty array — never throws — when the
+ * directory doesn't exist.
+ */
+export async function listPostSlugs(): Promise<string[]> {
+  'use cache'
+  cacheLife('max')
+  const slugs = await listPostFileSlugs()
+  const posts = await Promise.all(slugs.map((slug) => getPost(slug)))
+  return slugs.filter((_, i) => posts[i] !== null)
 }
 
 /**
@@ -47,6 +60,8 @@ export async function listPostSlugs(): Promise<string[]> {
  * cacheComponents' runtime prerender — see getPageMarkdown in get-page.ts
  * for the full rationale. Malformed frontmatter (Zod) still throws: that's a
  * genuine content bug, caught by `npm run validate` at CI time.
+ * A future-dated post also returns null (hidden until a rebuild on or after
+ * its date, America/New_York).
  */
 export async function getPost(slug: string): Promise<Post | null> {
   'use cache'
@@ -76,6 +91,7 @@ export async function getPost(slug: string): Promise<Post | null> {
     return null
   }
   const frontmatter = result.data
+  if (!isPostLive(frontmatter.date)) return null
   return {
     slug: frontmatter.slug || slug,
     frontmatter,
@@ -95,7 +111,7 @@ export async function getPost(slug: string): Promise<Post | null> {
 export async function listPostsMeta(): Promise<PostMeta[]> {
   'use cache'
   cacheLife('max')
-  const slugs = await listPostSlugs()
+  const slugs = await listPostFileSlugs()
   // Reuse getPost's resilient read: it returns null (and warns) for a post with
   // malformed YAML or an invalid frontmatter shape rather than throwing. One bad
   // deliverable must not take down /resources, feed.xml, or llms.txt — the pages
