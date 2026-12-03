@@ -36,7 +36,7 @@ Selling appreciated stock to bring your allocation back in line triggers a capit
 
 ## Concentrated equity in the business you run is its own imbalance
 
-If you own a professional service business, your largest asset probably doesn't trade on any exchange. Much of your equity may sit in one illiquid basket: your firm. A balanced approach means building outside assets deliberately and planning how a future sale gets taxed, since that's the biggest rebalancing event most owners will face. Our [service business exit and succession planning](/industries/professional-service-businesses/exit-planning) work structures the transition so the tax bill doesn't erase years of diversification.
+If you own a professional service business, your largest asset probably doesn't trade on any exchange. Much of your equity may sit in one illiquid basket: your firm. A balanced approach means building outside assets deliberately and planning how a future sale gets taxed, since that's the biggest rebalancing event most owners will face. Our [service business exit and succession planning](/who-we-serve/professional-service-businesses/) work structures the transition so the tax bill doesn't erase years of diversification.
 
 ## A rebalancing habit beats a rebalancing event
 
