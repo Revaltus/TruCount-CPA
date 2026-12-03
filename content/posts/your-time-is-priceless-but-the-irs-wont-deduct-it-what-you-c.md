@@ -62,7 +62,7 @@ Volunteer-related expenses are generally claimed on Schedule A, which means item
 
 Professional service owners and farm operators often serve on co-op boards, ag lender advisory committees, or industry nonprofit boards. When that work overlaps with the business, the rules get more nuanced. For example, a farmer who donates grain directly to a qualified charity may be treated differently than one who sells the grain and donates the cash. A business owner who sponsors a 4-H show may be making a business marketing expense rather than a charitable gift, with different documentation rules.
 
-That's why it helps to have our firm review the gift, in light of your entity structure, before you decide how to treat it. Our team handles these questions as part of [year-round tax planning](/what-we-do/outsourced-accounting/business-tax), because the treatment often depends on decisions made months before filing season.
+That's why it helps to have our firm review the gift, in light of your entity structure, before you decide how to treat it. Our team handles these questions as part of year-round tax planning, because the treatment often depends on decisions made months before filing season.
 
 Individual filers can sort this out during [personal income tax preparation](/what-we-do/personal-income-tax) with our firm.
 
