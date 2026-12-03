@@ -67,7 +67,7 @@ Set a hard stop for checking business email or the books each evening. The decis
 
 Hand off the tasks that don't require your judgment. Reconciling transactions doesn't need the owner. Deciding whether to expand acreage or how to plan for labor costs does.
 
-That's a financial decision, not a lifestyle one. If you're curious what handing off the books would cost, the [pricing calculator](/pricing-calculator) gives you a real number in a couple of minutes.
+That's a financial decision, not a lifestyle one. If you're curious what handing off the books would look like, reach out to our team. We'll talk through your needs and what a fixed monthly fee could cover.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
