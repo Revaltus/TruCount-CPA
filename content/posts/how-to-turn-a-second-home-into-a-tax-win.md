@@ -75,7 +75,7 @@ Expenses are split by day count, so your calendar matters as much as your record
 
 Set up a shared calendar or booking log that separates personal stays from paid rentals the day you close, not the week before you file. Tax rules and annual limits change, so it's always worth confirming current guidance on [IRS.gov](https://www.irs.gov) before you file.
 
-Our firm can help with day-count tracking and Schedule E preparation as part of our bundled tax and advisory services, for one fixed monthly fee so there are no billing surprises. See how it works on our [pricing calculator](/pricing-calculator).
+Our firm can help with day-count tracking and Schedule E preparation as part of our bundled tax and advisory services, for one fixed monthly fee so there are no billing surprises.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
