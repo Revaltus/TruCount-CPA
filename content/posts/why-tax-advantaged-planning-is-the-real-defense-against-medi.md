@@ -44,7 +44,7 @@ Timing is where planning helps. If your expenses are likely to land near the thr
 
 A strong approach runs both strategies together: steady HSA contributions through the year if you're eligible, a general reserve for what the HSA doesn't cover, and an annual look at whether grouping elective medical expenses into one tax year makes sense.
 
-For a farm operation, planning has a few more layers. Income can swing with weather and markets, which changes how the deduction threshold works from year to year. With multi-entity structures, medical expenses paid personally may be treated differently than business expenses. Year-round [tax planning and preparation](/what-we-do/outsourced-accounting/business-tax) from our firm keeps these details in view all year, so they're not left to one busy filing season.
+For a farm operation, planning has a few more layers. Income can swing with weather and markets, which changes how the deduction threshold works from year to year. With multi-entity structures, medical expenses paid personally may be treated differently than business expenses. Year-round tax planning and preparation from our firm keeps these details in view all year, so they're not left to one busy filing season.
 
 Professional service owners have their own considerations. In a single-owner practice, time away for a medical event can affect both cash flow and billable hours. Setting up the right accounts and a cash reserve ahead of time can ease that pressure, and our team is happy to help you think it through.
 
