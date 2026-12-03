@@ -64,7 +64,7 @@ Subscription creep survives because most owners don't see their numbers until mo
 
 With a secure online platform, transactions are categorized, reconciled, and visible in real time. A charge from a tool nobody uses can be flagged the month it happens, while there's still time to act.
 
-Bundling bookkeeping, payroll, and tax planning under one fixed monthly fee also means reviewing recurring expenses is part of the regular conversation, not an extra billable request. See what that could look like on our [pricing calculator](/pricing-calculator).
+Bundling bookkeeping, payroll, and tax planning under one fixed monthly fee also means reviewing recurring expenses is part of the regular conversation, not an extra billable request. 
 
 ## Personal subscriptions deserve the same discipline
 
