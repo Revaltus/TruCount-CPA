@@ -66,7 +66,7 @@ A few practical filters cut through the noise:
 - **Check employee card controls.** Individual spend limits and category reports save hours of reconciliation.
 - **Confirm business credit bureau reporting** if you're building business credit separately.
 
-Talk with our firm before you apply. A card that looks great on paper can create extra work if it doesn't sync with your accounting software. Our clients use a secure online platform where transactions, including reward redemptions, can be reviewed and categorized with real-time access. You can see how our bundled, fixed monthly fee support is priced with the [pricing calculator](/pricing-calculator).
+Talk with our firm before you apply. A card that looks great on paper can create extra work if it doesn't sync with your accounting software. Our clients use a secure online platform where transactions, including reward redemptions, can be reviewed and categorized with real-time access. 
 
 Want help organizing how card spending and rewards flow through your books? [Schedule a conversation with our team](/contact) and we'll walk through it together.
 
