@@ -75,7 +75,7 @@ Many service-based business owners lease a personal vehicle, then choose to buy 
 
 It helps to plan for the finish line from the start. At the end of a loan, you have a paid-off asset with resale or trade-in value. At the end of a lease, you have three options: hand back the keys, buy it out at the predetermined residual value, or lease again. Buying out a lease can sometimes make sense if the residual value is lower than the vehicle's market value, and it's worth reviewing with our firm before the lease ends.
 
-For business vehicles, this end-of-term decision can also affect your depreciation schedule and possible Section 179 recapture if business use drops. Having someone follow your books year-round makes these details easier to catch, which is why our team bundles bookkeeping, payroll, and tax planning into one fixed monthly fee, so there are no billing surprises when questions come up. You can see how that works on our [pricing calculator](/pricing-calculator).
+For business vehicles, this end-of-term decision can also affect your depreciation schedule and possible Section 179 recapture if business use drops. Having someone follow your books year-round makes these details easier to catch, which is why our team bundles bookkeeping, payroll, and tax planning into one fixed monthly fee, so there are no billing surprises when questions come up.
 
 If you're weighing a vehicle purchase for your farm, service business, or family, and want the numbers run against your actual tax situation instead of a dealership's payment calculator, [reach out to our team](/contact) and we'll walk through it together.
 
