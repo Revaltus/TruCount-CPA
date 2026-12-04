@@ -55,10 +55,6 @@ Staff Accountant
 photo: amber-hanson_kboni9.jpg
 Staff Accountant
 
-### Lexy Spilde
-photo: lexy-splide_gw8nwb.jpg
-Staff Accountant
-
 <!-- block: checklist-section | variant: with-image | image: fixed-fee-online-platform.jpg | alt: "Business owner reviewing accounts on a laptop through an online portal" | query: "business owner laptop online accounting portal" -->
 
 <!-- block: content-split | variant: image-left | image: brookings-community-award.jpg | alt: "Team members at a local Brookings community business event" | query: "community business event local team" -->
