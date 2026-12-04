@@ -70,12 +70,14 @@ Three "blocks" are **page-level**, set in frontmatter rather than as section ann
 | `resource-list` | Downloadable resources + newsletter CTA | — |
 | `service-cards` | Service offering cards (3-up by default) | `2-col`, `3-col`, `list`* |
 | `stats-bar` | Big-number metrics strip | `3-up`, `4-up` |
-| `team-grid` | Photo + bio member grid | `2-col`, `3-col`, `4-col`, `list`* |
+| `team-grid` | Photo + bio member grid | `2-col`, `3-col`, `4-col`, `list`*, `gallery`* |
 | `testimonials` | Quote + attribution carousel or grid | `carousel`, `grid`, `featured`* |
 
 \* **Layout variants** (template 2026.09.9; `layout: true` in `docs/design/blocks.json`):
 `list` = one item per row, media or icon left, text right (works with `theme: ink`);
 `featured` = the first quote as a full-width pull quote, the rest below;
+`gallery` (team-grid only, 2026.09.18) = compact whole-staff cards (photo, name,
+title; no bio), 2 / 3 / 4 columns — no site-wide preset;
 `<bg>-centered` = the banner's heading, text and button stacked and centred. They add
 `data-layout` to the section and are styled in `src/styles/block-layouts.css`. The same
 layouts can be set site-wide with `design.json` `layout` presets (see
@@ -550,7 +552,7 @@ The parser also accepts an inline dot-delimited single-line form for terser sour
 
 ## `team-grid`
 
-Team-member grid with photos, credentials, and bios.
+Team-member grid with photos, credentials, titles and bios.
 
 ```markdown
 <!-- block: team-grid | variant: 3-col -->
@@ -558,20 +560,69 @@ Team-member grid with photos, credentials, and bios.
 
 Optional intro paragraph here.
 
-### Jane Korbey
-_Managing Partner, CPA_
+### Jane Korbey, CPA
+photo: jane-korbey.jpg
+link: /about/jane-korbey
+Managing Partner
 
 Forty years of public accounting. Specializes in succession planning and complex partnerships.
 
-### Tom Lague
-_Partner, CPA, MST_
+### Tom Lague, CPA, MST
+Partner
 
 Tax strategy, multistate filings, and trust + estate work.
 ```
 
-Each member is `### Name`, optional `_Title in italics_`, and a bio paragraph. Photo
-filenames pair to members by order (`team-1.jpg`, `team-2.jpg`, etc.) when present in
-`public/content-assets/`.
+Each member starts with `### Name` or `### Name, Credentials` (split on the FIRST
+comma: `### Tom Lague, CPA, MST` → name `Tom Lague`, credentials `CPA, MST`). The lines
+under it, blank lines ignored:
+
+- `photo: <file>` (optional) — the member's photo, resolved like every content image
+  (a bare filename → `/content-assets/<file>`). Without one the card shows a 4:5 tile
+  with the name.
+- `link: <url>` (optional, 2026.09.18) — the member's bio page. Only a site path
+  (`/about/jane-korbey`; not `//host`) or an `http(s)://` URL is kept, optionally wrapped
+  in `<…>`; anything else (`javascript:`, `mailto:`, a relative `about/x`, a value with
+  spaces) is dropped. When kept, the photo and name become ONE link (Next `Link` for
+  site paths), with `itemProp="url"`; the title and bio stay outside it.
+- `photo:` and `link:` may appear in either order, anywhere among the member's lines;
+  they are never read as the title or bio. Put them right under the `###` line.
+- **Title heuristic.** Of the remaining lines: with two or more, the FIRST one is the job
+  title when it is under 60 characters and does not end in `.`, `!` or `?` (`**bold**`
+  markers are stripped); the rest join into the bio (inline markdown and links render).
+  With only ONE remaining line it is the bio, not a title — except in `gallery`, below.
+  Write the title as a plain line: `_italics_` are not stripped.
+
+Photos are named per member with `photo:`; there is no automatic `team-1.jpg` pairing.
+
+### `gallery` (2026.09.18)
+
+A compact grid of the whole staff for an About page whose cards link to child bio
+pages (`/about/jane-korbey` ← `content/pages/about--jane-korbey.md`): photo, name,
+credentials and title only, the bio is never rendered. 2 columns on phones, 3 from `sm`,
+4 from `lg`; photos keep the 4:5 crop and no-photo cards keep the name tile.
+
+```markdown
+<!-- block: team-grid | variant: gallery -->
+## Our people
+
+### Angela Parker, CPA
+photo: angela-parker.jpg
+link: /about/angela-parker
+Partner
+
+### Ben Ortiz
+link: /about/ben-ortiz
+Senior Associate
+```
+
+In `gallery` a member's lone line counts as the title when it passes the title test
+(under 60 characters, no terminal `.`/`!`/`?`); a sentence-like lone line is dropped as
+a bio. It is a layout variant (`data-layout="gallery"`) but has no site-wide preset, so
+the `team` preset never turns a section into a gallery. A template below 2026.09.18
+renders it as the default 3-column grid with bios. To list the bio pages in About's
+side-nav but not the header menu, mark them `sideNavOnly` in `content/nav.json`
+(see `docs/authoring-content.md`).
 
 ---
 

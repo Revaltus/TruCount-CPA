@@ -1,10 +1,10 @@
 {
-  "templateVersion": "2026.09.17",
+  "templateVersion": "2026.09.18",
   "capabilities": [
     "fonts",
     "style-axes",
     "specimen",
     "layout-presets"
   ],
-  "syncedFrom": "a67794cd5deb2f7651480e8967c1d9805b791aba"
+  "syncedFrom": "2d5bda926d909c708304a2ceb16936d86675f082"
 }

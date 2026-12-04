@@ -6,6 +6,7 @@ import { FooterCookiePrefsLink } from './FooterCookiePrefsLink'
 import { Phone, Mail, MapPin } from 'lucide-react'
 import { getBrandConfig } from '@/lib/brand/get-brand-config'
 import { getNavConfig } from '@/lib/nav/get-nav-config'
+import { menuChildren } from '@/lib/nav/nav-tree'
 import { siteConfig } from '../../../site.config'
 import { resolveImageSrc } from '@/lib/assembly/resolve-image'
 
@@ -66,14 +67,16 @@ export async function Footer() {
 
         {/* Nav columns — flatten the top-level nav items into one column each */}
         <div className="md:col-span-2 grid grid-cols-2 sm:grid-cols-3 gap-6">
-          {nav.primary.slice(0, 3).map(item => (
+          {nav.primary.slice(0, 3).map(item => {
+            const children = menuChildren(item)
+            return (
             <div key={item.url}>
               <Link href={item.url} className="text-sm font-semibold hover:underline">
                 {item.label}
               </Link>
-              {item.children?.length ? (
+              {children.length ? (
                 <ul className="mt-3 space-y-2">
-                  {item.children.map(c => (
+                  {children.map(c => (
                     <li key={c.url}>
                       <Link href={c.url} className="text-sm text-footer-foreground/90 hover:text-footer-foreground">
                         {c.label}
@@ -83,7 +86,8 @@ export async function Footer() {
                 </ul>
               ) : null}
             </div>
-          ))}
+            )
+          })}
         </div>
 
         {/* Contact */}

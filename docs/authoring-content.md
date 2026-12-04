@@ -174,6 +174,30 @@ every page).
   sub-sub menus).
 - **`cta`** is the prominent button at the right of the navbar (e.g. "Book
   a Call"). Optional.
+- **`sideNavOnly: true`** (template 2026.09.18, optional, on a child) keeps
+  that child out of the dropdown, the mobile menu and the footer; it shows
+  only in the section side-nav on that section's pages (and breadcrumbs still
+  use its label). Use it for pages that would crowd the menu, such as one bio
+  page per staff member under About. A top item whose children are ALL
+  `sideNavOnly` shows as a plain link with no dropdown arrow. A section with
+  any `sideNavOnly` child gets the side-nav on its child pages (not on the top
+  page itself, e.g. `/about`), even with no third menu level.
+
+```json
+{
+  "label": "About",
+  "url": "/about",
+  "children": [
+    { "label": "Angela Parker, CPA", "url": "/about/angela-parker", "sideNavOnly": true },
+    { "label": "Ben Ortiz", "url": "/about/ben-ortiz", "sideNavOnly": true }
+  ]
+}
+```
+
+  Pair it with a `team-grid | variant: gallery` section on `/about` whose cards
+  `link:` to those pages (see `docs/blocks.md`). Pages are files in
+  `content/pages/` with `--` for `/`: `about--angela-parker.md` →
+  `/about/angela-parker`.
 
 To **add a menu item**, copy one of the existing entries (including the
 surrounding braces and the trailing comma), then change the label + URL.

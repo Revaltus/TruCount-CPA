@@ -8,6 +8,8 @@ import {
   primaryHasTertiary,
   siteContactUrl,
   resolveSideNav,
+  menuChildren,
+  findNavLabel,
 } from './nav-tree'
 import type { NavJson } from './types'
 
@@ -161,5 +163,55 @@ describe('comparablePath', () => {
     expect(comparablePath('https://Firm.com/Contact/?x=1#f')).toBe('/contact')
     expect(comparablePath('')).toBe('/')
     expect(comparablePath('/')).toBe('/')
+  })
+})
+
+describe('sideNavOnly (2026.09.18)', () => {
+  const team: NavJson = {
+    primary: [
+      {
+        label: 'About',
+        url: '/about',
+        children: [
+          { label: 'Angela Parker', url: '/about/angela-parker', sideNavOnly: true },
+          { label: 'Ben Ortiz', url: '/about/ben-ortiz', sideNavOnly: true },
+        ],
+      },
+      {
+        label: 'Firm',
+        url: '/firm',
+        children: [
+          { label: 'History', url: '/firm/history' },
+          { label: 'Jane Doe', url: '/firm/jane-doe', sideNavOnly: true },
+        ],
+      },
+      { label: 'Contact', url: '/contact' },
+    ],
+  }
+  const [about, firm] = team.primary
+
+  it('menuChildren drops sideNavOnly children; all-sideNavOnly parents get none (plain link)', () => {
+    expect(menuChildren(about)).toEqual([])
+    expect(menuChildren(firm).map((c) => c.label)).toEqual(['History'])
+    expect(menuChildren({ label: 'X', url: '/x' })).toEqual([])
+    expect(menuChildren({ label: 'X', url: '/x', children: [{ label: 'Y', url: '/x/y', sideNavOnly: false }] })).toHaveLength(1)
+  })
+
+  it('the side-nav still lists them and appears on their pages (not the primary landing)', () => {
+    expect(resolveSideNav(team, '/about/angela-parker')?.label).toBe('About')
+    expect(resolveSideNav(team, '/firm/history')?.label).toBe('Firm')
+    expect(resolveSideNav(team, '/about')).toBeNull()
+    expect(resolveSideNav(team, '/about/angela-parker')?.children).toHaveLength(2)
+  })
+
+  it('active state and breadcrumb labels still see them', () => {
+    expect(findActivePrimary(team, '/about/ben-ortiz')?.label).toBe('About')
+    expect(findNavLabel(team, '/firm/jane-doe')).toBe('Jane Doe')
+  })
+
+  it('a parent with only sideNavOnly children counts as childless for the header-CTA de-dup', () => {
+    const labels = (items: { label: string }[]) => items.map((i) => i.label)
+    expect(labels(orderedPrimaryNav(team.primary, { label: 'About us', url: '/about' }))).toEqual(['Firm', 'Contact'])
+    expect(labels(orderedPrimaryNav(team.primary, { label: 'Our firm', url: '/firm' }))).toEqual(['About', 'Firm', 'Contact'])
   })
 })

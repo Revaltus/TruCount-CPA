@@ -17,7 +17,7 @@ import {
 import { MobileNav } from './MobileNav'
 import { ThemeToggle } from '@/components/theme/ThemeToggle'
 import { resolveImageSrc } from '@/lib/assembly/resolve-image'
-import { isUrlActive, orderedPrimaryNav } from '@/lib/nav/nav-tree'
+import { isUrlActive, menuChildren, orderedPrimaryNav } from '@/lib/nav/nav-tree'
 import type { BrandJson } from '@/lib/brand/types'
 import type { NavJson } from '@/lib/nav/types'
 
@@ -93,7 +93,8 @@ export function NavBar({ brand, nav }: { brand: BrandJson; nav: NavJson }) {
           <NavigationMenuList>
             {orderedPrimaryNav(nav.primary, nav.cta).map(item => {
               const itemActive = isUrlActive(pathname, item.url)
-              return item.children?.length ? (
+              const children = menuChildren(item)
+              return children.length ? (
                 <NavigationMenuItem key={item.url}>
                   <NavigationMenuTrigger
                     data-active={itemActive || undefined}
@@ -117,7 +118,7 @@ export function NavBar({ brand, nav }: { brand: BrandJson; nav: NavJson }) {
                           </Link>
                         </NavigationMenuLink>
                       </li>
-                      {item.children.map(child => {
+                      {children.map(child => {
                         const childActive = pathname === child.url
                         return (
                           <li key={child.url}>

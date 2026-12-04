@@ -7,7 +7,7 @@ import { Menu } from 'lucide-react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { cn } from '@/lib/utils'
-import { isUrlActive, orderedPrimaryNav } from '@/lib/nav/nav-tree'
+import { isUrlActive, menuChildren, orderedPrimaryNav } from '@/lib/nav/nav-tree'
 import type { NavJson, NavItem } from '@/lib/nav/types'
 import { useState } from 'react'
 
@@ -27,7 +27,8 @@ export function MobileNav({ nav }: { nav: NavJson }) {
           <Accordion type="multiple">
             {orderedPrimaryNav(nav.primary, nav.cta).map((item: NavItem) => {
               const itemActive = isUrlActive(pathname, item.url)
-              return item.children?.length ? (
+              const children = menuChildren(item)
+              return children.length ? (
                 <AccordionItem key={item.url} value={item.url} className="border-none">
                   <AccordionTrigger
                     className={cn(
@@ -49,7 +50,7 @@ export function MobileNav({ nav }: { nav: NavJson }) {
                     >
                       Overview
                     </Link>
-                    {item.children.map((child) => {
+                    {children.map((child) => {
                       const childActive = pathname === child.url
                       return (
                         <Link
