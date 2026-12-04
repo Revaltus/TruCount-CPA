@@ -2,6 +2,52 @@
 
 All notable changes to this template are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project loosely follows semver — though as a per-client template, "release" means "checkpoint on `main`" rather than a published package version.
 
+## [2026.09.18] — Team gallery
+
+### Added
+- **`team-grid` `link:` line.** A member may carry `link: <url>` (beside
+  `photo:`, either order, never read as the title or bio). Only a site path
+  (`/…`, not `//…`) or an http(s) URL is kept; anything else is dropped. The
+  photo and name then render as ONE link to the bio page (Next `Link` for site
+  paths) with a visible focus outline, `itemProp="url"` on the link and
+  `itemProp="image"` on the photo. Cards without a link are byte-identical.
+- **`team-grid` `gallery` variant** (layout variant, `data-layout="gallery"`):
+  compact whole-staff cards — photo, name, credentials, title, no bio — in 2 /
+  3 / 4 columns. A lone short line is the title (onboarding emits
+  `### Name` / `photo:` / `link:` / `Title`). No site-wide preset; the `team`
+  preset values are unchanged.
+- **`nav.json` `sideNavOnly: true`** on a child: hidden from the header
+  dropdown, mobile menu and footer, still listed in the section side-nav and
+  used for breadcrumb labels. A parent whose children are all `sideNavOnly`
+  renders as a plain link (no dropdown). A primary with any `sideNavOnly` child
+  now gets the side-nav on its child pages even without tertiary items.
+
+### Fixed
+- `docs/blocks.md` described team titles as `_italics_` and photos as
+  `team-1.jpg` order pairing; it now documents the real grammar.
+
+### Rollout notes (template 2026.09.17 → 2026.09.18)
+Ship in ONE commit, `c5-template.json` last. Safe on every site: no existing
+content uses `link:`, `gallery` or `sideNavOnly`. Below this version a `link:`
+line is read as the member's title/bio text and `sideNavOnly` children show in
+the dropdown, so the onboarding app must not emit them to older sites.
+- **Overwrite (M):** `CHANGELOG.md`, `docs/authoring-content.md`,
+  `docs/blocks.md`, `docs/design/blocks.json`,
+  `src/components/blocks/TeamGrid.tsx`, `src/components/footer/Footer.tsx`,
+  `src/components/nav/MobileNav.tsx`, `src/components/nav/NavBar.tsx`,
+  `src/lib/assembly/block-catalog.test.ts`, `src/lib/assembly/block-catalog.ts`,
+  `src/lib/assembly/extract-block-props.test.ts`,
+  `src/lib/assembly/extract-block-props.ts`, `src/lib/assembly/md-utils.test.ts`,
+  `src/lib/assembly/md-utils.ts`, `src/lib/nav/nav-tree.test.ts`,
+  `src/lib/nav/nav-tree.ts`, `src/lib/nav/types.ts`,
+  `src/lib/theme/block-layouts.test.ts`, `src/lib/theme/template-marker.test.ts`,
+  `src/styles/block-layouts.css`
+- **Add (A):** `src/components/blocks/team-grid.test.ts`
+- **Delete:** none. theme.css, package.json and package-lock.json untouched.
+- **Write last:** `c5-template.json` = `{"templateVersion": "2026.09.18",
+  "capabilities": ["fonts", "style-axes", "specimen", "layout-presets"],
+  "syncedFrom": "<the template main SHA being rolled out>"}`.
+
 ## [2026.09.17] — Scheduled posts
 
 ### Added

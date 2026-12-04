@@ -135,7 +135,9 @@ html[data-c5-layout-team="list"] [data-block="team-grid"]:not([data-layout]):not
   width: 6rem;
 }
 [data-block="team-grid"][data-layout="list"] header + div > * > * > :first-child:not(:has(img)),
-html[data-c5-layout-team="list"] [data-block="team-grid"]:not([data-layout]):not(.u-band-ink) header + div > * > * > :first-child:not(:has(img)) {
+html[data-c5-layout-team="list"] [data-block="team-grid"]:not([data-layout]):not(.u-band-ink) header + div > * > * > :first-child:not(:has(img)),
+[data-block="team-grid"][data-layout="list"] header + div > * > * > a:first-child > :first-child:not(:has(img)),
+html[data-c5-layout-team="list"] [data-block="team-grid"]:not([data-layout]):not(.u-band-ink) header + div > * > * > a:first-child > :first-child:not(:has(img)) {
   display: none;
 }
 [data-block="team-grid"][data-layout="list"] header + div > * > * > :last-child,
@@ -147,6 +149,48 @@ html[data-c5-layout-team="list"] [data-block="team-grid"]:not([data-layout]):not
   [data-block="team-grid"][data-layout="list"] header + div > * > * > :first-child,
   html[data-c5-layout-team="list"] [data-block="team-grid"]:not([data-layout]):not(.u-band-ink) header + div > * > * > :first-child {
     width: 11rem;
+  }
+}
+/* Linked members (2026.09.18): the card's first child is the bio-page link
+ * (photo over name), so the name sits under the photo in the left column. With
+ * no photo the link stays (it carries the name, so this rule outranks the
+ * empty-photo-box rule above) and only its placeholder tile hides. */
+[data-block="team-grid"][data-layout="list"] header + div > * > * > a:first-child > :last-child,
+html[data-c5-layout-team="list"] [data-block="team-grid"]:not([data-layout]):not(.u-band-ink) header + div > * > * > a:first-child > :last-child {
+  padding-inline: 0;
+  overflow-wrap: break-word;
+}
+[data-block="team-grid"][data-layout="list"] header + div > * > * > a:first-child:not(:has(img)),
+html[data-c5-layout-team="list"] [data-block="team-grid"]:not([data-layout]):not(.u-band-ink) header + div > * > * > a:first-child:not(:has(img)) {
+  display: block;
+  width: auto;
+  max-width: 11rem;
+}
+
+/* ---- team-grid → gallery (2026.09.18) ---------------------------------------
+ * The whole staff as compact cards (photo, name, credentials, title; the
+ * extractor drops bios — each card links to its bio page): 2 columns on phones,
+ * 3 from sm, 4 from lg. Photos keep the 4:5 crop and no-photo cards keep the
+ * placeholder tile. No site-wide preset: gallery is only ever an explicit
+ * per-section choice. */
+[data-block="team-grid"][data-layout="gallery"] header + div {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+[data-block="team-grid"][data-layout="gallery"] h3 {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  overflow-wrap: break-word;
+}
+@media (min-width: 40rem) {
+  [data-block="team-grid"][data-layout="gallery"] header + div {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+@media (min-width: 64rem) {
+  [data-block="team-grid"][data-layout="gallery"] header + div {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 

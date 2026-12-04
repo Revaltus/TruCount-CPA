@@ -8,6 +8,7 @@ import {
   parseFaqList,
   parseH3CardList,
   parseTeamMembers,
+  safeTeamLink,
   parseTestimonials,
   parsePricingTiers,
   parseMarkdownTable,
@@ -459,6 +460,59 @@ describe('parseTeamMembers', () => {
   it('returns empty members array for empty input', () => {
     const result = parseTeamMembers('')
     expect(result.members).toEqual([])
+  })
+
+  describe('link: lines (2026.09.18)', () => {
+    it('reads a site path and never treats the line as title or bio', () => {
+      const m = parseTeamMembers(`### Angela Parker, CPA\nlink: /about/angela-parker\nPartner\nAngela leads audit.`).members[0]
+      expect(m).toMatchObject({ name: 'Angela Parker', credentials: 'CPA', link: '/about/angela-parker', title: 'Partner', bio: 'Angela leads audit.' })
+    })
+    it('works before or after photo:, and anywhere among the metadata lines', () => {
+      const after = parseTeamMembers(`### Angela Parker, CPA\nphoto: angela.jpg\nlink: /about/angela-parker\nPartner`).members[0]
+      const before = parseTeamMembers(`### Angela Parker, CPA\nlink: /about/angela-parker\nphoto: angela.jpg\nPartner`).members[0]
+      for (const m of [after, before]) {
+        expect(m.photo).toBe('angela.jpg')
+        expect(m.link).toBe('/about/angela-parker')
+        expect(m.title).toBeUndefined() // a lone line stays the bio here; the gallery extractor promotes it
+        expect(m.bio).toBe('Partner')
+      }
+    })
+    it('accepts http(s) URLs and strips <…>', () => {
+      expect(parseTeamMembers(`### A\nlink: https://firm.com/team/a`).members[0].link).toBe('https://firm.com/team/a')
+      expect(parseTeamMembers(`### A\nlink: <http://firm.com/a>`).members[0].link).toBe('http://firm.com/a')
+    })
+    it.each([
+      'javascript:alert(1)',
+      'JavaScript:alert(1)',
+      'data:text/html,x',
+      '//evil.com/x',
+      '/\\evil.com',
+      'about/jane',
+      'mailto:a@b.com',
+      'https://',
+      '/about/jane doe',
+      '',
+    ])('drops an unsafe or malformed value (%s) without leaking it into title/bio', (value) => {
+      const m = parseTeamMembers(`### Jane\nlink: ${value}\nPartner\nJane runs tax.`).members[0]
+      expect(m.link).toBeUndefined()
+      expect(m).not.toHaveProperty('link')
+      expect(m.title).toBe('Partner')
+      expect(m.bio).toBe('Jane runs tax.')
+    })
+    it('members without a link carry no link key', () => {
+      expect(parseTeamMembers(`### Dave\nAssociate\nDave joined in 2020.`).members[0]).not.toHaveProperty('link')
+    })
+  })
+})
+
+describe('safeTeamLink', () => {
+  it('keeps site paths and http(s) URLs only', () => {
+    expect(safeTeamLink(' /about/jane ')).toBe('/about/jane')
+    expect(safeTeamLink('/')).toBe('/')
+    expect(safeTeamLink('https://x.com')).toBe('https://x.com')
+    expect(safeTeamLink('//x.com')).toBeUndefined()
+    expect(safeTeamLink('javascript:void(0)')).toBeUndefined()
+    expect(safeTeamLink('ftp://x.com')).toBeUndefined()
   })
 })
 

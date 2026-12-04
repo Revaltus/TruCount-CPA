@@ -9,6 +9,7 @@ import {
   BLOCK_CATALOG,
   BLOCK_IDS,
   LAYOUTS_SINCE,
+  TEAM_GALLERY_SINCE,
   blockCatalogJson,
   type BlockId,
   type BlockSpec,
@@ -123,7 +124,10 @@ describe('block catalog contract', () => {
         'service-cards:list',
         'team-grid:list',
         'testimonials:featured',
-      ].map((x) => `${x}@${LAYOUTS_SINCE}`),
+      ]
+        .map((x) => `${x}@${LAYOUTS_SINCE}`)
+        .concat([`team-grid:gallery@${TEAM_GALLERY_SINCE}`])
+        .sort(),
     )
     for (const id of BLOCK_IDS) for (const x of spec(id).variants) if (!x.layout) expect(x.since, `${id}:${x.value}`).toBe(BASELINE_SINCE)
   })

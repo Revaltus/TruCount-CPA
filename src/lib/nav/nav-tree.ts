@@ -53,6 +53,16 @@ export function siteContactUrl(nav: NavJson, pageSlugs: readonly string[]): stri
 }
 
 /**
+ * The children the header dropdown, mobile menu and footer show: every child
+ * except `sideNavOnly` ones (2026.09.18). An item whose children are all
+ * sideNavOnly therefore renders as a plain link there. The side-nav, active
+ * state and breadcrumbs still walk the full `children`.
+ */
+export function menuChildren(item: NavItem): NavItem[] {
+  return (item.children ?? []).filter((child) => child.sideNavOnly !== true)
+}
+
+/**
  * The primary nav as rendered: drop the home item (the logo is the sole home
  * link) and pin the Contact item last so it's always rightmost, regardless of
  * the order in nav.json. Order is otherwise preserved (stable).
@@ -65,7 +75,7 @@ export function orderedPrimaryNav(items: NavItem[], cta?: NavJson['cta']): NavIt
   const visible = items.filter(
     (item) =>
       !isHomeNavItem(item) &&
-      !(ctaPath !== null && !item.children?.length && comparablePath(item.url) === ctaPath)
+      !(ctaPath !== null && !menuChildren(item).length && comparablePath(item.url) === ctaPath)
   )
   const contact = visible.filter(isContactNavItem)
   const rest = visible.filter((item) => !isContactNavItem(item))
@@ -120,16 +130,23 @@ export function primaryHasTertiary(item: NavItem): boolean {
   return (item.children ?? []).some((child) => (child.children?.length ?? 0) > 0)
 }
 
+/** True when a primary has a sideNavOnly secondary — reachable only from the side-nav. */
+export function primaryHasSideNavOnly(item: NavItem): boolean {
+  return (item.children ?? []).some((child) => child.sideNavOnly === true)
+}
+
 /**
  * Resolve the side-nav context for a page. Returns the active primary only when
  * the page sits *beneath* a primary (a secondary or tertiary page — not the
- * primary landing) AND that primary actually has tertiary items. Otherwise null,
- * meaning: render full-width with no side-nav.
+ * primary landing) AND that primary actually has tertiary items or a
+ * sideNavOnly secondary (2026.09.18: those appear nowhere else). Otherwise
+ * null, meaning: render full-width with no side-nav.
  */
 export function resolveSideNav(nav: NavJson, url: string): NavItem | null {
   const primary = findActivePrimary(nav, url)
   if (!primary) return null
   if (url === primary.url) return null // primary landing → no side-nav
-  if (!primaryHasTertiary(primary)) return null // only two levels → no side-nav
+  // only two levels, all in the header → no side-nav
+  if (!primaryHasTertiary(primary) && !primaryHasSideNavOnly(primary)) return null
   return primary
 }

@@ -413,14 +413,19 @@ export function parseH3CardList(body: string): {
  * Parse team member sections written as:
  *
  *   ### Ron Lague, PFS
- *   Managing Partner · 40 years experience
  *   photo: ron-lague.jpg
+ *   link: /about/ron-lague
+ *   Managing Partner · 40 years experience
  *   Ron has been the senior partner since 1985.
  *
  * Returns intro (text before first ###) + typed members.
  * - Credentials come from the comma-separated suffix of the H3 name line.
  * - Title line may contain a · separator (title · subtitle merged as title).
  * - photo: line (if present) is the photo filename.
+ * - link: line (2026.09.18, if present) is the member's bio page. Only a
+ *   site-relative path (`/…`, not `//…`) or an http(s) URL is kept
+ *   (safeTeamLink); anything else is dropped. Either way the line is never
+ *   read as the title or bio.
  * - Remaining lines form the bio paragraph.
  * All functions are pure and never throw.
  */
@@ -433,6 +438,7 @@ export function parseTeamMembers(body: string): {
     bio?: string
     photo?: string
     photo_alt?: string
+    link?: string
   }>
 } {
   const { intro, chunks } = parseTitleBodyChunks(body)
@@ -448,10 +454,13 @@ export function parseTeamMembers(body: string): {
     const lines = chunkBody.split('\n').map(l => l.trim()).filter(Boolean)
 
     let photo: string | undefined
+    let link: string | undefined
     const nonPhotoLines: string[] = []
     for (const line of lines) {
       if (line.startsWith('photo:')) {
         photo = line.replace(/^photo:\s*/, '').trim()
+      } else if (/^link:/i.test(line)) {
+        link = safeTeamLink(line.replace(/^link:\s*/i, ''))
       } else {
         nonPhotoLines.push(line)
       }
@@ -484,10 +493,30 @@ export function parseTeamMembers(body: string): {
       photo: photo || undefined,
       photo_alt: photo ? `Photo of ${name}` : undefined,
       bio: bioLines.join(' ').trim() || undefined,
+      ...(link ? { link } : {}),
     }
   })
 
   return { intro, members }
+}
+
+/**
+ * A team member's `link:` value when it is safe to put in an href, else
+ * undefined: a site-relative path (`/about/jane-doe`; not protocol-relative
+ * `//host` or `/\host`) or an absolute http(s) URL. Optional surrounding
+ * `<…>` is stripped; whitespace inside the value rejects it. Never throws.
+ */
+export function safeTeamLink(raw: string): string | undefined {
+  const value = raw.trim().replace(/^<(.*)>$/, '$1').trim()
+  if (!value || /\s/.test(value)) return undefined
+  if (value.startsWith('/')) return /^\/[\/\\]/.test(value) ? undefined : value
+  if (!/^https?:\/\//i.test(value)) return undefined
+  try {
+    const u = new URL(value)
+    return (u.protocol === 'http:' || u.protocol === 'https:') && u.hostname ? value : undefined
+  } catch {
+    return undefined
+  }
 }
 
 /**

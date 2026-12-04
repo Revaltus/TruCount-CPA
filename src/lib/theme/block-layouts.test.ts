@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
-import type { ReactElement } from 'react'
+import { cloneElement, type ReactElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { describe, expect, it } from 'vitest'
 import { BLOCK_CATALOG, BLOCK_IDS } from '@/lib/assembly/block-catalog'
@@ -70,6 +70,8 @@ describe('src/styles/block-layouts.css', () => {
         expect(list.every((s) => s.includes('data-c5-layout-faq')), list.join(', ')).toBe(true)
         continue
       }
+      // team-grid gallery (2026.09.18) is variant-only: no preset value.
+      if (p.length === 0 && list.every((s) => s.startsWith('[data-block="team-grid"][data-layout="gallery"]'))) continue
       expect(new Set(p), list.join(', ')).toEqual(new Set(v))
     }
   })
@@ -77,7 +79,8 @@ describe('src/styles/block-layouts.css', () => {
   it('hides no content and reorders nothing (a11y: DOM order is the reading order)', () => {
     expect(css).not.toMatch(/visibility:\s*hidden|\border:|flex-direction:\s*(row|column)-reverse|grid-auto-flow:\s*dense/)
     // The one display:none: team list's empty photo box, whose placeholder text
-    // only repeats the member name already in the h3 — and only without an <img>.
+    // only repeats the member name already in the h3 — and only without an <img>
+    // (a linked member's box sits inside its link, 2026.09.18).
     const hidden = [...flat.matchAll(/([^{}]+)\{([^}]*)\}/g)].filter((m) => /display:\s*none/.test(m[2]))
     expect(hidden).toHaveLength(1)
     for (const sel of hidden[0][1].split(',').map((x) => x.trim())) {
@@ -108,8 +111,11 @@ function sectionFor(id: string, extra: Partial<PageSection> = {}): PageSection {
   const s = makeSampleSection(id)
   return { ...s, content: SAMPLES[id] ?? s.content, ...extra }
 }
+function element(id: string, extra: Partial<PageSection> = {}): ReactElement<Record<string, unknown>> {
+  return BLOCK_REGISTRY[id](sectionFor(id, extra), manifest) as ReactElement<Record<string, unknown>>
+}
 function render(id: string, extra: Partial<PageSection> = {}): string {
-  return renderToStaticMarkup(BLOCK_REGISTRY[id](sectionFor(id, extra), manifest) as ReactElement)
+  return renderToStaticMarkup(element(id, extra))
 }
 const LAYOUT_BLOCKS = [...new Set(layoutVariants.map((v) => v.id))]
 
@@ -135,7 +141,13 @@ describe('layout variant markup', () => {
       // which reaches the base markup, gets the same result from the same CSS).
       const base = id === 'cta-banner' ? value.replace(/-centered$/, '') : spec.default
       const stripped = html.replace(/ data-layout="[^"]*"/g, '').replace(/ data-c5-slot="[^"]*"/g, '')
-      expect(stripped, `${id} ${value} ${theme}`).toBe(render(id, { variant: base ?? undefined, theme }))
+      // team-grid gallery's extractor drops bios (and reads a lone short line as
+      // the title), so its base is the default variant over the gallery's props.
+      const expected =
+        id === 'team-grid' && value === 'gallery'
+          ? renderToStaticMarkup(cloneElement(element(id, { variant: value, theme }), { variant: base }))
+          : render(id, { variant: base ?? undefined, theme })
+      expect(stripped, `${id} ${value} ${theme}`).toBe(expected)
     }
   })
 })

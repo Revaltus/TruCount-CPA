@@ -296,3 +296,39 @@ describe('extractProcessStepsProps ### steps', () => {
     expect(p.cta).toEqual({ label: 'Start', url: '/contact' })
   })
 })
+
+describe('team-grid gallery (2026.09.18)', () => {
+  const team = (content: string, variant?: string): PageSection => ({ blockId: 'team-grid', heading: 'Our people', content, position: 0, variant })
+  it('passes gallery through as the variant', () => {
+    expect(extractTeamGridProps(team('', 'gallery')).variant).toBe('gallery')
+  })
+  it('reads a lone short line as the title and drops the bio (onboarding item shape)', () => {
+    const md = '### Angela Parker, CPA\nphoto: angela.jpg\nlink: /about/angela-parker\nPartner\n\n### Ben Ortiz\nlink: /about/ben-ortiz\nSenior Associate'
+    const { members } = extractTeamGridProps(team(md, 'gallery'))
+    expect(members[0]).toEqual({
+      name: 'Angela Parker',
+      credentials: 'CPA',
+      title: 'Partner',
+      photo: 'angela.jpg',
+      photo_alt: 'Photo of Angela Parker',
+      link: '/about/angela-parker',
+    })
+    expect(members[1]).toMatchObject({ name: 'Ben Ortiz', title: 'Senior Associate', link: '/about/ben-ortiz' })
+    expect(members[1]).not.toHaveProperty('bio')
+  })
+  it('keeps an explicit title and ignores the bio paragraphs', () => {
+    const m = extractTeamGridProps(team('### Jane\nlink: /about/jane\nPartner\nJane has led tax since 2001.\nShe also teaches.', 'gallery')).members[0]
+    expect(m.title).toBe('Partner')
+    expect(m).not.toHaveProperty('bio')
+  })
+  it('does not promote a sentence-like lone line to the title', () => {
+    const m = extractTeamGridProps(team('### Jane\nJane has led our tax practice since 2001.', 'gallery')).members[0]
+    expect(m.title).toBeUndefined()
+    expect(m).not.toHaveProperty('bio')
+  })
+  it('other variants keep today\'s lone-line-is-bio reading', () => {
+    const m = extractTeamGridProps(team('### Jane\nlink: /about/jane\nPartner')).members[0]
+    expect(m).toMatchObject({ bio: 'Partner', link: '/about/jane' })
+    expect(m.title).toBeUndefined()
+  })
+})

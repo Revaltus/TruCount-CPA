@@ -357,8 +357,10 @@ export function extractServiceCardsProps(section: PageSection): ServiceCardsProp
 // ---------------------------------------------------------------------------
 
 export type TeamGridProps = {
-  /** 'list' (2026.09.9): one member per row, photo left, credentials + bio right. */
-  variant: '2-col' | '3-col' | '4-col' | 'list'
+  /** 'list' (2026.09.9): one member per row, photo left, credentials + bio right.
+   * 'gallery' (2026.09.18): compact cards (photo, name, credentials, title; no
+   * bio), 2 / 3 / 4 columns — for a whole-staff grid linking to bio pages. */
+  variant: '2-col' | '3-col' | '4-col' | 'list' | 'gallery'
   heading: string
   intro?: string
   members: Array<{
@@ -368,17 +370,36 @@ export type TeamGridProps = {
     bio?: string
     photo?: string
     photo_alt?: string
+    /** Bio page (2026.09.18): site-relative path or http(s) URL, from `link:`. */
+    link?: string
   }>
 }
 
 export function extractTeamGridProps(section: PageSection): TeamGridProps {
   const { intro, members } = parseTeamMembers(section.content)
+  const variant = (section.variant as TeamGridProps['variant']) ?? '3-col'
   return {
-    variant: (section.variant as TeamGridProps['variant']) ?? '3-col',
+    variant,
     heading: section.heading,
     intro,
-    members,
+    members: variant === 'gallery' ? members.map(galleryMember) : members,
   }
+}
+
+/**
+ * Gallery cards show no bio. parseTeamMembers reads a lone content line as the
+ * bio (the bold-paragraph format), but a gallery item is usually
+ * `### Name` / `link:` / `Title` — so with no title, a short bio with no
+ * terminal punctuation (the parser's own title test) becomes the title. The
+ * bio is dropped either way.
+ */
+function galleryMember(m: TeamGridProps['members'][number]): TeamGridProps['members'][number] {
+  const { bio, ...rest } = m
+  if (!rest.title && bio) {
+    const line = bio.replace(/\*\*/g, '').trim()
+    if (line.length < 60 && !/[.!?]$/.test(line)) return { ...rest, title: line }
+  }
+  return rest
 }
 
 // ---------------------------------------------------------------------------
