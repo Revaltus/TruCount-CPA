@@ -6,7 +6,7 @@ content_type: blog
 author: "TruCount CPA PC"
 excerpt: "Buying or renting isn't only a lifestyle question, it's a financial decision. Here's a clear framework for weighing the real costs before you sign anything."
 image: do-the-math.jpg
-image_alt: "A couple sitting at a kitchen table reviewing financial paperwork while deciding whether to rent or buy a home"
+image_alt: "A home-buying couple shakes hands with their realtor."
 tags: ["personal finance", "tax planning", "homeownership"]
 meta_title: "Buy vs Rent Home Financially: Run the Real Numbers"
 meta_description: "Wondering if buying beats renting financially? Learn the full cost categories, how the mortgage interest deduction really works, and how to compare your options."
