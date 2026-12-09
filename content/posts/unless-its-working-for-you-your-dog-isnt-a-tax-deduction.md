@@ -5,8 +5,8 @@ date: 2026-09-03
 content_type: blog
 author: "Julie Underwood"
 excerpt: "Most pet expenses aren't deductible, but service dogs, guard dogs, and working farm dogs sometimes qualify under specific IRS rules. Here's where the line actually sits."
-image: farm-dog-with-livestock.jpg
-image_alt: "A working dog standing near livestock on a South Dakota farm"
+image: working-dog.jpg
+image_alt: "A dog lays its head on its owner's leg who is working on their laptop."
 tags: ["tax deductions", "agriculture tax", "business expenses", "small business tax"]
 meta_title: "Dog Care Tax Deduction Rules: What Actually Qualifies"
 meta_description: "Learn when a dog care tax deduction is legitimate, from service animals to guard dogs and working farm dogs, and why most family pets don't qualify."
