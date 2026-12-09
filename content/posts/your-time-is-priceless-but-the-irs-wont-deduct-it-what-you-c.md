@@ -5,8 +5,8 @@ date: 2026-09-22
 content_type: blog
 author: "Julie Underwood"
 excerpt: "Volunteer hours are never deductible, but some of the mileage, supplies, and travel costs tied to your volunteer work may be, if the organization qualifies and you keep the right records."
-image: volunteer-loading-supplies-into-car.jpg
-image_alt: "A volunteer loading donated supplies into a car trunk outside a community organization"
+image: volunteering.jpg
+image_alt: "A group of volunteers with their arms around each other looking happy and proud."
 tags: ["tax deductions", "charitable giving", "individual tax", "nonprofit"]
 meta_title: "Tax Deductions for Volunteering: What Actually Counts"
 meta_description: "Volunteer time isn't deductible, but some out-of-pocket costs may be. Learn how IRS rules treat charitable mileage, records, and qualified charities."
