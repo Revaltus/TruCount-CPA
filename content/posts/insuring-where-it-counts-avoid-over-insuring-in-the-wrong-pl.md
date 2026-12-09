@@ -6,7 +6,7 @@ content_type: blog
 author: "Julie Underwood"
 excerpt: "Insurance coverage works best when it fits your net worth and cash flow, not a generic checklist. Here's a friendly framework for thinking through how much coverage you need."
 image: insuring-where-it-counts.jpg
-image_alt: "Farmer reviewing financial documents at a desk to evaluate insurance coverage needs"
+image_alt: "Tractor driving through a field, with a beautiful blue sky."
 tags: ["insurance planning", "risk management", "financial planning", "agribusiness"]
 meta_title: "How Much Insurance Coverage Do You Need? | TruCount CPA"
 meta_description: "Learn how to think through how much insurance coverage you need based on net worth, cash flow, and risk, from a Brookings, SD CPA firm."
