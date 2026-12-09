@@ -5,8 +5,8 @@ date: 2026-09-22
 content_type: blog
 author: "TruCount CPA PC"
 excerpt: "A savings cushion helps when medical bills hit. Pairing it with an HSA and a plan for the medical expense deduction helps keep a health event from becoming a financial one."
-image: family-reviewing-medical-bills-with-laptop.jpg
-image_alt: "A family reviewing medical bills and tax paperwork together at their kitchen table"
+image: medical-debt.jpg
+image_alt: "A stack of medical bills laying out on a table."
 tags: ["medical expenses", "tax planning", "HSA"]
 meta_title: "How to Plan for Unexpected Medical Expenses | TruCount"
 meta_description: "Plan for unexpected medical expenses with an HSA, the medical expense deduction, and a cash reserve. See how our Brookings SD CPA firm can help."
