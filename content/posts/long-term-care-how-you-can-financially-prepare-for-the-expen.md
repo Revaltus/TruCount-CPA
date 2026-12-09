@@ -5,8 +5,8 @@ date: 2026-09-03
 content_type: blog
 author: "TruCount CPA PC"
 excerpt: "Long-term care is a financial risk as much as a health event. Here's how insurance, VA benefits, and savings can work together so a care event doesn't derail your retirement or your farm."
-image: senior-couple-reviewing-financial-documents.jpg
-image_alt: "Senior couple sitting at a kitchen table reviewing financial documents together"
+image: long-term-care.jpg
+image_alt: "Happy senior couple embracing each other on a couch."
 tags: ["long-term care", "retirement planning", "tax planning", "elder care"]
 meta_title: "Long-Term Care Planning Costs: A Funding Guide"
 meta_description: "Compare long-term care insurance, VA Aid and Attendance, and self-funding, plus the tax side, so you can plan for care costs well before you need them."
