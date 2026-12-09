@@ -5,8 +5,8 @@ date: 2026-09-03
 content_type: blog
 author: "Julie Underwood"
 excerpt: "Recurring subscriptions add up quietly and can strain cash flow for farms, service businesses, and households alike. Here's a simple, friendly way to review and control them."
-image: reviewing-monthly-bills-laptop.jpg
-image_alt: "A small business owner reviewing monthly subscription statements on a laptop at a kitchen table"
+image: subscription-creep.jpg
+image_alt: "A small business owner reviewing monthly subscription statements on a laptop and mobile phone at a desk"
 tags: ["budgeting", "cash flow", "small business finance", "bookkeeping"]
 meta_title: "Subscription Creep: How to Audit & Cut Recurring Costs"
 meta_description: "Subscription creep quietly strains cash flow. Learn a simple quarterly routine to review recurring expenses, keep good records, and treat subscriptions like a real budget line."
