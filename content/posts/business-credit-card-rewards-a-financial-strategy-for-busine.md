@@ -5,7 +5,7 @@ date: 2026-09-03
 content_type: blog
 author: "TruCount CPA PC"
 excerpt: "Business credit card rewards can do more than earn travel. Here's how to match a card to your spending, understand how rewards are generally treated for tax, and keep your bookkeeping organized."
-image: business-owner-reviewing-credit-card-statement.jpg
+image: business-credit-card-rewards.jpg
 image_alt: "Business owner reviewing a credit card statement and receipts at a desk"
 tags: ["business finance", "tax planning", "bookkeeping"]
 meta_title: "Business Credit Card Rewards Strategy | TruCount CPA"
