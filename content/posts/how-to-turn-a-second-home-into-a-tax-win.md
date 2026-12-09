@@ -5,8 +5,8 @@ date: 2026-09-03
 content_type: blog
 author: "TruCount CPA PC"
 excerpt: "Owning a second home isn't just a lifestyle call, it's a tax classification decision. Learn the IRS 14-day rule and how your personal-use days determine what you can deduct."
-image: lake-cabin-dock-south-dakota.jpg
-image_alt: "A lake cabin with a dock, representing a second home that could double as a rental property"
+image: second-home.jpg
+image_alt: "A woman and her dog sitting on the deck of a cabin, representing a second home that could double as a rental property"
 tags: ["second home taxes", "rental property", "tax planning", "vacation home"]
 meta_title: "Second Home Tax Rules: The 14-Day Rule Explained"
 meta_description: "Learn the IRS second home tax rules, including the 14-day rule, personal-use limits, and how renting out a second home affects your deductions."
