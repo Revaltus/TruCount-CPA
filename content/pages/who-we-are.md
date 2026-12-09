@@ -32,26 +32,28 @@ Clients across South Dakota and throughout the Midwest come to TruCount for one 
 
 As TruCount CPA PC's client list grew across South Dakota's ag country, our team established the staying power to support clients through planting seasons, tax seasons, and everything between. TruCount now works with [agriculture businesses](/industries/agriculture) and professional service businesses across the Midwest as well as Brookings, SD.
 
-<!-- block: team-grid | variant: 2-col -->
-## Meet the people behind your numbers
+<!-- block: team-grid | variant: gallery -->
+## Meet our team
 
 ### Julie Underwood, CPA
 photo: julie-underwood_nmmdvw.jpg
-Founder
+CPA, CEO
 
-Julie founded TruCount CPA PC in 2009 and holds active memberships with the AICPA and the South Dakota Society of CPAs. She built the firm's approach around year-round advice instead of once-a-year tax filing, so clients always know where they stand.
+### Brandi Altstaetter
+photo: brandi-altstaetter_w8nxj8.jpg
+Accountant
 
-### Kristy
-13 years with TruCount
+### Christy VanSickle
+photo: christy-vansickle_inka9j.jpg
+Accountant
 
-Kristy has spent 13 years at TruCount, working closely with agribusiness and service-based clients on bookkeeping and payroll that keeps pace with the season. She's the kind of accountant who remembers a client's harvest schedule without being asked.
+### Cindy Halbersma
+photo: cindy-halbersma_zhah09.jpg
+Staff Accountant
 
-### Brandi
-13 years with TruCount
-
-Brandi has been with the firm for 13 years, supporting clients in South Dakota and, from her base in Ohio, clients in Logan and Shelby Counties. Between Kristy and Brandi alone, TruCount clients get 26 years of hands-on accounting experience.
-
-Add Julie's founding tenure and the firm's collective bench sits at 51 years of accounting experience, all pointed at one thing: keeping clients out of the books and back in their business.
+### Amber Hanson
+photo: amber-hanson_kboni9.jpg
+Staff Accountant
 
 <!-- block: checklist-section | variant: with-image | image: fixed-fee-online-platform.jpg | alt: "Business owner reviewing accounts on a laptop through an online portal" | query: "business owner laptop online accounting portal" -->
 

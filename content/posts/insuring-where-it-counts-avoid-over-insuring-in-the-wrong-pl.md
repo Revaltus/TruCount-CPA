@@ -4,83 +4,96 @@ slug: insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 date: 2026-09-03
 content_type: blog
 author: "Julie Underwood"
-excerpt: "Insurance coverage should match your net worth and cash flow, not a generic checklist. Here's how to figure out how much coverage you actually need."
-image: farmer-reviewing-documents-office.jpg
-image_alt: "Farmer reviewing financial documents at a desk to evaluate insurance coverage needs"
+excerpt: "Insurance coverage works best when it fits your net worth and cash flow, not a generic checklist. Here's a friendly framework for thinking through how much coverage you need."
+image: insuring-where-it-counts.jpg
+image_alt: "Tractor driving through a field, with a beautiful blue sky."
 tags: ["insurance planning", "risk management", "financial planning", "agribusiness"]
 meta_title: "How Much Insurance Coverage Do You Need? | TruCount CPA"
-meta_description: "Stop guessing at coverage limits. Learn how to calculate how much insurance you need based on net worth and cash flow, from a Brookings, SD CPA firm."
+meta_description: "Learn how to think through how much insurance coverage you need based on net worth, cash flow, and risk, from a Brookings, SD CPA firm."
 target_keyword: "how much insurance coverage do you need"
 secondary_keywords: ["types of insurance for financial protection", "business insurance coverage checklist", "insurance needs analysis", "personal risk management planning"]
 canonical_url: https://trucountcpa.com/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 schema_markup: "FAQPage"
-answer_block: "How much insurance coverage you need depends on your liquid net worth, fixed assets at risk, and annual cash flow, not a generic rule of thumb. Coverage should fill the gap between what a major loss would cost and what you could absorb without borrowing or selling assets, and it should be reviewed at least annually as your business or family finances change."
+answer_block: "How much insurance coverage you need depends on your liquid net worth, fixed assets at risk, and annual cash flow, not a generic rule of thumb. Coverage should help fill the gap between what a major loss would cost and what you could absorb without borrowing or selling assets, and it is worth reviewing regularly as your business or family finances change."
+faq_block: [{"question":"How much insurance coverage do I need?","answer":"There's no universal formula. A helpful starting point is to look at your liquid net worth, the fixed assets you have at risk, and your annual cash flow after debt payments. Coverage can then help fill the gap between what a major loss would cost and what you could absorb on your own. Our firm can help organize those numbers."},{"question":"What is an insurance needs analysis?","answer":"An insurance needs analysis compares your potential losses with your financial resources. It looks at liquid net worth, fixed net worth, and annual cash flow after debt service to show how much risk you could absorb and how much you may want to transfer to an insurer. A licensed insurance professional can then match policies to those needs."},{"question":"Do farms and service businesses need business interruption coverage?","answer":"It's worth discussing if a fire, equipment failure, or extended absence would pause your income for a period of time. Business interruption coverage is designed to replace lost income during a shutdown, which standard property coverage may not do. Policy terms vary, so review the details with a licensed insurance professional."},{"question":"Is business insurance tax deductible?","answer":"Many business insurance premiums may qualify as ordinary and necessary business expenses, as discussed in [IRS Publication 535](https://www.irs.gov/publications/p535). Treatment depends on the type of policy and how your business is structured. Tax rules change, so confirm current guidance at irs.gov, and our firm can help you apply it to your situation."},{"question":"How often should I review my insurance coverage?","answer":"A yearly review is a good habit, along with any time your assets, revenue, or employee count changes meaningfully. Buying equipment, hiring a new team member, or a change in land value can all be good triggers for a fresh look, rather than waiting for renewal season."},{"question":"How can TruCount CPA PC help with insurance planning?","answer":"We are not an insurance agency, so we don't sell policies. Our firm brings the financial picture: CFO-level insight at a fraction of the cost of an in-house controller, current numbers from our secure online platform, and year-round tax and business advice. Clients on a bundled monthly plan get a fixed fee, so there are no billing surprises."}]
 ---
-Ask five people how much insurance coverage you need and you'll get five different rules of thumb: ten times your salary in life insurance, full replacement cost on every building, a flat $1 million in liability because that's what everyone else carries. None of those numbers come from anything specific to your farm, your service business, or your family's actual finances. They're guesses dressed up as guidance. The better question isn't which policies to buy. It's how much financial exposure you actually have, and how much of it you can afford to absorb yourself before insurance needs to cover the rest.
 
-This conversation comes up at TruCount CPA PC more often through tax planning than through insurance shopping. A client's premiums jump, their equipment list grows, or they hire a second employee, and the coverage they bought five years ago no longer matches the business sitting in front of them. Some parts end up underinsured. Other parts sit quietly overinsured, draining cash every month for protection nobody needs. Julie Underwood, CPA, and the team have watched both mistakes cost real money for farmers in Kingsbury and Moody counties and service business owners across Brookings, SD.
+*By TruCount CPA PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
+
+Ask around about how much insurance coverage you need and you'll hear plenty of rules of thumb: a multiple of salary for life insurance, full replacement cost on every building, the same liability limit most people carry. Those can be a helpful starting point, but every farm, service business, and family has a different financial picture. A useful question is not just which policies to buy. It's how much financial exposure you have, and how much of it you could comfortably absorb before insurance steps in.
+
+At TruCount CPA PC, this topic often comes up during tax planning rather than insurance shopping. Premiums change, the equipment list grows, or a new employee joins, and coverage set up earlier may no longer fit. A regular review helps make sure protection sits where it matters most for farmers and service business owners across South Dakota.
+
+A quick note: our team is not an insurance agency, and this article is general education, not insurance, legal, or tax advice. Think of it as financial context you can bring to your conversations with a licensed insurance professional.
 
 ## Insurance is a math problem, not a shopping list
 
-Every insurance decision comes down to one calculation: what's the dollar cost if this specific bad thing happens, and what's the annual cost to transfer that risk to an insurer instead of carrying it yourself. A grain bin fire, a lawsuit from a slip-and-fall at a client's office, a combine operator hurt on the job, a key employee who quits mid-season. Each of those has a real dollar figure attached, even if it's uncomfortable to estimate.
+Every insurance decision comes back to one comparison: what would it cost if a specific event happened, and what does it cost each year to transfer that risk to an insurer? A grain bin fire, a liability claim, an injured equipment operator, a key employee leaving mid-season. Each carries a real financial impact, even if it's uncomfortable to estimate.
 
-Once you know that number, [the coverage decision gets simpler](/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl-2). If losing a piece of equipment worth $40,000 wouldn't meaningfully change your balance sheet, self-insuring that risk with a higher deductible might make more sense than paying a premium to eliminate it entirely. If losing your only combine during harvest would stop cash flow for months, that's a different math problem entirely, and it deserves real coverage, not the cheapest quote you found online.
+Once you have a rough sense of that impact, the coverage decision gets simpler. Hypothetically, if losing a lower-value piece of equipment wouldn't meaningfully change your balance sheet, a higher deductible may be worth discussing. If losing your only combine during harvest would pause cash flow for months, that exposure deserves thoughtful coverage.
 
 ## Start with what you can't afford to lose
 
-Net worth is the anchor for this entire exercise. A farmer with 800 acres, $3.2 million in land and equipment, and $180,000 in operating debt has a very different exposure profile than a service business owner with $150,000 in annual revenue, one employee, and a home office. The farmer's liability exposure is tied to land, equipment, and hired labor. The service business owner's exposure is tied more to professional liability, a single-person income stream, and the cash flow gap if that one employee is out for eight weeks.
+Net worth is the anchor. Consider a hypothetical farm operator with significant land and equipment and a seasonal operating loan. Their exposure centers on land, equipment, and hired labor. Now consider a hypothetical service business owner with one employee. Their exposure leans toward professional liability and the cash flow gap if that employee were out for an extended period.
 
-A reasonable personal umbrella policy for someone with $1.5 million in liquid and fixed net worth looks different from one for someone carrying $300,000. The umbrella should extend coverage past where your homeowners or auto liability limits stop, not duplicate what's already there. That's the piece most people get wrong: they buy an umbrella policy without checking whether it actually starts where their underlying policies end, and they end up paying for a coverage gap they never closed.
+An umbrella policy is designed to extend coverage past the limits of your underlying homeowners or auto liability policies. It helps to confirm with your insurance professional that the policies line up so there are no gaps or overlaps.
 
 ## Where over-insuring quietly drains cash flow
 
-Over-insuring rarely looks dramatic. It looks like a $500 deductible on a policy where a $2,500 deductible would cut the premium by 15% and the business has enough cash reserve to absorb the difference without blinking. It looks like life insurance sized to replace gross income for thirty years when the mortgage is paid off in twelve and the kids are through college in eight. It looks like carrying full comprehensive and collision on a truck that's worth less than the annual premium.
+Coverage that has grown beyond what's needed rarely looks dramatic. It can look like a low deductible where healthy cash reserves could comfortably absorb a higher one. It can look like life insurance sized for a longer horizon than the debts and income needs it's meant to cover. Or it can look like full coverage on an older vehicle whose value has dropped well below what the coverage costs each year.
 
-Here's a simple comparison that shows how this plays out for two different clients:
+Here's a simple way to compare a common starting point with a right-sized approach:
 
-| Coverage type | Common default | Right-sized based on exposure |
+| Coverage type | Common starting point | Right-sized based on exposure |
 |---|---|---|
-| Auto/equipment deductible | $500 | $2,500, backed by 3 months of cash reserve |
-| Life insurance | 10x salary, flat | Income replacement gap plus outstanding debt, minus liquid assets |
-| Business liability | $1 million, standard | Matched to largest single asset or contract exposure |
-| Personal umbrella | Skipped or under-limits | Starts where auto/home liability ends, covers net worth above $500,000 |
+| Auto/equipment deductible | A standard, low deductible | A deductible your cash reserve can comfortably absorb |
+| Life insurance | A rule-of-thumb salary multiple | Income replacement need plus outstanding debt, minus liquid assets |
+| Business liability | A standard limit | Matched to your largest asset or contract exposure |
+| Personal umbrella | Skipped, or limits that don't line up | Begins where auto and home liability end, scaled to your net worth |
 
-The deductible decision alone is worth revisiting every year. Raising deductibles across a farm's property and equipment policies by even $1,000 per item can free up several hundred dollars a year in premium, money that's better used building the cash reserve that makes the higher deductible safe to carry in the first place. This is the same cash-flow thinking that comes up when clients ask whether to lease or buy a vehicle for the operation; it's worth reading how those numbers play out in [our breakdown of leasing versus buying a business vehicle](/resources/auto-leasing-vs-buying-which-makes-more-sense).
+It's worth revisiting deductibles every year. Premium savings from a higher deductible can go toward building the cash reserve that makes that choice comfortable. The same cash-flow thinking applies when you decide whether to lease or buy business vehicles and equipment.
 
 ## A risk-based approach for agribusiness and service businesses
 
-Farmers and agribusiness operators carry a specific set of exposures that generic insurance content doesn't address well: crop and hail coverage sized to actual planted acres and current commodity prices, equipment coverage that keeps pace with the replacement cost of a combine or planter (which has climbed sharply in the last five years), and liability coverage for hired labor during planting and harvest.
+Farmers and agribusiness operators carry specific exposures: crop and hail coverage sized to planted acres and current commodity prices, equipment coverage that keeps pace with replacement costs, and liability coverage for hired labor during planting and harvest.
 
-Service businesses have a different profile. Professional liability, sometimes called errors and omissions coverage, protects against claims tied to advice or work product, not physical property. A single-person consulting practice with $150,000 in revenue doesn't need the same property coverage as a farm operation, but it may need more liability protection relative to its size, since a lawsuit could wipe out several years of profit in one claim.
+Service businesses have a different profile. Professional liability, sometimes called errors and omissions coverage, protects against claims tied to advice or work product. A small consulting practice needs less property coverage than a farm, but may need more liability protection relative to its size.
 
-Both groups tend to overlook business interruption coverage until they need it. If a fire or equipment failure stops operations for six weeks, business interruption coverage replaces lost income during that window, not just the cost to repair or replace the damaged property. That's a gap worth closing before it becomes a crisis, not after.
+Both groups can benefit from a look at business interruption coverage, which is designed to replace lost income if a fire or equipment failure stops operations for a period of time. Policy terms vary, so review the details with your insurance professional.
 
 ## Running the numbers before you buy
 
-A proper insurance needs analysis starts with three numbers: your liquid net worth, your fixed net worth, and your annual cash flow after debt service. From there, you can work out how much of a given loss you could absorb without borrowing or liquidating assets, and how much needs to be transferred to an insurer.
+An insurance needs analysis starts with three pieces of information: liquid net worth, fixed net worth, and annual cash flow after debt service. From there, you can see how much of a loss you could absorb without borrowing or selling assets, and how much you may want to transfer to an insurer.
 
-This is also where insurance decisions intersect with tax planning. Business insurance premiums are generally deductible as an ordinary business expense, as outlined in [IRS Publication 535](https://www.irs.gov/publications/p535), which means the after-tax cost of a policy is often lower than the sticker price suggests. That doesn't mean more coverage is automatically the right call, but it does change the math when you're weighing a higher premium against a higher deductible.
+Insurance decisions also connect to tax planning. Many business insurance premiums may qualify as ordinary business expenses, as discussed in [IRS Publication 535](https://www.irs.gov/publications/p535), but treatment depends on the type of policy and your situation. Tax rules change, so the IRS website is the best place to confirm current guidance, and the [U.S. Small Business Administration](https://www.sba.gov) offers general small business planning resources.
 
-We pull these numbers directly from a client's books when we run this analysis, using the same real-time data available through TruCount's secure online platform. That means the insurance conversation happens with current numbers, not last year's estimate pulled from memory.
+We pull these numbers from your books through TruCount's secure online platform, so the conversation is based on current information rather than last year's estimate.
 
 ## How this fits into a full-service relationship
 
-Most insurance advice comes from an agent whose job is to sell a policy, not to weigh whether you need one. TruCount CPA PC isn't in the business of selling insurance. The value here is CFO-level financial insight delivered at a fraction of what an in-house controller would cost, applied to a decision that touches your net worth, your cash flow, and your tax return all at once.
+Insurance professionals bring valuable expertise on policies and pricing. Our firm complements that by bringing the financial picture. TruCount CPA PC offers CFO-level financial insight at a fraction of the cost of an in-house controller, applied to a decision that touches your net worth, cash flow, and tax return at once.
 
-For clients on a bundled monthly plan, this kind of risk review happens as part of the regular tax planning conversation, not as a separate project with its own invoice. It's one more reason full-service accounting beats a once-a-year tax filing relationship: the person reviewing your coverage already knows your equipment list, your revenue, and your debt schedule, because they've been looking at it all year.
+For clients on a bundled monthly plan with a fixed fee, this kind of risk review fits naturally into our year-round tax and business advice, so there are no billing surprises. Because we work with your equipment, revenue, and debt information throughout the year, our firm can help you see where coverage supports your goals.
 
-## Common Questions
+If you'd like a clearer picture of how your coverage lines up with your numbers, [schedule a coverage and cash flow review with TruCount CPA PC](/contact) and our team will walk through it with you.
 
-**How much insurance coverage do I actually need?**
-There's no universal percentage. Start by calculating your liquid net worth, your fixed assets at risk, and your annual cash flow after debt payments. Coverage should fill the gap between what a major loss would cost and what you could absorb without borrowing or selling assets.
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
 
-**Do I need business interruption insurance for a farm or service business?**
-If a fire, equipment failure, or extended illness would stop your income for more than a few weeks, business interruption coverage is worth pricing out. It replaces lost income during the shutdown, which standard property coverage doesn't do.
+**Q: How much insurance coverage do I need?**
+A: There's no universal formula. A helpful starting point is to look at your liquid net worth, the fixed assets you have at risk, and your annual cash flow after debt payments. Coverage can then help fill the gap between what a major loss would cost and what you could absorb on your own. Our firm can help organize those numbers.
 
-**Is business insurance tax deductible?**
-Generally yes. Business insurance premiums are typically deductible as an ordinary and necessary business expense under IRS guidelines outlined in [Publication 535](https://www.irs.gov/publications/p535). The specifics depend on the policy type and how the business is structured.
+**Q: What is an insurance needs analysis?**
+A: An insurance needs analysis compares your potential losses with your financial resources. It looks at liquid net worth, fixed net worth, and annual cash flow after debt service to show how much risk you could absorb and how much you may want to transfer to an insurer. A licensed insurance professional can then match policies to those needs.
 
-**How often should I review my coverage?**
-At least once a year, and any time your asset base, revenue, or employee count changes meaningfully. A combine purchase, a new hire, or a jump in land value are all good triggers for a fresh review rather than waiting for renewal season.
+**Q: Do farms and service businesses need business interruption coverage?**
+A: It's worth discussing if a fire, equipment failure, or extended absence would pause your income for a period of time. Business interruption coverage is designed to replace lost income during a shutdown, which standard property coverage may not do. Policy terms vary, so review the details with a licensed insurance professional.
 
-If your coverage hasn't been reviewed against your actual numbers in a while, or you're not sure whether you're overpaying for protection you don't need, [reach out to TruCount CPA PC](/contact) and let's run the analysis together.
+**Q: Is business insurance tax deductible?**
+A: Many business insurance premiums may qualify as ordinary and necessary business expenses, as discussed in [IRS Publication 535](https://www.irs.gov/publications/p535). Treatment depends on the type of policy and how your business is structured. Tax rules change, so confirm current guidance at irs.gov, and our firm can help you apply it to your situation.
+
+**Q: How often should I review my insurance coverage?**
+A: A yearly review is a good habit, along with any time your assets, revenue, or employee count changes meaningfully. Buying equipment, hiring a new team member, or a change in land value can all be good triggers for a fresh look, rather than waiting for renewal season.
+
+**Q: How can TruCount CPA PC help with insurance planning?**
+A: We are not an insurance agency, so we don't sell policies. Our firm brings the financial picture: CFO-level insight at a fraction of the cost of an in-house controller, current numbers from our secure online platform, and year-round tax and business advice. Clients on a bundled monthly plan get a fixed fee, so there are no billing surprises.
