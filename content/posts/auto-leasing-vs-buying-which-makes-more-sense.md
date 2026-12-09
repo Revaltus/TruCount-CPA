@@ -5,8 +5,8 @@ date: 2026-09-03
 content_type: blog
 author: "Julie Underwood"
 excerpt: "A friendly overview of leasing versus buying a vehicle, covering cash flow, Section 179 considerations, and driving habits for individuals, farmers, and service businesses."
-image: farm-truck-parked-driveway.jpg
-image_alt: "Pickup truck parked in a farm driveway, representing the choice between leasing and buying a business vehicle"
+image: auto-buy-vs-lease.jpg
+image_alt: "Car salesperson handing over the keys to a new car owner."
 tags: ["Tax Planning", "Small Business", "Agribusiness"]
 meta_title: "Lease vs Buy a Car: A CPA's Tax and Cash Flow Guide"
 meta_description: "Deciding between leasing and buying a vehicle? See how Section 179, driving habits, and cash flow shape the picture, from a Brookings, SD CPA firm."
