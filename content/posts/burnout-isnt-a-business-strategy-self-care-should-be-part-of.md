@@ -5,7 +5,7 @@ date: 2026-09-03
 content_type: blog
 author: "Julie Underwood"
 excerpt: "When you're running on empty, it's harder to make your best financial calls. Here's why protecting your rest is a smart safeguard for farmers and service business owners alike."
-image: exhausted-farmer-reviewing-paperwork-at-desk.jpg
+image: burnout.jpg
 image_alt: "A business owner sitting at a desk late at night reviewing financial paperwork, showing the toll of burnout on decision-making"
 tags: ["business owner wellness", "financial planning", "agribusiness", "small business growth"]
 meta_title: "Self-Care for Business Owners: A Financial Safeguard"
