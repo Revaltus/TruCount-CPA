@@ -5,8 +5,8 @@ date: 2026-09-22
 content_type: blog
 author: "TruCount CPA PC"
 excerpt: "A balanced investment portfolio takes ongoing rebalancing, not a one-time setup, especially for farmers and business owners whose wealth is already concentrated in land or equity."
-image: farmer-reviewing-financial-portfolio-documents.jpg
-image_alt: "Farmer and advisor reviewing investment portfolio balance sheet at a desk"
+image: investment-portfolio.jpg
+image_alt: "Man at desk reviewing investment portfolio on computer"
 tags: ["investment planning", "tax strategy", "farm finance", "portfolio management"]
 meta_title: "Balanced Investment Portfolio: Why Rebalancing Matters"
 meta_description: "Learn why a balanced investment portfolio benefits from regular rebalancing, and how timing ties into farm and business tax planning with our Brookings, SD team."
