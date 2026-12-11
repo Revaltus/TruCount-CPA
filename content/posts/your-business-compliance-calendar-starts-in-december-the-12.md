@@ -20,13 +20,11 @@ faq_block: [{"question":"What is a small business compliance calendar?","answer"
 ---
 Running a business is full of competing priorities. Harvest runs into November, client work builds toward year-end, and January filing dates can slip past even the most organized owner. A one-page calendar that lists every federal, state, payroll, and entity deadline gives you a clear view of the year, and December is a great time to build it. The year-end numbers are taking shape, and you still have time to act on what the calendar shows.
 
-This guide is written for farms, agribusinesses, and professional service businesses in Brookings and across the Midwest.
-
 ## Why December is a smart month to build the calendar
 
 A date spotted in December leaves plenty of time to plan for it. Some year-end choices, like contract timing, equipment purchases, and retirement plan contributions, are tied to December 31, so the calendar and the year-end plan work best together.
 
-Timing helps cash flow, too. If you know in December that the Q4 estimated payment is due January 15, you can set money aside from year-end revenue or fall grain sales ahead of time.
+Timing helps cash flow, too. Knowing in December that the Q4 estimate is due January 15 lets you set money aside from fall grain sales or year-end revenue.
 
 ## The farm dates worth putting on the calendar early
 
@@ -65,7 +63,7 @@ South Dakota has its own set of dates to add alongside the federal ones.
 
 - **Annual report:** Each LLC or corporation files with the South Dakota Secretary of State by the first day of its formation anniversary month. If you have a farm LLC, a land-holding entity, and an equipment company, that can be three different months.
 - **Sales tax:** Monthly filers report by the 20th of the following month. Farms that sell direct, do custom work, or run a retail side should confirm their filing frequency on their Department of Revenue account.
-- **Property tax:** The county treasurer collects in two halves, with payments due April 30 and October 31. Missing either costs you interest.
+- **Property tax:** The county treasurer collects in two halves, with payments due April 30 and October 31. Late payments may add interest.
 - **State unemployment reports:** These are quarterly and generally due at the end of the month after each quarter closes.
 - **Licenses and registrations:** Professional licenses, local permits, and ag-related registrations each renew on their own cycle. Put them in the same calendar so every renewal lives in one place.
 - **Beneficial ownership reporting:** FinCEN's rules for domestic companies have changed several times, so check the current status for your entities.
@@ -80,7 +78,7 @@ Deadlines are one side of the calendar. December is also a good time to plan ahe
 
 **Deferred grain contracts.** Cash-basis farms may be able to time income through a bona fide deferred payment contract. The contract terms matter, so our team reviews them with you and your CPA before anything is signed.
 
-**Income averaging.** Schedule J lets eligible farmers spread part of this year's farm income across prior years' tax brackets. It's elected on the return, but year-end income decisions affect how useful it is. Hypothetically, a farm with uneven income across several years may find it worth a look, while one with steady years may not.
+**Income averaging.** Schedule J lets eligible farmers spread part of this year's farm income across prior years' tax brackets. It's elected on the return, but year-end income decisions affect how useful it is.
 
 **Equipment and Section 179.** Equipment generally has to be placed in service by December 31, not just ordered, to count for the year. Deduction limits change, so review the current rules before a purchase, not after.
 
@@ -96,11 +94,11 @@ If you run an agribusiness such as a seed dealership or custom application compa
 
 For professional service businesses, such as an engineering practice or a dental or law office, the March 15 date for S corporations and partnerships matters because owners' personal returns depend on those K-1s. December planning often centers on owner compensation, distributions, and retirement contributions. Our team builds this planning around multi-entity structures, so the calendar reflects how your entities connect.
 
-For family operations where the next generation is taking on more of the work, the calendar is also a natural place to start the transition conversation. Our team supports multi-generational farm transitions, and a shared calendar gives everyone the same picture of what's due and who is handling it.
+For family operations where the next generation is taking on more of the work, a shared calendar is a natural place to start the transition conversation. Our team supports multi-generational farm transitions.
 
 ## Keeping the calendar alive after January
 
-A calendar works best when someone owns it all year. This is where a fixed monthly fee earns its keep. Because bookkeeping, payroll, tax planning, and advisory are bundled, the people who see your numbers each month are the same ones watching the dates. There's no hourly meter running when you call in April to ask whether the Q1 estimate should be higher.
+A calendar works best when someone owns it all year. This is where a fixed monthly fee earns its keep. Because bookkeeping, payroll, tax planning, and advisory are bundled, the people who see your numbers each month are the same ones watching the dates.
 
 Our secure online platform keeps the calendar, documents, and current financials in one place, so you and your accountant are looking at the same figures in real time. If a mid-year sale or equipment purchase changes your estimated tax picture, we adjust the plan instead of waiting for the return. That year-round advice, at a CFO level and a fraction of the cost of hiring one, is the point of the whole arrangement.
 
