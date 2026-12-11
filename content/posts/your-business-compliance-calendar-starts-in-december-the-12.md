@@ -108,7 +108,7 @@ Our secure online platform keeps the calendar, documents, and current financials
 
 **Do farmers have to make estimated tax payments?**
 
-Most do, but qualifying farmers have an exception. If at least  of your gross income comes from farming, you can skip the quarterly estimates by filing and paying in full by March 1. You can also make one payment by January 15. We compare both options against your cash position each December.
+Most do, but qualifying farmers have an exception. Qualifying farmers may have options such as filing and paying by March 1 or making a single payment by January 15. Review the choice with your CPA each December.
 
 **Which payroll forms does a farm file?**
 
