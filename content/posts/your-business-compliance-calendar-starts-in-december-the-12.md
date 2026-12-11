@@ -16,6 +16,7 @@ secondary_keywords: ["small business tax deadlines", "annual compliance checklis
 canonical_url: https://trucountcpa.com/resources/your-business-compliance-calendar-starts-in-december-the-12
 schema_markup: "FAQPage"
 answer_block: "A business compliance calendar for a farm lists every federal, payroll, state, and entity deadline in one place, including farm-specific rules like the January 15 or March 1 estimated tax choice and the annual Form 943. Build it in December, while you can still act on year-end moves like deferred grain contracts and equipment purchases."
+faq_block: [{"question":"What is a small business compliance calendar?","answer":"A small business compliance calendar is a single list of the federal, payroll, state, and entity deadlines your business needs to meet during the year. Farms, agribusinesses, and professional service practices each have slightly different dates, so a calendar built around your actual entities and payroll setup is the most useful version."},{"question":"Why build the calendar in December?","answer":"December leaves time to act. Year-end choices such as contract timing, equipment purchases, and retirement plan contributions are tied to December 31, and you can set aside cash for January payments ahead of time. Reviewing the calendar with your CPA in December helps you see what is coming."},{"question":"Do farmers have different estimated tax options?","answer":"Qualifying farmers may have options that other businesses do not, such as filing and paying by March 1 instead of making estimates, or making a single payment by January 15. Eligibility and fit depend on your situation, so we recommend reviewing the choice with your CPA each December."},{"question":"Which payroll forms might a farm or agribusiness file?","answer":"Farm employers generally report farm wages on Form 943 annually, while non-farm employees are reported on Form 941 each quarter, with Form 940 for federal unemployment tax. Operations with both kinds of workers may file several forms, so an annual payroll setup review is a helpful habit."},{"question":"How does the calendar differ for professional service businesses?","answer":"Professional service businesses such as engineering, dental, or law practices usually file Form 941 quarterly and may use more outside contractors. Entity dates like March 15 for S corporations and partnerships matter because owners' personal returns depend on K-1s. December planning often focuses on owner compensation and retirement contributions."},{"question":"What South Dakota dates should I add to my calendar?","answer":"Common South Dakota items include the annual report filed with the Secretary of State in each entity's anniversary month, sales tax filings if they apply, county property tax payments due April 30 and October 31, quarterly state unemployment reports, and license or permit renewals. Confirm each one for your business."},{"question":"How can TruCount CPA help keep my calendar current?","answer":"Our team bundles bookkeeping, payroll, tax planning, and advisory services into one fixed monthly fee, so the people who see your numbers each month also watch your dates. Our secure online platform keeps documents and financials in one place, and we adjust your plan as your year changes."}]
 ---
 Most farmers who pay a late-filing penalty aren't careless. Harvest runs into November, fall fieldwork follows, and the Form 943 and W-2s that are due January 31 never make it onto anyone's radar. The penalty shows up in March, and it was avoidable the whole time. The fix is a one-page calendar that lists every federal, state, payroll, and entity deadline for the year, and December is the cheapest month to build it. The crop is in the bin, the year-end numbers are taking shape, and you still have time to act on what the calendar shows.
 
@@ -118,3 +119,27 @@ By early December at the latest, and ideally earlier. Deferred contracts, equipm
 ## Build your calendar before January
 
 If you'd like a calendar built around your actual operation, with every entity, payroll form, and state date mapped, [contact TruCount CPA PC](/contact) in Brookings. We'll walk through your year with you, show you what's due and when, and flag the December moves worth making before the books close.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What is a small business compliance calendar?**
+A: A small business compliance calendar is a single list of the federal, payroll, state, and entity deadlines your business needs to meet during the year. Farms, agribusinesses, and professional service practices each have slightly different dates, so a calendar built around your actual entities and payroll setup is the most useful version.
+
+**Q: Why build the calendar in December?**
+A: December leaves time to act. Year-end choices such as contract timing, equipment purchases, and retirement plan contributions are tied to December 31, and you can set aside cash for January payments ahead of time. Reviewing the calendar with your CPA in December helps you see what is coming.
+
+**Q: Do farmers have different estimated tax options?**
+A: Qualifying farmers may have options that other businesses do not, such as filing and paying by March 1 instead of making estimates, or making a single payment by January 15. Eligibility and fit depend on your situation, so we recommend reviewing the choice with your CPA each December.
+
+**Q: Which payroll forms might a farm or agribusiness file?**
+A: Farm employers generally report farm wages on Form 943 annually, while non-farm employees are reported on Form 941 each quarter, with Form 940 for federal unemployment tax. Operations with both kinds of workers may file several forms, so an annual payroll setup review is a helpful habit.
+
+**Q: How does the calendar differ for professional service businesses?**
+A: Professional service businesses such as engineering, dental, or law practices usually file Form 941 quarterly and may use more outside contractors. Entity dates like March 15 for S corporations and partnerships matter because owners' personal returns depend on K-1s. December planning often focuses on owner compensation and retirement contributions.
+
+**Q: What South Dakota dates should I add to my calendar?**
+A: Common South Dakota items include the annual report filed with the Secretary of State in each entity's anniversary month, sales tax filings if they apply, county property tax payments due April 30 and October 31, quarterly state unemployment reports, and license or permit renewals. Confirm each one for your business.
+
+**Q: How can TruCount CPA help keep my calendar current?**
+A: Our team bundles bookkeeping, payroll, tax planning, and advisory services into one fixed monthly fee, so the people who see your numbers each month also watch your dates. Our secure online platform keeps documents and financials in one place, and we adjust your plan as your year changes.
