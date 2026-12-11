@@ -20,7 +20,7 @@ faq_block: [{"question":"Is self-care really a financial issue, or just a person
 
 *By TruCount CPA PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
 
-Picture a weeknight where the shop lights are off and you're at the dinner table with your family, fully present. Your books are current, your next tax move is already planned, and you're making decisions with a clear head. That's very doable, and protecting your energy is one of the smartest growth moves a farm or service business owner can make. A rested owner is the one who spots the opportunity, the deduction, and the deadline in time.
+Picture a night where the shop lights are off and you're at the dinner table with your family, fully present. Your books are current, your next tax move is already planned, and you're making decisions with a clear head. That's very doable, and protecting your energy is one of the smartest growth moves a farm or service business owner can make. A rested owner is the one who spots the opportunity, the deduction, and the deadline in time.
 
 Your judgment is among the most valuable assets in your business. Here's how to protect it so you and your business can keep thriving.
 
