@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "c-622bc2",
+      "name": "Farmers",
+      "slug": "farmers"
+    },
+    {
+      "id": "c-c9ea32",
+      "name": "Agribusiness Operators",
+      "slug": "agribusiness-operators"
+    },
+    {
+      "id": "c-c68df4",
+      "name": "Professional Services",
+      "slug": "professional-services"
+    }
+  ]
+}
