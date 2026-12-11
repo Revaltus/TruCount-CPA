@@ -104,20 +104,6 @@ A calendar works best when someone owns it all year. This is where a fixed month
 
 Our secure online platform keeps the calendar, documents, and current financials in one place, so you and your accountant are looking at the same figures in real time. If a mid-year sale or equipment purchase changes your estimated tax picture, we adjust the plan instead of waiting for the return. That year-round advice, at a CFO level and a fraction of the cost of hiring one, is the point of the whole arrangement.
 
-## Common Questions
-
-**Do farmers have to make estimated tax payments?**
-
-Most do, but qualifying farmers have an exception. Qualifying farmers may have options such as filing and paying by March 1 or making a single payment by January 15. Review the choice with your CPA each December.
-
-**Which payroll forms does a farm file?**
-
-Farm employers generally file Form 943 annually for farm wages, due January 31, along with W-2s. Non-farm employees run through Form 941 each quarter, and Form 940 covers federal unemployment tax. Operations with both kinds of workers often file all three, which is why payroll setup should be checked at least once a year.
-
-**When should I start planning for year-end taxes?**
-
-By early December at the latest, and ideally earlier. Deferred contracts, equipment placed in service, and prepaid inputs all need to happen by December 31 to count for the current year. Starting in December gives you time to see the projected tax number and decide which moves make sense.
-
 ## Build your calendar before January
 
 If you'd like a calendar built around your actual operation, with every entity, payroll form, and state date mapped, [contact TruCount CPA PC](/contact) in Brookings. We'll walk through your year with you, show you what's due and when, and flag the December moves worth making before the books close.
