@@ -17,6 +17,9 @@ canonical_url: https://trucountcpa.com/resources/zero-based-budgeting-for-real-l
 schema_markup: "FAQPage"
 answer_block: "Zero-based budgeting assigns every dollar of expected income to a specific job, including taxes, retirement, and reserves, so income minus assignments equals zero. For farmers, it works best when built around when cash actually arrives, with estimated taxes, deferred grain payments, and income averaging planned before the money is spent."
 ---
+
+*By TruCount CPA PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
+
 Most farm budgets break the same way. Someone pulls up last year's numbers, adds three percent, and calls it a plan. Then a deferred grain payment lands in January, the fertilizer bill shows up in March, and a tax bill nobody set aside arrives in April. The budget wasn't wrong so much as it was built on the wrong starting point.
 
 Zero-based budgeting starts somewhere else. You begin with the cash you expect to receive, your goals, and your tax picture, then give every dollar a job before the month (or the crop year) begins. For a farm family in Brookings County, where income comes in bursts and expenses come on a different schedule, it is one of the more practical ways to stop being surprised by your own money.
