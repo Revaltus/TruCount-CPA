@@ -16,6 +16,7 @@ secondary_keywords: ["year-end bookkeeping for taxes", "small business year-end 
 canonical_url: https://trucountcpa.com/resources/the-year-end-bookkeeping-checklist-that-makes-tax-season-bor
 schema_markup: "BlogPosting"
 answer_block: "A year-end bookkeeping checklist for small businesses starts with reconciling every bank, card, and loan account, then counting inventory and open work, gathering sales paperwork, documenting equipment purchases, and confirming payroll and 1099 details. Finish with a planning meeting with your CPA before December 31, while farm, agribusiness, and professional service decisions can still affect the tax result."
+faq_block: [{"question":"When should a small business start its year-end bookkeeping?","answer":"Many owners start in early to mid-November. That leaves time to reconcile accounts, count inventory or open work, and meet with your CPA before December 31. Starting earlier gives you more room to talk through options, whether you run a farm, an agribusiness, or a professional service firm."},{"question":"Do I need to close the books if I only use a CPA for taxes?","answer":"Yes. A tax return is only as complete as the records behind it. If your bookkeeping needs attention, our team can do catch-up work first, then move you to monthly bookkeeping so each December gets easier. Bundled services run on one fixed monthly fee."},{"question":"What records should a business keep for the IRS?","answer":"Keep bank and credit card statements, sales invoices, grain settlement sheets and scale tickets if you farm, contracts, equipment invoices, land closing statements, payroll records, and mileage logs. The IRS recordkeeping guidance says supporting documents should back up income and expense entries. One digital folder keeps them easy to find."},{"question":"How does year-end bookkeeping differ for farms, agribusinesses, and service firms?","answer":"Farms often focus on grain counts, contracts, inputs, and equipment. Agribusinesses add product inventory and supplier accounts. Professional service firms focus on receivables, unbilled work, payroll, and contractor payments. The core steps are the same: reconcile, document, and plan with your CPA before year-end."},{"question":"Can you help if my books are months behind?","answer":"Yes. Catch-up bookkeeping is a normal starting point for new clients. We reconcile each account, sort the transactions, and provide a clear profit report. Then we keep your books current each month, so year-end becomes a routine step."},{"question":"Why meet with a CPA before December 31?","answer":"Many tax decisions, such as timing income, prepaying expenses, or equipment purchases, depend on activity before year-end. A planning meeting with current numbers lets you review options with your CPA. Eligibility for any strategy depends on your specific facts."}]
 ---
 Most small business owners are not really dreading the tax return. They are dreading the week in January spent tracking down a settlement sheet, an invoice, or a record of a client payment. The return itself is mostly arithmetic, and a little organization in December can make the whole process smoother.
 
@@ -126,3 +127,24 @@ Yes. Catch-up bookkeeping is a normal starting point for new clients. We reconci
 ## Start January with books that are already done
 
 If your records are in good shape, this checklist is a tidy December afternoon. If they are not, you are not alone, and it is fixable. TruCount CPA PC has served Brookings farmers, agribusiness owners, and professional service firms since 2009, and Kristy and Brandi have been with the firm 13 years, bringing 51 years of collective accounting experience. We can take over cleanup, monthly bookkeeping, and year-round tax planning for one fixed monthly fee. [Schedule a year-end planning conversation](/contact) to talk through where your books stand before December 31.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: When should a small business start its year-end bookkeeping?**
+A: Many owners start in early to mid-November. That leaves time to reconcile accounts, count inventory or open work, and meet with your CPA before December 31. Starting earlier gives you more room to talk through options, whether you run a farm, an agribusiness, or a professional service firm.
+
+**Q: Do I need to close the books if I only use a CPA for taxes?**
+A: Yes. A tax return is only as complete as the records behind it. If your bookkeeping needs attention, our team can do catch-up work first, then move you to monthly bookkeeping so each December gets easier. Bundled services run on one fixed monthly fee.
+
+**Q: What records should a business keep for the IRS?**
+A: Keep bank and credit card statements, sales invoices, grain settlement sheets and scale tickets if you farm, contracts, equipment invoices, land closing statements, payroll records, and mileage logs. The IRS recordkeeping guidance says supporting documents should back up income and expense entries. One digital folder keeps them easy to find.
+
+**Q: How does year-end bookkeeping differ for farms, agribusinesses, and service firms?**
+A: Farms often focus on grain counts, contracts, inputs, and equipment. Agribusinesses add product inventory and supplier accounts. Professional service firms focus on receivables, unbilled work, payroll, and contractor payments. The core steps are the same: reconcile, document, and plan with your CPA before year-end.
+
+**Q: Can you help if my books are months behind?**
+A: Yes. Catch-up bookkeeping is a normal starting point for new clients. We reconcile each account, sort the transactions, and provide a clear profit report. Then we keep your books current each month, so year-end becomes a routine step.
+
+**Q: Why meet with a CPA before December 31?**
+A: Many tax decisions, such as timing income, prepaying expenses, or equipment purchases, depend on activity before year-end. A planning meeting with current numbers lets you review options with your CPA. Eligibility for any strategy depends on your specific facts.
