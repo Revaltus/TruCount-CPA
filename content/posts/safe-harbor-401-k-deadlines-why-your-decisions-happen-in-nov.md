@@ -1,86 +1,81 @@
 ---
-title: "Safe harbor 401(k) deadlines: why your decisions happen in November"
+title: "Safe harbor 401(k) deadlines for small businesses: why your decisions happen in November"
 slug: safe-harbor-401-k-deadlines-why-your-decisions-happen-in-nov
 date: 2026-12-14
 content_type: blog
 author: "Julie Underwood"
-excerpt: "For Brookings farm owners, the choices that make a safe harbor 401(k) work are due around December 1. Here is what to decide in November and why."
+excerpt: "For Brookings small business owners, including farms, agribusinesses, and professional service firms, the choices that make a safe harbor 401(k) work come due before year end. Here is what to line up in November."
 image: farmer-reviewing-retirement-plan-papers-harvest.jpg
 image_alt: "Farmer reviewing retirement plan paperwork at a desk during fall harvest season"
 tags: ["401(k)", "farm tax planning", "year-end planning", "retirement plans"]
 categories: [c-622bc2, c-c68df4]
-meta_title: "Safe Harbor 401(k) Deadlines for Farmers in Brookings SD"
-meta_description: "Safe harbor 401(k) deadlines hit around December 1. Learn notice rules, testing, and tax timing for farm owners in Brookings, SD, and what to decide now."
+meta_title: "Safe Harbor 401(k) Deadlines for Small Businesses in Brookings SD"
+meta_description: "Safe harbor 401(k) deadlines land before year end. Learn notice and testing basics for Brookings, SD farms, agribusinesses, and professional service firms."
 target_keyword: "safe harbor 401(k) deadlines"
-secondary_keywords: ["safe harbor 401(k) notice requirements", "401(k) nondiscrimination testing", "year-end 401(k) planning for business owners", "401(k) plan amendment deadline", "safe harbor 401(k) deadlines for Farmers"]
+secondary_keywords: ["safe harbor 401(k) notice requirements", "401(k) nondiscrimination testing", "year-end 401(k) planning for business owners", "401(k) plan amendment deadline", "safe harbor 401(k) deadlines for small businesses"]
 canonical_url: https://trucountcpa.com/resources/safe-harbor-401-k-deadlines-why-your-decisions-happen-in-nov
 schema_markup: "BlogPosting"
-answer_block: "For a calendar-year plan, a 3% nonelective safe harbor amendment is generally due about 30 days before year end, around December 1, and a match-based safe harbor needs notice and adoption before the plan year begins. A 4% nonelective can be adopted after year end. Farm owners should run a mock test and tax projection in October and November so the decision is made while options remain."
+answer_block: "For a calendar-year plan, a match-based safe harbor generally needs employee notice and adoption before the plan year begins, while a lower-level nonelective safe harbor amendment is generally due about a month before year end. A higher-level nonelective option can often be adopted after year end. Farms, agribusinesses, and professional service businesses can run a mock test and tax projection in October and November so the decision is made while options remain."
 ---
-A lot of Brookings-area farm owners think of their 401(k) as a December chore, something to fund when the combine is parked and the tax projection lands on the desk. For a safe harbor plan, though, the choices that matter most are due weeks before that. If your plan runs on the calendar year, the window to make some of those choices closes around December 1, which means the real decision happens in November.
+Many Brookings-area business owners think of their 401(k) as a December task, something to fund once the busy season slows and the tax projection lands on the desk. For a safe harbor plan, though, some of the most important choices come due weeks before that. If your plan runs on the calendar year, the window for some of them closes around the start of December, so the real decision happens in November.
 
-That timing collides with harvest, grain marketing, and the question of what to do with a big year's income. Here is how the safe harbor deadlines work, why they matter on a farm, and what to line up before the first frost turns into a December scramble.
+That timing overlaps with harvest and grain marketing for farms and agribusinesses, and with year-end billing and staffing decisions for professional service businesses. Here is how safe harbor deadlines work in general, why they matter across each of these kinds of businesses, and what to line up early so December feels calm.
 
-## What safe harbor does for a farm plan
+## What safe harbor does for a small business plan
 
-A standard 401(k) has to pass annual nondiscrimination testing. The tests compare what highly compensated employees contribute with what everyone else contributes. If the owners defer much more than the staff, the plan fails, and the owners get money refunded to them. That refund is taxable income, and it often arrives after you thought your tax picture was settled.
+A standard 401(k) has to pass annual nondiscrimination testing. The tests compare what highly compensated employees contribute with what everyone else contributes. If owners defer much more than staff, the plan can fail, and money may be refunded to the owners. That refund is taxable income, and it can arrive after your tax picture felt settled.
 
-A safe harbor 401(k) skips the deferral and match tests in exchange for a required employer contribution that is fully disclosed and vested on a set schedule. You pick the contribution formula, meet the deadlines, and the plan passes by design. See the [IRS 401(k) plan overview](https://www.irs.gov/retirement-plans/plan-sponsor/401k-plan-overview) for the baseline rules.
+A safe harbor 401(k) generally skips the deferral and match tests in exchange for a required employer contribution that follows set disclosure and vesting rules. You pick the contribution formula, meet the deadlines, and the plan is built to pass. See the [IRS 401(k) plan overview](https://www.irs.gov/retirement-plans/plan-sponsor/401k-plan-overview) for the baseline rules.
 
-Farms feel the testing problem more sharply than most businesses. A family operation might have two or three owner-family members earning meaningful pay and a handful of hired workers, some seasonal, who defer little or nothing. Family ownership also gets attributed between spouses, parents, and children, so people you think of as regular employees may be counted as highly compensated. That is exactly the setup where a failed test is likely.
+Each type of business we serve has its own testing story:
+
+- **Farmers:** Family operations often have several owner-family members and hired workers, some seasonal, who defer little. Family ownership can be attributed between spouses, parents, and children.
+- **Agribusiness operators:** Seasonal staffing swings and several related entities can change who counts as highly compensated.
+- **Professional service businesses:** Owners and a few key professionals may want to defer heavily while the rest of the team defers less.
 
 ## The deadlines, by type of safe harbor
 
-The deadline depends on which formula you choose. Dates below assume a plan year that matches the calendar year.
+The deadline depends on which formula you choose. The timing below is a general framework for a plan year that matches the calendar year, and your plan document and provider rules control the details.
 
-| Safe harbor type | Employer cost | Notice to employees | Adoption deadline |
-|---|---|---|---|
-| Basic match | 100% of the first 3% deferred, 50% of the next 2% | Required, 30 to 90 days before the plan year starts | Before the plan year begins |
-| Nonelective, 3% | 3% of pay to every eligible employee, whether or not they defer | Not required under current law | Up to 30 days before plan year end (about December 1) |
-| Nonelective, 4% | 4% of pay to every eligible employee | Not required | Up to the end of the following plan year |
+- **Match-based safe harbor:** Employee notice and plan adoption generally need to happen before the plan year begins. A match formula chosen in December is usually aimed at the following year, so the notice should go out well ahead of January.
+- **Lower-level nonelective safe harbor:** This is the most flexible for a fall decision. The amendment is generally adopted up to about a month before plan year end, once you know how the year is shaping up. It applies to every eligible employee, whether or not they defer.
+- **Higher-level nonelective safe harbor:** This option can generally be adopted after year end, which gives the longest runway. It typically costs more, so it often works as a fallback rather than a first choice.
 
-A few notes on that table.
-
-The match version is the one that bites. The notice window and the adoption date both fall before January 1, so a match formula you decide on in December is generally a year late. A farm that wants it for next year needs the notice out by mid-November at the latest, and earlier is safer.
-
-The 3% nonelective is the most flexible for a fall decision. You can adopt it by amendment late in the year once you know how the year is shaping up. The catch is that it costs you 3% of pay for every eligible employee, including those who never defer a dollar.
-
-The 4% nonelective gives you the longest runway because you can adopt it after year end. It also costs more, so it works as a rescue option for a plan that is heading toward a failed test, not as a first choice.
-
-Plan documents and provider rules add their own details, so treat these as the general framework and confirm against your specific plan. Our [retirement plan analysis](/what-we-do/advisory-services-old/retirement-plan-analysis) work starts with reading your actual document.
+Because plan documents and provider rules add their own details, please confirm timing against your specific plan. Our [retirement plan analysis](/what-we-do/advisory-services-old/retirement-plan-analysis) work starts with reading your actual document.
 
 ## Why November is when farm income comes into focus
 
-By early November, most Brookings-area operations have a decent read on yields, and many have already priced a good portion of the crop. That is the first time you can answer the question a safe harbor decision depends on: how much do I want to put away personally, and what will it cost to do it?
+By early November, most Brookings-area farms have a read on yields, agribusinesses have a clear view of the season, and professional service businesses can see how the year's billings are landing. That is when you can answer the question a safe harbor decision depends on: how much do I want to put away personally, and what will it cost to do it?
 
-Take a hypothetical corn and soybean operation with two owner-operators and six hired employees, three of them seasonal. The owners want to defer the maximum this year because harvest income came in strong. Without safe harbor, the deferral test might force a refund of part of those contributions in the spring. With a 3% nonelective contribution, the plan passes, and the cost is 3% of payroll for eligible employees. On a modest payroll that may be less than the tax the owners save, but only a projection shows it.
+Consider a hypothetical grain operation whose owners want to defer generously after a strong harvest. Without safe harbor, the deferral test might lead to a refund of part of those contributions in the spring. With a nonelective safe harbor contribution, the plan is built to pass, but the employer contribution becomes a real cost. A hypothetical professional service firm faces the same trade-off when its owners want to defer more than the team does. Whether the tax savings outweigh the cost is something only a projection built on your own numbers can show.
 
-That is why we run the tax projection and the plan decision together. The [IRS limits on 401(k) and profit-sharing contributions](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) change annually, and the employer contribution counts toward the overall cap, so a clean number matters.
+That is why our team looks at the tax projection and the plan decision together. The [IRS limits on 401(k) and profit-sharing contributions](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) change annually, and the employer contribution counts toward the overall cap, so current figures matter.
 
 ## Tying the plan to income averaging and deferred grain contracts
 
-Farm tax strategy rarely happens one piece at a time. Income averaging, deferred grain contracts, equipment purchases, and retirement contributions all pull on the same taxable income figure.
+Tax strategy rarely happens one piece at a time. For farmers, income averaging, deferred grain contracts, equipment purchases, and retirement contributions all pull on the same taxable income figure. Professional service businesses see the same effect with timing of billings, equipment, and owner compensation.
 
-Suppose a farmer defers a portion of grain sales into next year through a deferred payment contract. That lowers this year's income, which can change how valuable an extra retirement deferral is this year compared with next. Or suppose income averaging spreads a high-income year back over three prior years. The marginal rate the 401(k) deduction is competing against is not the one you assumed in August.
+Suppose a hypothetical farmer defers a portion of grain sales into next year through a deferred payment contract. That changes this year's income, which can change how valuable an extra retirement deferral is this year compared with next. Or suppose income averaging spreads a high-income year across prior years. The tax picture the 401(k) deduction fits into may look different than you assumed earlier in the season.
 
-If you adopt a nonelective safe harbor in November and then finalize your grain contract timing in December, you can fine-tune the owner deferral afterward. The employer contribution is the part with a deadline. The owner deferral, in most cases, can still be adjusted through payroll before year end. Getting the structural decision made first leaves room to adjust the rest.
+Making the structural plan decision in November and finalizing marketing or billing timing in December can work well together. The employer contribution is the part with a deadline, and the owner deferral can often still be adjusted through payroll before year end. Your tax advisor can help you confirm what fits your situation.
 
-## Seasonal and family employees change the math
+## Seasonal, family, and professional staff change the math
 
-The cost of a safe harbor plan depends on who is eligible. A few farm-specific points to check before choosing a formula:
+The cost of a safe harbor plan depends on who is eligible. A few points to check before choosing a formula:
 
 ![Farm employees working in a field during fall harvest](/content-assets/farm-workers-in-grain-field.jpg)
 
-- **Eligibility rules.** Plans can generally require age 21 and one year of service, and part-time rules apply once an employee reaches a set number of hours across consecutive years. Seasonal workers often fall outside, but not always. Check your plan's actual language.
-- **Family on payroll.** A spouse or adult child who works in the operation and is paid through the business is an employee for plan purposes. They may qualify for the employer contribution and count in testing.
-- **Ownership attribution.** If a parent and child both work in the operation, the child can be treated as owning the parent's share. That may push the child into the highly compensated group even with modest pay.
-- **Sole proprietor farms.** If the only people involved are you and a spouse, a solo 401(k) may fit better than a full safe harbor plan and carries fewer filing steps.
+- **Eligibility rules.** Plans can set age and service requirements, and part-time rules also apply. Seasonal farm and agribusiness workers may or may not be eligible, so check your plan's actual language.
+- **Family on payroll.** A spouse or adult child who works in the business and is paid through it is an employee for plan purposes, and may qualify for the employer contribution and count in testing.
+- **Ownership attribution.** When family members both work in the business, one may be treated as owning the other's share, which can affect who is considered highly compensated.
+- **Professional service teams.** Associates, administrative staff, and part-time team members each have eligibility paths worth reviewing.
+- **Very small owner-only businesses.** If the only people involved are you and a spouse, a solo 401(k) may be worth comparing with a full safe harbor plan.
 
-This is where the entity matters too. A farm that runs through a partnership or an S corporation, with a separate land-holding entity, may need to look at controlled-group rules before deciding who counts. Julie Underwood, CPA, spends a good share of her time on multi-entity agribusiness structures, and plan eligibility across entities is a common topic.
+Entity structure matters too. A farm or agribusiness that runs through a partnership or S corporation, with a separate land-holding entity, may need to look at controlled-group rules before deciding who counts. Our team enjoys working through multi-entity structures like these, and the same questions can come up for professional service owners with more than one company.
 
 ## What to do between now and December 1
 
-Here is the order of operations we use with clients in a plan year that follows the calendar:
+Here is a sample order of operations for a plan year that follows the calendar:
 
 1. **Early October:** pull payroll data and year-to-date deferrals, and flag who is highly compensated, including family attribution.
 2. **Mid October:** run a preliminary tax projection that includes grain sales, deferred contracts, and expected equipment purchases.
@@ -89,15 +84,13 @@ Here is the order of operations we use with clients in a plan year that follows 
 5. **Mid November:** sign the plan amendment and send employee notices where required, ahead of the December 1 date.
 6. **December:** fine-tune owner deferrals once marketing decisions are final.
 
-If you are planning to start a match-based safe harbor for next year, flip that timeline forward: the notice has to be in employees' hands before the plan year begins, so the decision is a fall one regardless.
-
-Our [year-end bookkeeping checklist](/resources/the-year-end-bookkeeping-checklist-that-makes-tax-season-bor) pairs well with this. Clean payroll and deferral records make mock testing quick, and the [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december-the-12) helps you put plan deadlines next to everything else due that month.
+If you are planning a match-based safe harbor for next year, the notice generally needs to reach employees before the plan year begins, so the decision is a fall one regardless. Clean payroll and deferral records make mock testing quick, and our bundled bookkeeping and payroll support keeps those records current all year.
 
 ## What happens if you miss the window
 
-Missing the safe harbor deadline does not mean the plan collapses. It usually means the plan reverts to standard testing for that year. If the test fails, the plan has to correct by refunding excess contributions to the highly compensated employees, or by making additional contributions for the other employees. Refunds made within about two and a half months after year end generally avoid an added employer excise tax, so the corrective timeline starts in January, and it lands right on top of tax-prep season.
+Missing the safe harbor deadline does not mean the plan collapses. It usually means the plan reverts to standard testing for that year. If the test does not pass, the plan generally has to correct by refunding excess contributions to highly compensated employees or by making additional contributions for other employees. Corrections have their own timelines that begin after year end, right as tax preparation season gets going.
 
-The cost is not only the refund. Owners who counted on a deduction lose part of it, and the money returned is taxed as income. For a farm that has already finalized equipment purchases and grain contract timing, that is an unwelcome surprise. It is also a surprise a November mock test would have caught.
+The impact is not only the refund. Owners who planned around a deduction may see part of it change, and returned money is taxed as income. A November mock test helps you see that possibility while you still have options.
 
 ## Common Questions
 
@@ -119,4 +112,4 @@ It depends on your payroll and how many employees defer. A match costs money onl
 
 ## Get your plan decision made before December
 
-If your 401(k) is running on a calendar year, the next few weeks are when the choices still have options. TruCount CPA PC in Brookings can run a mock test, compare formulas against your tax projection, and handle the amendment and notice timing alongside your year-end tax planning. [Reach out through our contact page](/contact) and we will pull your numbers together before the deadline passes.
+If your 401(k) runs on a calendar year, the next few weeks are when your choices are still open. Our team at TruCount CPA PC in Brookings can help farms, agribusinesses, and professional service businesses run a mock test, compare formulas against a tax projection, and keep amendment and notice timing alongside year-end tax planning. [Reach out through our contact page](/contact) and we will pull your numbers together before the deadline passes.
