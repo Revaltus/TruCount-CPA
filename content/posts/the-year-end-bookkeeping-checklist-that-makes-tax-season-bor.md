@@ -126,7 +126,7 @@ Yes. Catch-up bookkeeping is a normal starting point for new clients. We reconci
 
 ## Start January with books that are already done
 
-If your records are in good shape, this checklist is a tidy December afternoon. If they are not, you are not alone, and it is fixable. TruCount CPA PC has served Brookings farmers, agribusiness owners, and professional service firms since 2009, and Kristy and Brandi have been with the firm 13 years, bringing 51 years of collective accounting experience. We can take over cleanup, monthly bookkeeping, and year-round tax planning for one fixed monthly fee. [Schedule a year-end planning conversation](/contact) to talk through where your books stand before December 31.
+If your records are in good shape, this checklist is a tidy December afternoon. If they are not, you are not alone, and it is fixable. TruCount CPA PC has served Brookings farmers, agribusiness owners, and professional service firms since 2009, and our team brings 51 years of collective accounting experience. We can take over cleanup, monthly bookkeeping, and year-round tax planning for one fixed monthly fee. [Schedule a year-end planning conversation](/contact) to talk through where your books stand before December 31.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
