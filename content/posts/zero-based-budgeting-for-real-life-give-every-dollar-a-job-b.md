@@ -102,7 +102,7 @@ Then keep the routine simple. Weekly, check what came in and assign it. Monthly,
 
 ## Start the year knowing where every dollar goes
 
-TruCount CPA PC has worked with farmers, agribusiness operators, and professional service owners in Brookings since 2009, and our team has 51 years of collective accounting experience. If you would like help building a zero-based plan that includes your tax picture, [contact us](/contact) and we will walk through your numbers together, with the real-time data access and year-round advice that keep the plan working well beyond the first month.
+TruCount CPA PC has worked with farmers, agribusiness operators, and professional service owners in Brookings since 2009, and our team brings many years of collective accounting experience. If you would like help building a zero-based plan that includes your tax picture, [contact us](/contact) and we will walk through your numbers together, with the real-time data access and year-round advice that keep the plan working well beyond the first month.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
