@@ -96,7 +96,7 @@ The common thread is timing. Tax savings you plan for during the year can become
 
 A zero-based budget works well with a reserve line, because every business meets the unexpected: a planter breakdown, a hail storm, a price change between contract and delivery, a slow-paying client, or a key equipment failure.
 
-Pair the reserve with a calendar. Estimated payment dates, property tax installments, payroll filings, and loan due dates all belong on one page, so nothing sneaks up on you. Our [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december-the-12) is a helpful place to start mapping those dates.
+Pair the reserve with a calendar. Estimated payment dates, property tax installments, payroll filings, and loan due dates all belong on one page, so nothing sneaks up on you. Our team can help you map those dates in your secure online platform.
 
 Then keep the routine simple. Weekly, check what came in and assign it. Monthly, compare plan to actual and adjust. Quarterly, see whether taxes are tracking. A short, regular check-in keeps the plan current and saves you a big catch-up later.
 
