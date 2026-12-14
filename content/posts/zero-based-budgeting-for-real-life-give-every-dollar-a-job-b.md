@@ -100,24 +100,6 @@ Pair the reserve with a calendar. Estimated payment dates, property tax installm
 
 Then keep the routine simple. Weekly, check what came in and assign it. Monthly, compare plan to actual and adjust. Quarterly, see whether taxes are tracking. A short, regular check-in keeps the plan current and saves you a big catch-up later.
 
-## Common Questions
-
-**What is zero-based budgeting?**
-
-Zero-based budgeting means assigning every dollar of expected income to a specific purpose before the period starts, so income minus assigned amounts equals zero. Savings, taxes, and reserves count as assignments. It differs from traditional budgeting because you build from goals and expected cash instead of adjusting last period's spending.
-
-**How do you budget for irregular income like farm sales?**
-
-Budget by when cash actually arrives, not when the sale happens. Use conservative estimates, assign a steady monthly draw to the household, and park the difference in a reserve account. That way a strong harvest month and a quiet winter month both fund the same predictable family draw.
-
-**How much should I set aside for taxes?**
-
-It depends on your entity, deductions, and other income, so there is no single percentage. Many self-employed households start by reserving a share of every dollar of net profit, then refine it using an IRS withholding estimate or a CPA's projection. In the sample above, about 22 percent of the draw went to tax.
-
-**Can a zero-based budget work for a farm family with an off-farm job?**
-
-Yes. List the off-farm wages and withholding alongside farm income, check withholding against the whole household's tax picture, and assign any shortfall to a tax reserve. Combining the two incomes in one plan prevents the common problem of a paycheck that covers its own tax but not the farm's.
-
 ## Start the year knowing where every dollar goes
 
 TruCount CPA PC has worked with farmers, agribusiness operators, and professional service owners in Brookings since 2009, and our team has 51 years of collective accounting experience. If you would like help building a zero-based plan that includes your tax picture, [contact us](/contact) and we will walk through your numbers together, with the real-time data access and year-round advice that keep the plan working well beyond the first month.
