@@ -21,9 +21,9 @@ faq_block: [{"question":"When should a small business start its year-end bookkee
 
 *By TruCount CPA PC, Accounting, tax and advisory firm in South Dakota, serving clients in the Brookings area and throughout the Midwest*
 
-Most small business owners are not really dreading the tax return. They are dreading the week in January spent tracking down a settlement sheet, an invoice, or a record of a client payment. The return itself is mostly arithmetic, and a little organization in December can make the whole process smoother.
+Most small business owners are not really dreading the tax return. They are dreading the week in January spent tracking down a settlement sheet, an invoice, or a record of a client payment. A little organization in December can make the whole process smoother.
 
-A focused December close-out routine helps. Whether you farm, run an agribusiness, or own a professional service firm, here is the checklist our team shares with Brookings-area clients, in the order that saves the most time.
+Whether you farm, run an agribusiness, or own a professional service firm, a focused December close-out helps. Here is a routine our team shares with Brookings-area clients, in the order that tends to save the most time.
 
 ## Why December is the last good time to fix your books
 
@@ -31,7 +31,7 @@ Many farms and small businesses report on the cash method, which means the calen
 
 That is why closing the books in December rather than February is so helpful. Current numbers make it easier to talk through decisions like prepaying expenses, timing income, or buying equipment before year-end.
 
-Clean books in December turn open questions into clear choices. Our bundled services run on a fixed monthly fee, so there are no billing surprises, and the more organized the file, the more of our time goes to planning.
+Our bundled services run on a fixed monthly fee, so there are no billing surprises, and the more organized your file, the more of our time goes to planning.
 
 ## The December close-out at a glance
 
@@ -53,7 +53,7 @@ Farms and agribusinesses often have many accounts, and professional service firm
 
 While you reconcile, clear out the "uncategorized" bucket. If a charge is personal, label it as a draw. If you are not sure what a charge was, track down the invoice now while the details are fresh.
 
-The IRS publishes plain-language guidance on [recordkeeping for small businesses](https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping), and the short version applies to farms too: keep records that show income and expenses, and keep the supporting documents with them.
+The IRS publishes plain-language guidance on [recordkeeping for small businesses](https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping): keep records that show income and expenses, along with the supporting documents.
 
 ## Count what you own: grain, livestock, and inputs
 
@@ -61,7 +61,7 @@ Your books should reflect what is actually on hand on December 31. For farms, th
 
 ![Steel grain bins standing on a Midwest farm, where year-end bushel counts are measured](/content-assets/grain-bins-on-midwest-farm.jpg)
 
-Write the numbers down with the date and who measured them. Next year, you will want a comparison, and your lender may ask for the same figures when they set your operating line.
+Write the numbers down with the date and who measured them, so you have a comparison next year.
 
 If you prepaid inputs this fall, note the invoice dates and what was delivered. The IRS has specific rules for prepaid supplies, so keep paperwork showing what was bought and when, and review it with your CPA.
 
@@ -79,7 +79,7 @@ Both are easier to evaluate with current books and a conversation before the yea
 
 ## Sort out equipment, land, and the paperwork behind them
 
-Gather the purchase invoices for every piece of equipment you bought or sold this year, along with financing paperwork. Section 179 and bonus depreciation decisions depend on the in-service date, not the date you signed the order, so write down when each machine actually started working.
+Gather purchase invoices for equipment you bought or sold this year, along with financing paperwork. Section 179 and bonus depreciation decisions often turn on the in-service date rather than the order date, so write down when each machine started working and review it with your CPA.
 
 For pickups and other vehicles used partly for business, a mileage log helps support your deduction.
 
@@ -103,33 +103,15 @@ Our team also supports farms and agribusinesses with more than one entity, such 
 
 ## Hold one planning meeting before December 31
 
-Once the books are current, run a year-to-date profit report and look at it with your CPA. This is the meeting where the checklist pays off. We can see what taxable income looks like, then decide together whether to defer grain, prepay inputs, make a retirement plan contribution, buy equipment, or leave things as they are.
+Once the books are current, run a year-to-date profit report and look at it with your CPA. This is the meeting where your preparation pays off. We can review where taxable income stands, then talk through options such as deferring grain, prepaying inputs, a retirement plan contribution, an equipment purchase, or leaving things as they are.
 
 Because our clients share documents through a secure online platform, we can see your numbers in real time, so this conversation can happen in the first or second week of December instead of waiting on a stack of papers. It is also part of our year-round tax advice, not a separate project with its own invoice.
 
 The point of all this is a boring January. No scramble, no surprises, and a return that matches what you already expected. The tagline on our door says it plainly: clear numbers, confident decisions, more time to run the business you built.
 
-## Common Questions
-
-**When should a farm start its year-end bookkeeping?**
-
-Start in early to mid-November. That leaves time to reconcile accounts, count grain, and meet with your CPA while you can still make tax moves before December 31. Waiting until the first week of January means you can only report what already happened, not shape it.
-
-**Do I need to close the books if I only hire a CPA for taxes?**
-
-Yes, and the books are usually the bigger job. A return is only as accurate as the records behind it. If your bookkeeping is behind, we can do catch-up work first, then move you to monthly bookkeeping so December gets easier every year.
-
-**What records should a farmer keep for the IRS?**
-
-Keep bank and credit card statements, grain settlement sheets, scale tickets, contracts, equipment invoices, land closing statements, payroll records, and mileage logs. The IRS recordkeeping page says supporting documents should back up every income and expense entry. Keep them in one digital folder so they are easy to find later.
-
-**Can you clean up books that are already months behind?**
-
-Yes. Catch-up bookkeeping is a normal starting point for new clients. We reconcile each account back to the beginning of the year, sort the transactions, and give you a clear profit report. Then we keep it current each month so you do not face the same pile next December.
-
 ## Start January with books that are already done
 
-If your records are in good shape, this checklist is a tidy December afternoon. If they are not, you are not alone, and it is fixable. TruCount CPA PC has served Brookings farmers, agribusiness owners, and professional service firms since 2009, and our team brings many years of collective accounting experience. We can take over cleanup, monthly bookkeeping, and year-round tax planning for one fixed monthly fee. [Schedule a year-end planning conversation](/contact) to talk through where your books stand before December 31.
+If your records are in good shape, year-end is a tidy December afternoon. If they need some attention, that is very fixable. TruCount CPA PC has served Brookings farmers, agribusiness owners, and professional service firms since 2009, and our team brings many years of collective accounting experience. We can take over cleanup, monthly bookkeeping, and year-round tax planning for one fixed monthly fee. [Schedule a year-end planning conversation](/contact) to talk through where your books stand before December 31.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
