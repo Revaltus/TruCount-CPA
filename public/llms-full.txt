@@ -1433,6 +1433,555 @@ If you're organized, personable, and ready to help farmers, agribusiness owners,
 
 ## Resources
 
+### DIY tax filing mistakes farmers make, and how to catch them before you file
+URL: /resources/diy-tax-filing-7-mistakes-how-to-avoid-them
+
+Tax software is very good at arithmetic. It carries the one, flags a missing Social Security number, and shows your refund to the penny. What it can't do is notice that the grain you sold in December was under a deferred contract, that the land you bought last spring came with a soil-fertility story, or that your son's first year on the payroll changes more than one line. If you farm near Brookings, those are the details that decide whether your return is right, and the software never asks about them.
+
+Below are seven DIY filing mistakes we see in farm returns, how to spot each one before you file, and when it's time to hand the job to someone who knows ag.
+
+## Software checks the math, not the farm
+
+Consumer tax programs run on an interview. They ask generic questions, you pick the closest answer, and the program fills in forms. That works when income arrives on a W-2. It works less well when your year includes co-op patronage dividends, a Commodity Credit Corporation loan, crop insurance proceeds, cash rent, custom hire work, and a feed bill that straddles two calendar years.
+
+The program will accept whatever you type, and a wrong answer that passes its error check is still a wrong answer. That is how returns end up with IRS notices or, quietly, with a bigger tax bill than necessary.
+
+## Mistake 1: Sorting farm income into the wrong bucket
+
+Software asks "Did you receive a 1099?" and then drops the amount somewhere. Farm income needs more care than that. Cash rent on ground you lease out generally belongs on a different schedule than crops you raised and sold. Livestock you raised is treated differently from livestock you bought for resale. Crop insurance proceeds from a disaster year may be eligible for a one-year deferral, but only if you make the election and attach the right statement.
+
+Deferred grain contracts are the classic trap. A cash-basis farmer who signs a contract in the fall and gets paid in January can push that income into the next tax year. Whether it actually defers depends on how the contract is written and when the money is available to you. If a buyer will pay sooner on request, the IRS can argue you had the income already. The time to check is before the grain leaves the bin, not when you are entering a 1099 in March.
+
+**How to spot it:** Lay out every 1099 and settlement sheet next to your schedule. If any dollar of income can't be traced to a specific line, stop and sort it out first.
+
+## Mistake 2: Skipping strategies the software never suggests
+
+Software fills in what you tell it to. It rarely says, "Have you considered this?" On a farm return, that silence is expensive.
+
+**Income averaging.** Schedule J lets you spread part of this year's farm income over the three prior years' tax brackets. After two lean years and one strong one, it can pull income out of your top bracket. Some programs include the form, but few explain when it helps. The decision involves your last three returns, your expected income, and how it interacts with other elections.
+
+**Excess fertility.** If you bought land with unusually high soil fertility, part of the price may be allocated to that fertility rather than to the dirt itself. That can change how the cost is recovered, but it takes soil tests and documentation. No software interview has a box for it.
+
+**R&D credit.** Trialing new seed varieties, testing a different tillage or nutrient approach, or building out precision ag practices can sometimes qualify as research activity. Most farmers have never heard the credit applies to them. [Our R&D tax credit page](/what-we-do/advisory-services-old/r-and-d-tax-credits) explains how we look for qualifying work.
+
+**Section 179.** Expensing equipment is powerful, but taking the maximum by default can create a loss that wastes lower brackets. The goal is the right deduction for your income, not the biggest one.
+
+The [IRS credits and deductions page](https://www.irs.gov/credits-deductions) is a good place to see how broad the list is. Matching it to your operation is the hard part.
+
+## Mistake 3: Getting basis wrong on land, equipment, and breeding stock
+
+When you sell a combine, the software asks for the sale price and your "cost or other basis." Many people enter what they paid. The correct number is what you paid minus the depreciation you've already claimed. Skip that subtraction and you understate your gain, which is exactly what triggers a notice years later.
+
+Inherited land is the other common error. Property you inherit generally takes a basis equal to its value at the date of death, not what your parents paid in 1974. Reporting the old number can overstate your gain by a large amount when you sell. In a multi-generational operation, where some ground is inherited, some purchased, and some gifted, each parcel can have a different basis. [Brandi Altstaetter](/who-we-are) works on family farm transitions, and she will tell you that tracking this early saves real money later.
+
+**How to spot it:** For every asset you sold this year, find the original purchase record and the depreciation schedule. If you can't, that is the answer.
+
+## Mistake 4: Using the wrong estimated tax calendar
+
+Most software defaults to four quarterly payments. Farmers have a different option. If at least two-thirds of your gross income comes from farming, you can make a single estimated payment by January 15, or file and pay in full by March 1, and skip the quarterly schedule. The safe-harbor percentages differ too.
+
+The mistake runs in both directions. Some farmers send quarterly payments they didn't need to make, tying up cash during the months it is tightest. Others miss the farmer rules, assume they're exempt, and pay an underpayment penalty. Either way, the software calculated what you typed. It didn't ask whether you qualify.
+
+If income swings with prices and yields, a mid-year projection helps far more than a January scramble. For a seasonal rhythm that keeps these dates in view, see our [year-end bookkeeping checklist](/resources/the-year-end-bookkeeping-checklist-that-makes-tax-season-bor).
+
+## Mistake 5: Choosing the wrong filing status
+
+Filing status looks like the easiest question on the form, and for a farm family it is not always simple. Married couples usually file jointly, but there are situations, such as one spouse carrying large medical costs or separate liability concerns, where the comparison deserves actual numbers. Software will not run both versions side by side unless you do it yourself.
+
+Single parents running a farm have a different issue. Head of household can lower your tax noticeably, but only if you meet the household and support tests. Pick it by assumption and you risk a notice. Skip it by assumption and you overpay.
+
+## Mistake 6: Claiming the wrong dependents or missing a farm-family opportunity
+
+A 20-year-old who farms with you and lives at home may or may not be your dependent. It depends on age, student status, how much of their own support they provide, and where they lived. If two relatives both claim the same person, the IRS will send a notice to at least one of them.
+
+There is also an opportunity here. Wages paid to your child under 18 for real work in your sole proprietorship are generally exempt from Social Security and Medicare tax, and the pay is a deduction for the business. It has to be actual work at a reasonable rate, with records. Software won't suggest it, and it won't warn you if the arrangement is documented poorly.
+
+## Mistake 7: Ignoring life changes the software has no question for
+
+The biggest errors tend to come from events that don't fit a standard interview.
+
+- You bought or inherited ground.
+- You added a spouse or son or daughter to the operation.
+- You formed an LLC, or should have.
+- You hired your first employee and now owe payroll filings.
+- You started renting ground in Minnesota. South Dakota has no state personal income tax, but income earned across the line can create a Minnesota filing requirement.
+- You started thinking about who takes over the operation.
+
+Each of these changes entity choices, basis, payroll obligations, or long-term planning. [Julie Underwood, CPA](/who-we-are) handles tax strategy for multi-entity agribusiness structures, where a decision in one entity often affects the others. A program that treats each return as a standalone form will never see that.
+
+## A quick check before you file
+
+| If your year included | Software typically asks | What often gets missed |
+|---|---|---|
+| Deferred grain contract | Total 1099 income | Contract terms and constructive receipt |
+| Land purchase | Purchase price | Excess fertility, land vs. depreciable improvements |
+| Equipment sale | Sale price and basis | Depreciation already taken |
+| Uneven income | Prior-year tax | Income averaging, farmer estimated tax rules |
+| Child working on the farm | Dependent status | Wage exemption, documentation |
+| New entity or new family member | Nothing | Filing requirements, ownership and basis |
+
+If you can answer every row confidently, DIY may be fine. If two or more rows made you pause, that is the sign your return needs judgment as well as arithmetic. The [IRS filing page](https://www.irs.gov/filing) lays out your options for how and when to file.
+
+## Common Questions
+
+**Should I hire a CPA to do my taxes if I farm?**
+
+Usually yes, once your return includes Schedule F plus any of the following: deferred contracts, land or equipment purchases, an entity, or employees. The planning savings often exceed the cost. A CPA who knows agriculture also helps you choose income-timing moves before December 31, when they can still change the outcome.
+
+**How do I avoid IRS notices on a farm return?**
+
+Match every 1099 and settlement sheet to your return, keep basis and depreciation records for each asset, and make sure your estimated payments follow the right rules for farmers. Most notices come from mismatched income or inconsistent basis, and both are easy to prevent with records kept through the year.
+
+**Is tax software ever enough for a farmer?**
+
+Sometimes. A farm with simple income, no asset sales, no new entities, and steady year-to-year results can often use software accurately. The risk is not knowing which category you're in. A short review by a CPA can tell you in one conversation.
+
+## Talk to someone who knows your operation
+
+At TruCount CPA PC, our bundled services come with a fixed monthly fee, so you aren't hit with a surprise bill when your situation gets complicated. Our secure online platform lets you upload documents and see your numbers in real time, and your tax planning continues year-round rather than starting in February. We're members of the AICPA and the South Dakota Society of CPAs, and we know farm families in and around Brookings personally. If you're weighing software against a professional, [reach out and tell us about your operation](/contact). We'll tell you honestly which fits.
+
+---
+
+
+### Safe harbor 401(k) deadlines: why your decisions happen in November
+URL: /resources/safe-harbor-401-k-deadlines-why-your-decisions-happen-in-nov
+
+A lot of Brookings-area farm owners think of their 401(k) as a December chore, something to fund when the combine is parked and the tax projection lands on the desk. For a safe harbor plan, though, the choices that matter most are due weeks before that. If your plan runs on the calendar year, the window to make some of those choices closes around December 1, which means the real decision happens in November.
+
+That timing collides with harvest, grain marketing, and the question of what to do with a big year's income. Here is how the safe harbor deadlines work, why they matter on a farm, and what to line up before the first frost turns into a December scramble.
+
+## What safe harbor does for a farm plan
+
+A standard 401(k) has to pass annual nondiscrimination testing. The tests compare what highly compensated employees contribute with what everyone else contributes. If the owners defer much more than the staff, the plan fails, and the owners get money refunded to them. That refund is taxable income, and it often arrives after you thought your tax picture was settled.
+
+A safe harbor 401(k) skips the deferral and match tests in exchange for a required employer contribution that is fully disclosed and vested on a set schedule. You pick the contribution formula, meet the deadlines, and the plan passes by design. See the [IRS 401(k) plan overview](https://www.irs.gov/retirement-plans/plan-sponsor/401k-plan-overview) for the baseline rules.
+
+Farms feel the testing problem more sharply than most businesses. A family operation might have two or three owner-family members earning meaningful pay and a handful of hired workers, some seasonal, who defer little or nothing. Family ownership also gets attributed between spouses, parents, and children, so people you think of as regular employees may be counted as highly compensated. That is exactly the setup where a failed test is likely.
+
+## The deadlines, by type of safe harbor
+
+The deadline depends on which formula you choose. Dates below assume a plan year that matches the calendar year.
+
+| Safe harbor type | Employer cost | Notice to employees | Adoption deadline |
+|---|---|---|---|
+| Basic match | 100% of the first 3% deferred, 50% of the next 2% | Required, 30 to 90 days before the plan year starts | Before the plan year begins |
+| Nonelective, 3% | 3% of pay to every eligible employee, whether or not they defer | Not required under current law | Up to 30 days before plan year end (about December 1) |
+| Nonelective, 4% | 4% of pay to every eligible employee | Not required | Up to the end of the following plan year |
+
+A few notes on that table.
+
+The match version is the one that bites. The notice window and the adoption date both fall before January 1, so a match formula you decide on in December is generally a year late. A farm that wants it for next year needs the notice out by mid-November at the latest, and earlier is safer.
+
+The 3% nonelective is the most flexible for a fall decision. You can adopt it by amendment late in the year once you know how the year is shaping up. The catch is that it costs you 3% of pay for every eligible employee, including those who never defer a dollar.
+
+The 4% nonelective gives you the longest runway because you can adopt it after year end. It also costs more, so it works as a rescue option for a plan that is heading toward a failed test, not as a first choice.
+
+Plan documents and provider rules add their own details, so treat these as the general framework and confirm against your specific plan. Our [retirement plan analysis](/what-we-do/advisory-services-old/retirement-plan-analysis) work starts with reading your actual document.
+
+## Why November is when farm income comes into focus
+
+By early November, most Brookings-area operations have a decent read on yields, and many have already priced a good portion of the crop. That is the first time you can answer the question a safe harbor decision depends on: how much do I want to put away personally, and what will it cost to do it?
+
+Take a hypothetical corn and soybean operation with two owner-operators and six hired employees, three of them seasonal. The owners want to defer the maximum this year because harvest income came in strong. Without safe harbor, the deferral test might force a refund of part of those contributions in the spring. With a 3% nonelective contribution, the plan passes, and the cost is 3% of payroll for eligible employees. On a modest payroll that may be less than the tax the owners save, but only a projection shows it.
+
+That is why we run the tax projection and the plan decision together. The [IRS limits on 401(k) and profit-sharing contributions](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits) change annually, and the employer contribution counts toward the overall cap, so a clean number matters.
+
+## Tying the plan to income averaging and deferred grain contracts
+
+Farm tax strategy rarely happens one piece at a time. Income averaging, deferred grain contracts, equipment purchases, and retirement contributions all pull on the same taxable income figure.
+
+Suppose a farmer defers a portion of grain sales into next year through a deferred payment contract. That lowers this year's income, which can change how valuable an extra retirement deferral is this year compared with next. Or suppose income averaging spreads a high-income year back over three prior years. The marginal rate the 401(k) deduction is competing against is not the one you assumed in August.
+
+If you adopt a nonelective safe harbor in November and then finalize your grain contract timing in December, you can fine-tune the owner deferral afterward. The employer contribution is the part with a deadline. The owner deferral, in most cases, can still be adjusted through payroll before year end. Getting the structural decision made first leaves room to adjust the rest.
+
+## Seasonal and family employees change the math
+
+The cost of a safe harbor plan depends on who is eligible. A few farm-specific points to check before choosing a formula:
+
+- **Eligibility rules.** Plans can generally require age 21 and one year of service, and part-time rules apply once an employee reaches a set number of hours across consecutive years. Seasonal workers often fall outside, but not always. Check your plan's actual language.
+- **Family on payroll.** A spouse or adult child who works in the operation and is paid through the business is an employee for plan purposes. They may qualify for the employer contribution and count in testing.
+- **Ownership attribution.** If a parent and child both work in the operation, the child can be treated as owning the parent's share. That may push the child into the highly compensated group even with modest pay.
+- **Sole proprietor farms.** If the only people involved are you and a spouse, a solo 401(k) may fit better than a full safe harbor plan and carries fewer filing steps.
+
+This is where the entity matters too. A farm that runs through a partnership or an S corporation, with a separate land-holding entity, may need to look at controlled-group rules before deciding who counts. Julie Underwood, CPA, spends a good share of her time on multi-entity agribusiness structures, and plan eligibility across entities is a common topic.
+
+## What to do between now and December 1
+
+Here is the order of operations we use with clients in a plan year that follows the calendar:
+
+1. **Early October:** pull payroll data and year-to-date deferrals, and flag who is highly compensated, including family attribution.
+2. **Mid October:** run a preliminary tax projection that includes grain sales, deferred contracts, and expected equipment purchases.
+3. **Late October:** run a mock nondiscrimination test to see whether the plan is on track to pass or fail.
+4. **Early November:** compare the cost of a nonelective contribution against the cost of a likely refund and the tax effect on the owners.
+5. **Mid November:** sign the plan amendment and send employee notices where required, ahead of the December 1 date.
+6. **December:** fine-tune owner deferrals once marketing decisions are final.
+
+If you are planning to start a match-based safe harbor for next year, flip that timeline forward: the notice has to be in employees' hands before the plan year begins, so the decision is a fall one regardless.
+
+Our [year-end bookkeeping checklist](/resources/the-year-end-bookkeeping-checklist-that-makes-tax-season-bor) pairs well with this. Clean payroll and deferral records make mock testing quick, and the [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december-the-12) helps you put plan deadlines next to everything else due that month.
+
+## What happens if you miss the window
+
+Missing the safe harbor deadline does not mean the plan collapses. It usually means the plan reverts to standard testing for that year. If the test fails, the plan has to correct by refunding excess contributions to the highly compensated employees, or by making additional contributions for the other employees. Refunds made within about two and a half months after year end generally avoid an added employer excise tax, so the corrective timeline starts in January, and it lands right on top of tax-prep season.
+
+The cost is not only the refund. Owners who counted on a deduction lose part of it, and the money returned is taxed as income. For a farm that has already finalized equipment purchases and grain contract timing, that is an unwelcome surprise. It is also a surprise a November mock test would have caught.
+
+## Common Questions
+
+**When is the deadline to adopt a safe harbor 401(k) for the calendar year?**
+
+For a 3% nonelective safe harbor, the amendment is generally due 30 days before plan year end, which is around December 1 for a calendar-year plan. A 4% nonelective can be adopted after year end, up to the end of the following plan year. A match-based safe harbor generally must be in place, with notice, before the plan year starts.
+
+**Do safe harbor plans still require 401(k) nondiscrimination testing?**
+
+The deferral and match tests are generally waived when safe harbor requirements are met. Top-heavy rules can still apply, but safe harbor contributions often satisfy them for non-key employees. Your plan document and provider rules decide the details, which is why we read the document before recommending a formula.
+
+**Can a farm with seasonal workers use a safe harbor plan?**
+
+Yes. Eligibility rules in the plan determine whether seasonal workers receive the employer contribution. Many farm plans use age and service requirements so that short-term seasonal employees are not eligible. We check the plan language and the hours history before putting a cost on any formula.
+
+**Should I choose a match or a nonelective contribution?**
+
+It depends on your payroll and how many employees defer. A match costs money only when employees defer, while a nonelective costs the same percentage of pay for everyone eligible. A projection with your actual payroll shows which is cheaper.
+
+## Get your plan decision made before December
+
+If your 401(k) is running on a calendar year, the next few weeks are when the choices still have options. TruCount CPA PC in Brookings can run a mock test, compare formulas against your tax projection, and handle the amendment and notice timing alongside your year-end tax planning. [Reach out through our contact page](/contact) and we will pull your numbers together before the deadline passes.
+
+---
+
+
+### Why upskilling your current farm team beats bidding for scarce hires
+URL: /resources/why-upskilling-your-current-team-is-the-smarter-fix-for-the
+
+Every winter, Brookings-area farm owners start the same quiet math. Spring is eight weeks out, the best operator on the crew just gave notice or is thinking about it, and the help-wanted post has drawn two applicants, neither of whom has run a planter with section control. Raising the wage offer feels like the only lever. It is also the most expensive one, and it rarely solves the real problem.
+
+There is another route. Build the skills you need in the people already on your payroll. They know your ground, your equipment, and your way of doing things, and for many skilled seats the first-year numbers favor training. Here is how to run that math for your own operation, including the tax treatment that makes training cheaper than it looks.
+
+## Why bidding for outside candidates costs more than the wage
+
+When you hire from outside, you pay for far more than the paycheck. You pay for the weeks the seat sits empty, the hours spent on ads and interviews, and the months it takes a new person to learn your fields, your shop, and your software. If the hire leaves after one season, you pay for all of it again.
+
+Industry estimates of what turnover costs vary widely, from a fraction of annual salary to more than a year's pay. That is why we model your actual numbers rather than quote a rule of thumb. What holds on almost every farm is the shape of the problem: the costs of an outside hire are front-loaded and uncertain, while training costs are known in advance and can be scheduled for the slow months.
+
+Training also changes how long people stay. An employee who has just earned a CDL or learned your precision ag platform has a clear reason to see a future at your operation. Skills development is one of the few retention tools that works without a permanent wage war with the farm down the road.
+
+## What a hire and an upskill cost in the first year
+
+Here is an illustration. A Brookings-area grain operation needs someone who can run the planter and sprayer with precision ag software and haul grain on a CDL. The owner can hire an experienced operator, or train a current employee who earns $45,000 and has run equipment for three seasons.
+
+These figures are assumptions for the example, not a local wage survey. Swap in your own.
+
+| First-year cost of filling the skilled seat | Hire from outside | Upskill current employee |
+|---|---|---|
+| Wage | $58,000 | $52,000 |
+| Employer payroll tax (7.65%) | $4,437 | $3,978 |
+| Recruiting, ads, interviews | $1,500 | $0 |
+| Onboarding and training | $1,000 | $5,700 |
+| Vacancy cover (8 weeks of overtime or custom hire) | $6,000 | $0 |
+| **First-year total** | **$70,937** | **$61,678** |
+
+The upskill path comes out about $9,300 lower in year one. The training line is $5,700 in that column: roughly $4,500 for CDL training and testing plus $1,200 for precision ag software instruction. The raise to $52,000 is included, because an employee who earns a credential should see it in their paycheck.
+
+Two honest caveats. First, if the promoted employee leaves an entry-level seat behind, add that wage to the upskill column. Entry-level seats are usually easier to fill, but the cost is real. Second, a new hire who arrives already skilled can produce sooner. The vacancy line covers that gap only roughly, and your own operation may price it differently.
+
+The point is not that training always wins. It is that you should see both columns before you decide. Our [advisory services](/what-we-do/advisory-services) include this kind of side-by-side modeling as part of CFO-level insight at a fixed monthly fee, so you are not paying by the hour to ask the question.
+
+## Where upskilling pays off on a farm
+
+The best training investments are the ones tied to a bottleneck you can name. A few that come up on Brookings-area operations:
+
+- **CDL and grain hauling.** Harvest stalls when only one person can legally drive the semi. Getting a second and third driver licensed protects your timing.
+- **Precision ag and equipment technology.** Yield mapping, variable-rate application, and section control only pay if someone on the crew can run them well. Equipment dealers and SDSU-connected programs are worth asking about.
+- **Pesticide applicator certification.** Spraying seasons are tight, and a certified employee gives you flexibility.
+- **Bookkeeping and recordkeeping skills.** A family member or office employee who can code transactions and reconcile accounts keeps your numbers current between our reviews.
+- **Livestock and herd health.** If you run cattle or hogs, cross-training reduces the risk of relying on one person's knowledge.
+
+Training also supports the long game. For farm families planning a handoff, building the next generation's skills years before a transition is part of succession. Brandi Altstaetter works with families on multi-generational farm transitions, and the operations that transition most smoothly are usually the ones where the next operator already runs the machinery and understands the books. Our [succession planning](/what-we-do/advisory-services-old/succession-planning) work often starts with exactly that conversation.
+
+## The tax side of training your people
+
+This is where the math improves again, and where a CPA earns the fee.
+
+**Job-related training is generally deductible.** Courses and instruction that maintain or improve skills for the employee's current work are ordinary business expenses on your farm return. Training that qualifies the employee for a new trade or business is treated differently for the employee personally, which is why the structure matters.
+
+**Section 127 educational assistance can make the benefit tax-free to the employee.** Under a written educational assistance program, an employer can provide up to $5,250 per employee per year (confirm the current limit with the IRS) without it counting as taxable wages. Tuition, fees, and books can qualify, and the education does not have to be job-related. A few rules trip people up:
+
+- The plan must be in writing and cannot favor highly compensated employees.
+- Owners with more than a 5% stake cannot receive more than 5% of the total benefits.
+- Sole proprietors are not employees for this purpose, so the benefit is for your crew, not for you.
+
+In our example, running part of that CDL cost through a Section 127 plan means your employee receives the training without adding $4,500 to their taxable income. For an employee deciding whether to say yes, that matters.
+
+**The Work Opportunity Tax Credit (WOTC) is a hiring credit, not a training credit.** It can apply when you hire from certain targeted groups, and it requires certification paperwork filed shortly after the start date. Check whether it is currently authorized before counting on it. We mention it because owners often hear "employee training tax credits" and assume WOTC applies. For training your current team, the deduction and Section 127 are the tools. The IRS [Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is the place to confirm current rules.
+
+Separate from training, wages paid for qualified experimentation on the farm, such as testing new practices or equipment configurations, can feed into an R&D credit claim. If your upskilled employee is also running field trials, tell us. It affects how we document their time.
+
+## How to build a training plan that sticks
+
+A training budget works when it is treated like any other planned expense. Four steps keep it simple.
+
+**1. Start with the bottleneck.** Name the one skill whose absence costs you the most, whether that is a second CDL driver or someone who can run the sprayer controller without calling the dealer.
+
+**2. Schedule it for the slow season.** In eastern South Dakota, December through February is the natural window. Training in winter means no lost field days and no overtime to cover the absence.
+
+**3. Put it in the budget before spring.** Give training its own line. If you use [zero-based budgeting](/resources/zero-based-budgeting-for-real-life-give-every-dollar-a-job-b), assign those dollars a job before the year starts so they do not get squeezed out by seed and fertilizer bills.
+
+**4. Document the deal.** A short written agreement can spell out the training, the raise that follows, and any expectation to stay for a set period. Have an attorney review any repayment terms. Pair it with a written Section 127 plan if you are using that exclusion.
+
+Then make sure payroll reflects the change. New credentials usually mean a new pay rate, and any tax-free educational benefit has to be coded correctly so it does not show up on a W-2 by mistake. Our [payroll team](/outsourced-accounting-old/payroll) handles employee changes, tax filings, and W-2 processing, so the paperwork follows the decision.
+
+## Common Questions
+
+**Is it really cheaper to train a current employee than to hire someone new?**
+
+Often, for skilled seats, yes. In our illustration the upskill path cost about $9,300 less in year one, mainly because it avoided recruiting costs and an eight-week vacancy. It depends on your wages, the training price, and whether you must backfill the employee's old role, so run your own numbers first.
+
+**Can I deduct what I spend on employee training?**
+
+Training that maintains or improves skills for an employee's current job is generally deductible as an ordinary business expense. Training that qualifies someone for a new trade is treated differently for the employee. Because the line can be fine, tell us the course and the role before you pay for it.
+
+**What is Section 127 and does it apply to my farm employees?**
+
+Section 127 lets an employer provide up to $5,250 per employee per year in educational assistance tax-free under a written plan. It can apply to farm employees, including family members on payroll. Sole proprietors cannot use it for themselves, and owners with more than a 5% stake face limits.
+
+**Does the Work Opportunity Tax Credit cover training?**
+
+No. WOTC rewards hiring people from certain targeted groups, and it requires certification paperwork. It does not reduce the cost of training someone already on your payroll. Check the IRS site for its current status before building it into a plan.
+
+## Put real numbers on your team plan
+
+If you are weighing a hire against training someone you already trust, we can model both options with your wages, your equipment, and your slow season, then show you the tax treatment before you commit a dollar. [Contact TruCount CPA PC](/contact) and we will start with a conversation about the seat you need to fill.
+
+---
+
+
+### Zero-based budgeting for farmers: give every dollar a job before the month begins
+URL: /resources/zero-based-budgeting-for-real-life-give-every-dollar-a-job-b
+
+Most farm budgets break the same way. Someone pulls up last year's numbers, adds three percent, and calls it a plan. Then a deferred grain payment lands in January, the fertilizer bill shows up in March, and a tax bill nobody set aside arrives in April. The budget wasn't wrong so much as it was built on the wrong starting point.
+
+Zero-based budgeting starts somewhere else. You begin with the cash you expect to receive, your goals, and your tax picture, then give every dollar a job before the month (or the crop year) begins. For a farm family in Brookings County, where income comes in bursts and expenses come on a different schedule, it is one of the more practical ways to stop being surprised by your own money.
+
+## Why last year's numbers make a poor starting point for a farm
+
+A traditional budget asks, "What did we spend?" and then tries to spend a little less. That works fine for a steady paycheck. It works poorly when a corn and soybean operation might sell half its crop at harvest, push a chunk into a deferred payment contract, and see almost no cash for a stretch in between.
+
+Last year's spending also hides decisions you made by default. Maybe you drew more than you planned because the account balance looked healthy in November. Maybe the tax payment came out of operating cash because nothing was set aside for it. A budget built from that history repeats those defaults.
+
+A zero-based budget asks a different question: "What do we want this money to do?" The answer includes the family draw and the loan payments, and it also includes taxes, retirement, and a cushion for the repair bill that always arrives at the worst time.
+
+## What zero-based budgeting means on a farm
+
+The rule is simple. Expected cash in, minus every assigned dollar, equals zero. Zero does not mean you spend everything. Savings, tax set-asides, and a cash reserve are all "jobs," and they get assigned before the leftover dollars drift toward whatever feels urgent.
+
+On a farm, there are really two layers. The operation has its own plan for inputs, rent, labor, and debt service. The household has a plan for the draw, insurance, medical costs, and retirement. Zero-based budgeting works best when the two are connected, because the draw you take from the farm is the income your household budget is built on.
+
+## How to start a zero-based budget in five steps
+
+If you have been searching for a zero-based budget template, you do not need anything fancy. A spreadsheet or a shared page in your online accounting platform is plenty. Here is the order that works.
+
+1. **Pick your window.** Use a monthly view for household spending and a crop-year view for the operation. Many farm families keep both side by side.
+2. **List expected cash in, conservatively.** Count only what you can reasonably expect: grain sales already contracted, livestock sold, patronage dividends, off-farm wages. Leave out the hoped-for upside.
+3. **Assign taxes first.** Estimated payments, self-employment tax, and any shortfall from a spouse's withholding come off the top, not out of whatever is left.
+4. **Assign fixed and seasonal obligations.** Loan payments, rent, insurance, and South Dakota's two property tax installments get dates and amounts.
+5. **Give the rest a purpose.** Family living, retirement, equipment repair funds, and reserve. Keep going until the unassigned balance is zero.
+
+Then adjust monthly. When a deferred payment shows up or a bin of beans sells, you assign those dollars the same day instead of letting them blur into the checking balance.
+
+## A sample zero-based plan for a farm household draw
+
+Here is an illustrative example, not a recommendation. Say a Brookings County crop operation expects $120,000 available for the owner draw this year after operating costs and loan payments are covered.
+
+| Job for the dollars | Annual amount |
+|---|---|
+| Federal income and self-employment tax set-aside | $26,000 |
+| Retirement contribution | $12,000 |
+| Family living draw ($4,500 per month) | $54,000 |
+| Health insurance and medical costs | $14,000 |
+| Property tax and insurance sinking fund | $6,000 |
+| Equipment repair fund | $8,000 |
+| **Unassigned** | **$0** |
+
+Your numbers will differ, and the tax line in particular depends on your entity, deductions, and other income. The point is the order. Tax and retirement are decided on purpose, not discovered later.
+
+## Putting taxes first: estimated payments, withholding, and retirement
+
+South Dakota has no state income tax on individuals, which simplifies the picture. Federal income tax and self-employment tax (15.3 percent on net farm earnings, before deductions and adjustments) still need a home in your budget.
+
+The [IRS explains estimated tax rules](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes) in detail, but the farm-specific wrinkle matters most. Farmers who earn at least two-thirds of gross income from farming can generally make a single estimated payment by January 15, or file and pay in full by March 1. That is a real planning advantage, and it also means a large lump of cash has to be sitting there on purpose.
+
+If a spouse works off the farm, check withholding at the same time. The [IRS Tax Withholding Estimator](https://www.irs.gov/individuals/tax-withholding-estimator) can show whether a W-2 paycheck is covering the household's share, or whether farm income is pushing you into a bill the paycheck never anticipated. A small change to a W-4 in spring is far easier than a surprise in April.
+
+Retirement contributions belong in the same conversation. They reduce taxable income and they are a goal you set, so they earn a line in the plan. Which plan fits depends on your entity and your employees, and that is worth sorting out before year-end rather than after.
+
+## Income averaging and deferred grain contracts as budget tools
+
+Two tax strategies show up constantly in farm budgeting, and both change when cash and tax land.
+
+A deferred payment contract lets you sell grain this year and receive payment next year. For a cash-method farmer, income is generally taxed in the year you actually receive it, as long as the contract is truly deferred and you do not have access to the money earlier. That can smooth a lumpy year. It also creates a budgeting trap: the sale feels like this year's money, but the cash and the tax both belong to next year. In a zero-based plan, you assign that payment to the month it arrives, along with the tax it will create.
+
+Deferral also stacks. Push too much into January every year and you are taxing the same pile of income repeatedly. That is why the contract decision belongs in the budget conversation, not just the tax conversation.
+
+Farm income averaging is the other lever. Using Schedule J, you can elect to tax part of this year's farm income at the rates of the prior three years. After a strong year, it can pull income out of a high bracket. The catch for budgeting is that the benefit shows up at filing, so you want a rough estimate in hand well before you set your tax reserve.
+
+Once we see your numbers in the secure online platform, modeling a few of these scenarios side by side is a quick exercise, and it turns the tax line in your budget from a guess into a figure.
+
+## Where excess fertility and R&D credits fit
+
+Some of the best budget wins are deductions and credits you did not plan on. If you bought ground with built-up fertility, the excess fertility deduction is worth asking about before year-end, because the timing affects how much you set aside. It does not apply to every purchase, so we confirm the facts first.
+
+Farmers also trial new seed varieties, application methods, and equipment modifications, and some of that work may qualify for the [R&D tax credit](/what-we-do/advisory-services-old/r-and-d-tax-credits). A credit reduces tax dollar for dollar, so identifying one early lets you assign those dollars to a different job.
+
+The common thread is timing. Tax savings you learn about in March are nice. Tax savings you plan for in October are part of the budget. That is the difference year-round advice makes, and it is why our [advisory services](/what-we-do/advisory-services) pair CFO-level insight with a fixed monthly fee instead of a bill that surprises you each time you pick up the phone.
+
+## Building in a cushion and a calendar
+
+A zero-based budget needs a reserve line, because farms are the businesses most likely to get hit with the unplanned: a planter breakdown, a hail storm, a drop in prices between contract and delivery. The Federal Reserve's [annual household well-being survey](https://www.federalreserve.gov/consumerscommunities/shed.htm) keeps finding that a sizable minority of U.S. households could not cover a $400 emergency from cash. Farm emergencies run a good deal higher than $400.
+
+Pair the reserve with a calendar. Estimated payment dates, property tax installments, payroll filings, and loan due dates all belong on one page. Our [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december-the-12) is a good place to start mapping those dates before January.
+
+And keep the system boring on purpose. Weekly, check what came in and assign it. Monthly, compare plan to actual and adjust. Quarterly, see whether taxes are tracking. Fifteen minutes on a regular schedule beats a long weekend of catching up every spring.
+
+## Common Questions
+
+**What is zero-based budgeting?**
+
+Zero-based budgeting means assigning every dollar of expected income to a specific purpose before the period starts, so income minus assigned amounts equals zero. Savings, taxes, and reserves count as assignments. It differs from traditional budgeting because you build from goals and expected cash instead of adjusting last period's spending.
+
+**How do you budget for irregular income like farm sales?**
+
+Budget by when cash actually arrives, not when the sale happens. Use conservative estimates, assign a steady monthly draw to the household, and park the difference in a reserve account. That way a strong harvest month and a quiet winter month both fund the same predictable family draw.
+
+**How much should I set aside for taxes?**
+
+It depends on your entity, deductions, and other income, so there is no single percentage. Many self-employed households start by reserving a share of every dollar of net profit, then refine it using an IRS withholding estimate or a CPA's projection. In the sample above, about 22 percent of the draw went to tax.
+
+**Can a zero-based budget work for a farm family with an off-farm job?**
+
+Yes. List the off-farm wages and withholding alongside farm income, check withholding against the whole household's tax picture, and assign any shortfall to a tax reserve. Combining the two incomes in one plan prevents the common problem of a paycheck that covers its own tax but not the farm's.
+
+## Start the year knowing where every dollar goes
+
+TruCount CPA PC has worked with farmers, agribusiness operators, and professional service owners in Brookings since 2009, and our team has 51 years of collective accounting experience. If you would like help building a zero-based plan that includes your tax picture, [contact us](/contact) and we will walk through your numbers together, with the real-time data access and year-round advice that keep the plan working after the first month.
+
+---
+
+
+### The Year-End Bookkeeping Checklist for Farmers That Makes Tax Season Boring
+URL: /resources/the-year-end-bookkeeping-checklist-that-makes-tax-season-bor
+
+Most farmers who dread tax season are not dreading the tax return. They are dreading the week in January spent hunting for a missing elevator settlement, a fuel invoice that landed on the wrong card, and a bin measurement nobody wrote down. The return itself is mostly arithmetic. The mess is a bookkeeping problem, and it usually started back in spring.
+
+The good news is that a focused December close-out routine fixes most of it. Here is the checklist we walk Brookings-area farm clients through, in the order that saves the most time.
+
+## Why December is the last good time to fix your books
+
+Most farms report on the cash method, which means the calendar is part of your tax strategy. What you pay, buy, and collect before December 31 shapes the return. After that date, the options are gone.
+
+That is the real reason to close out the books in December rather than February. If your numbers are three months behind, you cannot tell whether to prepay inputs, push grain income into the next year, or buy that planter before year-end. You end up guessing, or you skip the decision entirely and let the tax bill land where it lands.
+
+Clean books in December turn those guesses into choices. They also lower your tax prep time, which matters if you pay by the hour. Our bundled services run on a fixed monthly fee, so there are no billing surprises either way, but the cleaner the file, the more of our time goes to planning instead of detective work.
+
+## The December close-out at a glance
+
+| Task | What to gather | Why it matters |
+|---|---|---|
+| Reconcile accounts | Bank, credit card, operating loan, and co-op or supplier account statements | Catches duplicates, missing deposits, and personal charges |
+| Classify transactions | Uncategorized items, owner draws, loan payments | Keeps farm expenses in the right lines |
+| Count inventory | Bushels in bins, livestock numbers, inputs on hand | Sets year-end values and shows true income |
+| Gather grain paperwork | Settlement sheets, scale tickets, deferred contracts | Drives income timing decisions |
+| Document equipment and land | Invoices, closing statements, mileage logs | Supports depreciation and Section 179 |
+| Check payroll and 1099s | W-9s, seasonal pay records, custom hire payments | Forms are due January 31 |
+| Hold a planning meeting | Year-to-date profit report | Lets you act before December 31 |
+
+## Reconcile every account before you touch anything else
+
+Bank reconciliation before tax season is the single most useful hour of the whole routine. Match every account to its December statement: operating checking, savings, each credit card, the operating line of credit, and any input account at your co-op or ag supplier.
+
+Farms tend to have more accounts than other small businesses, and that is where things slip. A seed payment gets split across two cards. A grain check is deposited into the household account in October. A loan payment is recorded as a pure expense when part of it is principal. Each one is small. Together they can move your taxable income by thousands of dollars.
+
+While you reconcile, clear out the "uncategorized" bucket. If a charge is personal, label it as a draw. If you cannot remember what it was, find the invoice now, while the person who sold it to you still remembers you.
+
+The IRS publishes plain-language guidance on [recordkeeping for small businesses](https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping), and the short version applies to farms too: keep records that show income and expenses, and keep the supporting documents with them.
+
+## Count what you own: grain, livestock, and inputs
+
+Your books should reflect what is actually sitting on the place on December 31. That means a bin-by-bin grain count (a measured bushel estimate beats a guess), livestock head counts by group, and a rough tally of seed, chemical, fertilizer, and fuel on hand.
+
+Write the numbers down with the date and who measured them. Next year, you will want a comparison, and your lender may ask for the same figures when they set your operating line.
+
+If you prepaid inputs this fall, note the invoice dates and what was delivered. The IRS limits how much a cash-basis farmer can deduct for prepaid supplies, so the paperwork needs to show what was bought and when. Get it into the file now.
+
+## Pull your grain marketing paperwork together
+
+For most Brookings-area crop farms, grain sales are the biggest income line, and the one most likely to be incomplete in January. Collect every settlement sheet and scale ticket from every elevator, ethanol plant, and buyer you delivered to, plus every contract you signed, whether or not it has paid out yet.
+
+This matters because two of the strongest tax strategies for farmers depend on it.
+
+**Deferred grain contracts.** Say you deliver 20,000 bushels of corn in December at $4.50, a $90,000 sale. Under a properly written deferred payment contract, with payment due in January, that income generally lands in the following tax year. Whether it qualifies depends on the contract terms, including whether you had the right to the money earlier. Send us the contract before you sign it, not after the check clears.
+
+**Income averaging.** Farm income can be spread across the three prior years' tax brackets using Schedule J. A big year after two lean ones is exactly when it helps. But it only works if the prior-year returns are accurate and the current year's farm income is pinned down. A messy December means a guessed number, and a guessed number cannot be averaged well.
+
+Together, these two tools can smooth your bill from one year to the next. They need current books and a conversation before the year ends.
+
+## Sort out equipment, land, and the paperwork behind them
+
+Gather the purchase invoices for every piece of equipment you bought or sold this year, along with financing paperwork. Section 179 and bonus depreciation decisions depend on the in-service date, not the date you signed the order, so write down when each machine actually started working.
+
+For pickups and other vehicles used partly for the farm, a mileage log is the difference between a defensible deduction and a weak one. If you are weighing a lease against a purchase, our post on [auto leasing vs. buying](/resources/auto-leasing-vs-buying-which-makes-more-sense) walks through how Section 179 and driving habits change the math.
+
+If you bought farmland this year, save the closing statement and any soil test from around the purchase date. Land with built-up fertility can sometimes support an excess fertility deduction, where part of the price is deducted as crops draw those nutrients down. Whether it applies depends on the facts, and the soil test is the proof. Without one, you have a conversation but no deduction.
+
+For families bringing the next generation into the operation, tidy equipment and land records also make transition planning far easier. Brandi Altstaetter works with multi-generational farm families on exactly that, and she will tell you the first question is always, "Do the records show who owns what?"
+
+## Settle payroll and 1099 details early
+
+Seasonal and part-time farm labor creates paperwork that quietly piles up. Before year-end, confirm every worker's name, address, and Social Security number against your payroll records, and make sure each W-2 matches what you actually paid.
+
+Then look at who you paid as a contractor. Custom applicators, trucking, and repair shops may need a 1099-NEC if you paid them $600 or more, and you need a W-9 on file to issue it. Both W-2s and 1099-NECs are due to recipients and the IRS by January 31. Chasing a W-9 from someone you paid in May is not fun in late January. If payroll is a recurring headache, see how our [payroll service](/outsourced-accounting-old/payroll) handles seasonal labor.
+
+## Keep notes now for credits that need proof
+
+Some of the best tax savings for farms are the ones that need documentation created during the year, not after it. The R&D credit is the clearest example. Farmers who trial a new seed or variety on test acres, run on-farm experiments with application rates, or redesign a process to cut losses may have qualifying work. The credit requires records of what you tried, what you measured, and who did the work.
+
+If you have already done the work, December is the time to write it down while you remember the details. Our page on [R&D tax credits for farmers](/what-we-do/advisory-services-old/r-and-d-tax-credits) explains what we look for.
+
+Julie Underwood, CPA, spends much of her time on tax strategy for farms and agribusinesses with more than one entity, such as a farming LLC, a land-holding entity, and a custom-work business. For those structures, December is also when we check that payments between entities are recorded correctly, because mistakes there are expensive to untangle later.
+
+## Hold one planning meeting before December 31
+
+Once the books are current, run a year-to-date profit report and look at it with your CPA. This is the meeting where the checklist pays off. We can see what taxable income looks like, then decide together whether to defer grain, prepay inputs, make a retirement plan contribution, buy equipment, or leave things as they are.
+
+Because our clients share documents through a secure online platform, we can see your numbers in real time, so this conversation can happen in the first or second week of December instead of waiting on a stack of papers. It is also part of our year-round tax advice, not a separate project with its own invoice. If you want a bigger picture of dates beyond year-end, our [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december-the-12) lays out the filing year.
+
+The point of all this is a boring January. No scramble, no surprises, and a return that matches what you already expected. The tagline on our door says it plainly: clear numbers, confident decisions, more time to run the business you built.
+
+## Common Questions
+
+**When should a farm start its year-end bookkeeping?**
+
+Start in early to mid-November. That leaves time to reconcile accounts, count grain, and meet with your CPA while you can still make tax moves before December 31. Waiting until the first week of January means you can only report what already happened, not shape it.
+
+**Do I need to close the books if I only hire a CPA for taxes?**
+
+Yes, and the books are usually the bigger job. A return is only as accurate as the records behind it. If your bookkeeping is behind, we can do catch-up work first, then move you to monthly bookkeeping so December gets easier every year.
+
+**What records should a farmer keep for the IRS?**
+
+Keep bank and credit card statements, grain settlement sheets, scale tickets, contracts, equipment invoices, land closing statements, payroll records, and mileage logs. The IRS recordkeeping page says supporting documents should back up every income and expense entry. Keep them in one digital folder so they are easy to find later.
+
+**Can you clean up books that are already months behind?**
+
+Yes. Catch-up bookkeeping is a normal starting point for new clients. We reconcile each account back to the beginning of the year, sort the transactions, and give you a clear profit report. Then we keep it current each month so you do not face the same pile next December.
+
+## Start January with books that are already done
+
+If your records are in good shape, this checklist is a tidy December afternoon. If they are not, you are not alone, and it is fixable. TruCount CPA PC has served Brookings farmers, agribusiness owners, and professional service firms since 2009, and Kristy and Brandi have been with the firm 13 years, bringing 51 years of collective accounting experience. We can take over cleanup, monthly bookkeeping, and year-round tax planning for one fixed monthly fee. [Contact us](/contact) to talk through where your books stand before December 31.
+
+---
+
+
 ### Your Farm's Business Compliance Calendar Starts in December
 URL: /resources/your-business-compliance-calendar-starts-in-december-the-12
 
