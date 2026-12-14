@@ -45,7 +45,7 @@ The deadline depends on which formula you choose. The timing below is a general 
 - **Lower-level nonelective safe harbor:** This is the most flexible for a fall decision. The amendment is generally adopted up to about a month before plan year end, once you know how the year is shaping up. It applies to every eligible employee, whether or not they defer.
 - **Higher-level nonelective safe harbor:** This option can generally be adopted after year end, which gives the longest runway. It typically costs more, so it often works as a fallback rather than a first choice.
 
-Because plan documents and provider rules add their own details, please confirm timing against your specific plan. Our [retirement plan analysis](/what-we-do/advisory-services-old/retirement-plan-analysis) work starts with reading your actual document.
+Because plan documents and provider rules add their own details, please confirm timing against your specific plan. Our retirement plan analysis work starts with reading your actual document.
 
 ## Why November is when the year comes into focus
 
