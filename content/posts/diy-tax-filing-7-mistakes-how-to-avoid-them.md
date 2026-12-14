@@ -104,20 +104,6 @@ Each of these can change your filing status, credits, basis, or long-term planni
 
 If you can answer every row confidently, DIY may be a fit. If two or more rows made you pause, your return may need a professional's judgment as well as arithmetic, and our [personal income tax team](/what-we-do/personal-income-tax/) is happy to help. The [IRS filing page](https://www.irs.gov/filing) lays out your options for how and when to file.
 
-## Common Questions
-
-**Should I hire a CPA to do my taxes?**
-
-It can be worthwhile if your year included a sale of property, side income, an inheritance, a move, or a change in family. A CPA can review your full situation and help you plan before year-end, when choices can still affect the outcome.
-
-**How do I avoid IRS notices on a personal return?**
-
-Match every W-2 and 1099 to your return, keep records for property you sold, and double-check names and Social Security numbers. Many notices come from mismatched income or inconsistent information, and records kept through the year make those easier to prevent.
-
-**Is tax software ever enough?**
-
-Sometimes. A simple year with wage income and steady circumstances can often work well in software. The challenge is knowing which category you're in, and a short conversation with a CPA can help you decide.
-
 ## Talk to a local tax team
 
 At TruCount CPA PC, our team offers [personal income tax preparation](/what-we-do/personal-income-tax/) through a secure online platform, so you can upload documents and e-sign without leaving home. Our personalized, year-round tax advice means your planning doesn't start in February. We're members of the AICPA and the South Dakota Society of CPAs, and we love helping individuals and families in and around Brookings. If you're weighing software against a professional, [reach out and tell us about your tax situation](/contact). We'll help you find the right fit.
