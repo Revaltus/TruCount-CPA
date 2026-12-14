@@ -16,6 +16,7 @@ secondary_keywords: ["common tax filing mistakes", "tax software mistakes", "sho
 canonical_url: https://trucountcpa.com/resources/diy-tax-filing-7-mistakes-how-to-avoid-them
 schema_markup: "FAQPage"
 answer_block: "Tax software checks your math but not your full situation, so individuals most often go wrong on income reporting, missed credits and deductions, basis on sold property, estimated payments, filing status, and life changes. Match every tax form to your records, gather purchase records for anything you sold, and review your situation before you file. If your year included a move, a sale, an inheritance, or a new family member, a CPA can help you file with confidence."
+faq_block: [{"question":"Should I hire a CPA to do my taxes?","answer":"It can be worthwhile if your year included a sale of property, side income, an inheritance, a move, or a change in family. A CPA can review your full situation and help you plan before year-end, when choices can still affect the outcome."},{"question":"How do I avoid IRS notices on a personal return?","answer":"Match every W-2 and 1099 to your return, keep records for property you sold, and double-check names and Social Security numbers. Many notices come from mismatched income or inconsistent information, and records kept through the year make those easier to prevent."},{"question":"Is tax software ever enough?","answer":"Sometimes. A simple year with wage income and steady circumstances can often work well in software. The challenge is knowing which category you're in, and a short conversation with a CPA can help you decide."},{"question":"What is basis, and why does it matter when I sell something?","answer":"Basis is generally your cost in an asset, adjusted for things like reinvested dividends or improvements. It is used to figure your gain or loss when you sell. Inherited or gifted property is often treated differently, so gather your records before you file."},{"question":"Do I have to file in another state if I earn income there?","answer":"South Dakota has no state personal income tax, but income earned in another state, such as Minnesota, may create a filing requirement there. Rules vary by state and situation, so it is worth checking before you file."},{"question":"Do I need to make estimated tax payments?","answer":"If you have income without tax withheld, such as freelance, investment, or retirement income, estimated payments may apply to you. Your situation determines the details, so a mid-year review with a tax professional can help you stay ahead of surprises."}]
 ---
 Tax software is very good at arithmetic. It carries the one, flags a missing Social Security number, and shows your refund right on screen. What it can't do is notice that you sold investments this year, moved across a state line, or welcomed a new baby. If you file your own personal return in the Brookings area, those details help decide whether your return is right, and the software may never ask about them.
 
@@ -117,3 +118,24 @@ Sometimes. A simple year with wage income and steady circumstances can often wor
 ## Talk to a local tax team
 
 At TruCount CPA PC, our team offers personal tax preparation through a secure online platform, so you can upload documents and e-sign without leaving home. Our personalized, year-round tax advice means your planning doesn't start in February. We're members of the AICPA and the South Dakota Society of CPAs, and we love helping individuals and families in and around Brookings. If you're weighing software against a professional, [reach out and tell us about your tax situation](/contact). We'll help you find the right fit.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Should I hire a CPA to do my taxes?**
+A: It can be worthwhile if your year included a sale of property, side income, an inheritance, a move, or a change in family. A CPA can review your full situation and help you plan before year-end, when choices can still affect the outcome.
+
+**Q: How do I avoid IRS notices on a personal return?**
+A: Match every W-2 and 1099 to your return, keep records for property you sold, and double-check names and Social Security numbers. Many notices come from mismatched income or inconsistent information, and records kept through the year make those easier to prevent.
+
+**Q: Is tax software ever enough?**
+A: Sometimes. A simple year with wage income and steady circumstances can often work well in software. The challenge is knowing which category you're in, and a short conversation with a CPA can help you decide.
+
+**Q: What is basis, and why does it matter when I sell something?**
+A: Basis is generally your cost in an asset, adjusted for things like reinvested dividends or improvements. It is used to figure your gain or loss when you sell. Inherited or gifted property is often treated differently, so gather your records before you file.
+
+**Q: Do I have to file in another state if I earn income there?**
+A: South Dakota has no state personal income tax, but income earned in another state, such as Minnesota, may create a filing requirement there. Rules vary by state and situation, so it is worth checking before you file.
+
+**Q: Do I need to make estimated tax payments?**
+A: If you have income without tax withheld, such as freelance, investment, or retirement income, estimated payments may apply to you. Your situation determines the details, so a mid-year review with a tax professional can help you stay ahead of surprises.
