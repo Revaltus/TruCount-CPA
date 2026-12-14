@@ -66,7 +66,7 @@ Tax treatment can change the picture, so it is worth reviewing with your tax adv
 
 In a hypothetical case, running part of a CDL course through a Section 127 plan could let an employee receive the training without it adding to their taxable income. Whether your plan qualifies depends on your facts, so confirm the current limit and rules with the IRS and your tax advisor.
 
-**The Work Opportunity Tax Credit (WOTC) is a hiring credit, not a training credit.** It can apply when you hire from certain targeted groups and involves certification paperwork. Because "employee training tax credits" is a common search, we mention it here so you know where it fits. For training your current team, the deduction and Section 127 are the main topics to review. The IRS [Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is the place to confirm current rules.
+**The Work Opportunity Tax Credit (WOTC) is a hiring credit, not a training credit.** It can apply when you hire from certain targeted groups and involves certification paperwork. It is worth knowing where it fits. For training your current team, the deduction and Section 127 are the main topics to review. The IRS [Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is the place to confirm current rules.
 
 Separately, wages paid for qualified experimentation, such as a farm testing new practices or equipment configurations, may feed into an R&D credit claim. If an upskilled employee also supports that kind of work, your tax advisor can help determine how their time should be documented.
 
@@ -74,7 +74,7 @@ Separately, wages paid for qualified experimentation, such as a farm testing new
 
 A training budget works when it is treated like any other planned expense. Four steps keep it simple.
 
-**1. Start with the bottleneck.** Name the one skill whose absence costs you the most, whether that is a second CDL driver or someone who can run the sprayer controller without calling the dealer.
+**1. Start with the bottleneck.** Name the one skill whose absence costs you the most, whether that is a second CDL driver or someone who can run the sprayer controller with confidence.
 
 **2. Schedule it for a slower stretch.** For many eastern South Dakota farms, winter is the natural window. For service firms, it may be right after a busy season. Either way, timing training around your calendar limits disruption.
 
@@ -83,24 +83,6 @@ A training budget works when it is treated like any other planned expense. Four 
 **4. Document the deal.** A short written agreement can spell out the training, the raise that follows, and any expectation to stay for a set period. An attorney can review any repayment terms. If you are considering Section 127, a written plan is part of the requirements.
 
 Then make sure payroll reflects the change. New credentials usually mean a new pay rate, and any tax-free educational benefit has to be coded correctly so it does not show up on a W-2 by mistake. Our [payroll team](/outsourced-accounting-old/payroll) handles employee changes, tax filings, and W-2 processing, so the paperwork follows the decision.
-
-## Common Questions
-
-**Is it really cheaper to train a current employee than to hire someone new?**
-
-Often, for skilled seats, yes. In our illustration the upskill path cost about $9,300 less in year one, mainly because it avoided recruiting costs and an eight-week vacancy. It depends on your wages, the training price, and whether you must backfill the employee's old role, so run your own numbers first.
-
-**Can I deduct what I spend on employee training?**
-
-Training that maintains or improves skills for an employee's current job is generally deductible as an ordinary business expense. Training that qualifies someone for a new trade is treated differently for the employee. Because the line can be fine, tell us the course and the role before you pay for it.
-
-**What is Section 127 and does it apply to my farm employees?**
-
-Section 127 lets an employer provide up to $5,250 per employee per year in educational assistance tax-free under a written plan. It can apply to farm employees, including family members on payroll. Sole proprietors cannot use it for themselves, and owners with more than a 5% stake face limits.
-
-**Does the Work Opportunity Tax Credit cover training?**
-
-No. WOTC rewards hiring people from certain targeted groups, and it requires certification paperwork. It does not reduce the cost of training someone already on your payroll. Check the IRS site for its current status before building it into a plan.
 
 ## Talk through your team plan
 
