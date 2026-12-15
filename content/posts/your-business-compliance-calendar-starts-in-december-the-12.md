@@ -5,8 +5,8 @@ date: 2026-12-11
 content_type: blog
 author: "Julie Underwood"
 excerpt: "A calendar built in December helps farms, agribusinesses, and professional service practices see every deadline coming. Here is a 12-month map for Brookings small businesses."
-image: farmer-planning-calendar-farm-office.jpg
-image_alt: "Farmer sitting at a desk in a farm office planning the year's tax and filing deadlines"
+image: your-small-business-compliance-calendar.jpg
+image_alt: "A calendar showing the end of the year deadline in December."
 tags: ["tax deadlines", "farm tax planning", "year-end planning"]
 categories: [c-622bc2, c-c9ea32]
 meta_title: "Small Business Compliance Calendar | TruCount CPA"
@@ -76,8 +76,6 @@ The [SBA's Manage Your Business guide](https://www.sba.gov/business-guide/manage
 ## December moves that change next year's calendar
 
 Deadlines are one side of the calendar. December is also a good time to plan ahead for the year to come. The items below are general topics to discuss with your CPA, not recommendations for any one business.
-
-![Grain bins beside a harvested field on a South Dakota farm](/content-assets/grain-bins-harvest-field.jpg)
 
 **Deferred grain contracts.** Cash-basis farms may be able to time income through a bona fide deferred payment contract. The contract terms matter, so our team reviews them with you and your CPA before anything is signed.
 
