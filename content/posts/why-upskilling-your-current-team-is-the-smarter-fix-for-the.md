@@ -5,8 +5,8 @@ date: 2026-12-14
 content_type: blog
 author: "Julie Underwood"
 excerpt: "Hiring in a tight labor market costs more than the wage. See how farms, agribusinesses, and professional service firms can compare hiring with training, and the tax topics to review first."
-image: farmer-training-employee-on-tractor-technology.jpg
-image_alt: "A business owner showing an employee the touchscreen display inside a tractor cab"
+image: labor-shortage.jpg
+image_alt: "A young woman sits in a tractor cab and talks to a young man standing outside the tractor."
 tags: ["Farm labor", "Employee training", "Tax planning", "Agriculture"]
 categories: [c-622bc2]
 meta_title: "Upskilling Employees During a Labor Shortage: Small Business Guide"
@@ -56,8 +56,6 @@ Training also supports the long game. For family farms and owner-led firms plann
 ## The tax side of training your people
 
 Tax treatment can change the picture, so it is worth reviewing with your tax advisor before you commit. What follows is a general overview, not advice for any specific situation.
-
-![A CPA and a business owner reviewing tax documents together at a table](/content-assets/cpa-reviewing-documents-with-farmer.jpg)
 
 **Job-related training is generally deductible.** Courses and instruction that maintain or improve skills for the employee's current work are generally ordinary business expenses on your business return. Training that qualifies an employee for a new trade or business can be treated differently, so the details matter.
 
