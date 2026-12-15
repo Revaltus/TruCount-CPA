@@ -5,8 +5,8 @@ date: 2026-12-14
 content_type: blog
 author: "Julie Underwood"
 excerpt: "Safe harbor 401(k) choices can come due weeks before year end. Farms, agribusinesses, and professional service firms in Brookings can get ahead of them with some early planning in November."
-image: farmer-reviewing-retirement-plan-papers-harvest.jpg
-image_alt: "Farmer reviewing retirement plan paperwork at a desk during fall harvest season"
+image: 401k.jpg
+image_alt: "Senior couple reviewing retirement plan paperwork at a kitchen table."
 tags: ["401(k)", "farm tax planning", "year-end planning", "retirement plans"]
 categories: [c-622bc2, c-c68df4]
 meta_title: "Safe Harbor 401(k) Deadlines for Small Business Owners | Brookings SD"
@@ -66,8 +66,6 @@ Making the structural plan decision in November and finalizing marketing or bill
 ## Seasonal, family, and professional staff change the math
 
 The cost of a safe harbor plan depends on who is eligible. A few points to check before choosing a formula:
-
-![Farm employees working in a field during fall harvest](/content-assets/farm-workers-in-grain-field.jpg)
 
 - **Eligibility rules.** Plans can set age and service requirements, and part-time rules also apply. Seasonal farm and agribusiness workers may or may not be eligible, so check your plan's actual language.
 - **Family on payroll.** A spouse or adult child who works in the business and is paid through it is an employee for plan purposes, and may qualify for the employer contribution and count in testing.
