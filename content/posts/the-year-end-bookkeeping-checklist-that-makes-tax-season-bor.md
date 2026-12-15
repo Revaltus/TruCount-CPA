@@ -5,8 +5,8 @@ date: 2026-12-14
 content_type: blog
 author: "Julie Underwood"
 excerpt: "A calm tax season starts with a December close-out. This checklist for Brookings-area farmers, agribusiness operators, and professional service businesses covers reconciliation, records, equipment, payroll, and planning."
-image: farmer-working-on-farm-records.jpg
-image_alt: "A farmer sitting at a desk in a farm office, going through year-end bookkeeping records on a laptop"
+image: year-end-bookkeeping-checklist.jpg
+image_alt: "A year-end checklist on a clipboard ready for review."
 tags: ["year-end bookkeeping", "farm tax planning", "tax preparation", "agriculture accounting"]
 categories: [c-622bc2, c-c68df4]
 meta_title: "Year-End Bookkeeping Checklist for Small Business | TruCount"
@@ -58,8 +58,6 @@ The IRS publishes plain-language guidance on [recordkeeping for small businesses
 ## Count what you own: grain, livestock, and inputs
 
 Your books should reflect what is actually on hand on December 31. For farms, that means a bin-by-bin grain count, livestock head counts by group, and a tally of seed, chemical, fertilizer, and fuel. Agribusiness operators can add product and supply inventory. Professional service firms can list unbilled work and open receivables.
-
-![Steel grain bins standing on a Midwest farm, where year-end bushel counts are measured](/content-assets/grain-bins-on-midwest-farm.jpg)
 
 Write the numbers down with the date and who measured them, so you have a comparison next year.
 
