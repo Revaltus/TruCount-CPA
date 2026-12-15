@@ -5,8 +5,8 @@ date: 2026-12-14
 content_type: blog
 author: "Julie Underwood"
 excerpt: "Tax software checks your math, not your situation. Here are seven common DIY filing mistakes individuals and families make, and how to catch them before you file."
-image: farmer-reviewing-tax-documents-at-kitchen-table.jpg
-image_alt: "A person sitting at a kitchen table reviewing tax paperwork and a laptop"
+image: diy-tax-filing-mistakes.jpg
+image_alt: "A person sitting at a kitchen table reviewing tax paperwork on a laptop"
 tags: ["personal taxes", "tax filing", "IRS notices", "tax planning"]
 categories: [c-622bc2, c-c68df4]
 meta_title: "DIY Tax Filing Mistakes for Individuals in Brookings, SD"
