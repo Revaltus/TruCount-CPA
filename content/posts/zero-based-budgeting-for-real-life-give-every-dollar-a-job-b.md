@@ -5,8 +5,8 @@ date: 2026-12-14
 content_type: blog
 author: "Julie Underwood"
 excerpt: "Income rarely arrives on a tidy schedule. See how a zero-based budget helps farms, agribusinesses, and professional service firms assign every dollar on purpose."
-image: farm-family-budget-planning-kitchen-table.jpg
-image_alt: "Business owners sitting at a table going over a budget together"
+image: zero-based-budgeting.jpg
+image_alt: "Budgeting checklist on a desk with an ink pen."
 tags: ["Budgeting", "Small business", "Cash flow"]
 categories: [c-622bc2]
 meta_title: "Zero-Based Budgeting for Small Businesses in Brookings, SD | TruCount"
@@ -66,8 +66,6 @@ Every business is different, and the tax line in particular depends on your enti
 ## Planning for taxes: estimated payments, withholding, and retirement
 
 Federal income tax and self-employment tax need a home in your budget, whether you farm, run an agribusiness, or own a professional service firm.
-
-![Combine harvesting corn in a Midwest field at harvest time](/content-assets/corn-field-harvest-combine.jpg)
 
 The [IRS explains estimated tax rules](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes) in detail, and the rules and deadlines can differ for farmers and other business owners. Our team can help you understand how they apply to your situation so the cash is ready when it is needed.
 
